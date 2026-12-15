@@ -43,7 +43,7 @@ None of the parts are new: bake time, progressive delivery, DAST in CI. The patt
 The security track is one step:
 
 ```yaml
-- uses: Dinosung/soakgate@v0
+- uses: Dinosung/soakgate@v0.1.0
   with:
     target: https://staging.example.com
     scan: full        # or baseline for a passive scan in minutes

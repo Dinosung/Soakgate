@@ -56,7 +56,7 @@ jobs:
     timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
-      - uses: Dinosung/soakgate@v0
+      - uses: Dinosung/soakgate@v0.1.0
         with:
           target: ${{ needs.deploy-staging.outputs.url }}
           scan: full
