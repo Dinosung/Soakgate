@@ -1,0 +1,79 @@
+name: Soak Gate
+description: Deep-scan a deployed release candidate during its staging soak and block promotion on unaccepted findings.
+branding:
+  icon: shield
+  color: orange
+
+inputs:
+  target:
+    description: URL of the deployed release candidate (staging, never production).
+    required: true
+  scan:
+    description: "baseline (passive, a few minutes) or full (active attacks, long-running)."
+    default: full
+  fail-on:
+    description: "Lowest risk that blocks promotion: low, medium or high."
+    default: high
+  accepted:
+    description: Path to the accepted-findings TOML file.
+    default: .soakgate/accepted.toml
+  zap-args:
+    description: Extra options for the ZAP scan script, whitespace-separated and unquoted, e.g. "-c rules.tsv -n app.context". Paths are relative to the workspace.
+    default: ""
+  zap-image:
+    description: ZAP container image.
+    default: ghcr.io/zaproxy/zaproxy:stable
+  report-name:
+    description: Artifact name for the reports. Set a unique one if you scan several targets in one run.
+    default: soakgate-report
+
+outputs:
+  blocking:
+    description: Number of blocking findings.
+    value: ${{ steps.gate.outputs.blocking }}
+
+runs:
+  using: composite
+  steps:
+    - name: Scan
+      shell: bash
+      env:
+        TARGET: ${{ inputs.target }}
+        SCAN: ${{ inputs.scan }}
+        ZAP_ARGS: ${{ inputs.zap-args }}
+        ZAP_IMAGE: ${{ inputs.zap-image }}
+      run: |
+        case "$SCAN" in
+          baseline) script=zap-baseline.py ;;
+          full) script=zap-full-scan.py ;;
+          *) echo "::error::scan must be 'baseline' or 'full'"; exit 1 ;;
+        esac
+        mkdir -p soakgate-out
+        chmod a+w soakgate-out  # ZAP runs as its own non-root user
+        read -ra extra <<< "$ZAP_ARGS"
+        set +e
+        docker run --rm --network host -v "$PWD:/zap/wrk:rw" "$ZAP_IMAGE" "$script" -t "$TARGET" \
+          -J soakgate-out/report.json -r soakgate-out/report.html -I "${extra[@]}"
+        rc=$?
+        set -e
+        # ZAP exits 0-2 for pass/fail/warn; the gate below decides. 3+ means the scan itself broke.
+        if [ "$rc" -ge 3 ] || [ ! -s soakgate-out/report.json ]; then
+          echo "::error::ZAP scan did not complete (exit $rc)"
+          exit 1
+        fi
+
+    - name: Upload report
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: ${{ inputs.report-name }}
+        path: soakgate-out/
+        if-no-files-found: ignore
+
+    - name: Gate
+      id: gate
+      shell: bash
+      env:
+        FAIL_ON: ${{ inputs.fail-on }}
+        ACCEPTED: ${{ inputs.accepted }}
+      run: python3 "$GITHUB_ACTION_PATH/gate.py" soakgate-out/report.json --fail-on "$FAIL_ON" --accepted "$ACCEPTED"

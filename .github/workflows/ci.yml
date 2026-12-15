@@ -1,0 +1,27 @@
+name: ci
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s tests -v
+
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      web:
+        image: nginx:alpine
+        ports: ["8080:80"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./
+        with:
+          target: http://localhost:8080
+          scan: baseline
+          fail-on: high
+          zap-args: -c tests/fixtures/rules.tsv
