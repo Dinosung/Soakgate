@@ -1,0 +1,146 @@
+name: bench
+on:
+  push:
+    branches: [bench]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bench
+  cancel-in-progress: true
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # Control: deliberately vulnerable, so a full scan should find highs.
+          - app: juice-shop
+            port: 3000
+            health: /
+            scan: full
+            zap_args: -j -m 5
+            start: docker run -d -p 3000:3000 bkimminich/juice-shop
+          - app: gitea
+            port: 3001
+            health: /api/healthz
+            scan: baseline
+            start: docker run -d -p 3001:3000 -e GITEA__security__INSTALL_LOCK=true gitea/gitea
+          - app: grafana
+            port: 3002
+            health: /api/health
+            scan: baseline
+            start: docker run -d -p 3002:3000 grafana/grafana
+          - app: keycloak
+            port: 3003
+            health: /realms/master
+            scan: baseline
+            start: >-
+              docker run -d -p 3003:8080 -e KC_BOOTSTRAP_ADMIN_USERNAME=admin
+              -e KC_BOOTSTRAP_ADMIN_PASSWORD=bench-only quay.io/keycloak/keycloak start-dev
+          - app: wordpress
+            port: 3004
+            health: /
+            scan: baseline
+            start: |
+              docker network create wp
+              docker run -d --name wpdb --network wp -e MARIADB_ROOT_PASSWORD=bench -e MARIADB_DATABASE=wp mariadb:11
+              docker run -d --name wp --network wp -p 3004:80 -e WORDPRESS_DB_HOST=wpdb \
+                -e WORDPRESS_DB_USER=root -e WORDPRESS_DB_PASSWORD=bench -e WORDPRESS_DB_NAME=wp wordpress
+            prepare: |
+              for _ in $(seq 1 10); do
+                docker run --rm --user 33:33 --network wp --volumes-from wp -e WORDPRESS_DB_HOST=wpdb -e WORDPRESS_DB_USER=root \
+                  -e WORDPRESS_DB_PASSWORD=bench -e WORDPRESS_DB_NAME=wp wordpress:cli wp core install \
+                  --url=http://localhost:3004 --title=Bench --admin_user=bench --admin_password=bench-only \
+                  --admin_email=bench@example.com --skip-email && exit 0
+                sleep 5
+              done
+              exit 1
+          - app: ghost
+            port: 3005
+            health: /
+            scan: baseline
+            start: docker run -d -p 3005:2368 -e NODE_ENV=development -e url=http://localhost:3005 ghost
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Start ${{ matrix.app }}
+        env:
+          START: ${{ matrix.start }}
+        run: bash -ec "$START"
+
+      - name: Wait until it answers
+        env:
+          URL: http://localhost:${{ matrix.port }}${{ matrix.health }}
+        run: |
+          for _ in $(seq 1 60); do
+            curl -fsS -o /dev/null "$URL" && exit 0
+            sleep 5
+          done
+          echo "::error::$URL never answered"
+          docker ps -a
+          exit 1
+
+      - name: Prepare
+        if: matrix.prepare
+        env:
+          PREPARE: ${{ matrix.prepare }}
+        run: bash -ec "$PREPARE"
+
+      - run: docker pull -q ghcr.io/zaproxy/zaproxy:stable
+
+      - id: t0
+        run: echo "t=$(date +%s)" >> "$GITHUB_OUTPUT"
+
+      - name: Soak Gate
+        uses: ./
+        continue-on-error: true
+        timeout-minutes: 100
+        with:
+          target: http://localhost:${{ matrix.port }}
+          scan: ${{ matrix.scan }}
+          zap-args: ${{ matrix.zap_args }}
+          report-name: report-${{ matrix.app }}
+
+      - name: Record
+        if: always()
+        env:
+          APP: ${{ matrix.app }}
+          SCAN: ${{ matrix.scan }}
+          T0: ${{ steps.t0.outputs.t }}
+        run: python3 bench/bench.py record "$APP" "$SCAN" "$(( $(date +%s) - ${T0:-$(date +%s)} ))" soakgate-out/report.json bench-out
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bench-${{ matrix.app }}
+          path: bench-out/
+
+  results:
+    needs: scan
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: bench-*
+          path: bench-out
+          merge-multiple: true
+      - run: |
+          python3 bench/bench.py table bench-out > bench/results.md
+          cat bench/results.md >> "$GITHUB_STEP_SUMMARY"
+      # Commit the table back so results can be read with a plain git fetch.
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add bench/results.md
+          git commit -m "Bench results for ${GITHUB_SHA::7}" || exit 0
+          git push
