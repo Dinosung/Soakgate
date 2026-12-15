@@ -1,0 +1,12 @@
+# .soakgate/accepted.toml
+# Accepting a finding is a reviewed code change, not a button click.
+# Every entry needs an owner, a reason and an expiry. Expired entries stop counting,
+# so the finding blocks promotion again until it is fixed or re-accepted.
+
+[[accept]]
+id = "10038-1"   # ZAP alertRef (or pluginid to accept every variant)
+reason = "CSP rolling out behind a flag, tracked in SEC-123"
+owner = "@platform-team"
+expires = 2027-03-01
+# Without url, the entry accepts this rule on every page. Scope it when you can:
+url = "https://staging.example.com/legacy/"

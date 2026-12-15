@@ -1,0 +1,72 @@
+# Reference pipeline: build -> staging -> soak (three parallel tracks) -> production.
+# Copy to .github/workflows/release.yml and replace the deploy/test commands with yours.
+#
+# One-time repo setup (Settings -> Environments; wait timers and required reviewers need a
+# public repo or GitHub Enterprise for private repos):
+#   soak        wait timer = your minimum soak, e.g. 120 minutes
+#   production  required reviewers, if you want a human on the final click
+name: release
+on:
+  push:
+    branches: [main]
+
+# One release in flight at a time. New merges queue behind it and ship as the next batch.
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy-staging:
+    runs-on: ubuntu-latest
+    environment: staging
+    outputs:
+      url: ${{ steps.deploy.outputs.url }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: deploy
+        run: |
+          ./deploy.sh staging
+          echo "url=https://staging.example.com" >> "$GITHUB_OUTPUT"
+
+  # Track 1: the clock. Waits in the queue (no runner minutes) until the timer expires.
+  soak:
+    needs: deploy-staging
+    runs-on: ubuntu-latest
+    environment: soak
+    steps:
+      - run: echo "Minimum soak time elapsed"
+
+  # Track 2: does it still work? Blue/green cutover checks, smoke and integration tests, synthetic traffic.
+  functional:
+    needs: deploy-staging
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./smoke-tests.sh "$URL"
+        env:
+          URL: ${{ needs.deploy-staging.outputs.url }}
+
+  # Track 3: is it safe? Checks too slow for a PR run against the deployed candidate.
+  security:
+    needs: deploy-staging
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Dinosung/soakgate@v0
+        with:
+          target: ${{ needs.deploy-staging.outputs.url }}
+          scan: full
+          fail-on: high
+
+  promote:
+    needs: [soak, functional, security]
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      # Ship the exact artifact that soaked (same image digest), not a rebuild from source.
+      - run: ./deploy.sh production
