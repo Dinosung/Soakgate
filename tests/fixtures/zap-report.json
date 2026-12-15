@@ -1,0 +1,51 @@
+{
+  "@programName": "ZAP",
+  "@version": "2.16.0",
+  "@generated": "Tue, 15 Dec 2026 20:00:00",
+  "site": [
+    {
+      "@name": "https://staging.example.com",
+      "@host": "staging.example.com",
+      "@port": "443",
+      "@ssl": "true",
+      "alerts": [
+        {
+          "pluginid": "40018",
+          "alertRef": "40018",
+          "alert": "SQL Injection",
+          "name": "SQL Injection",
+          "riskcode": "3",
+          "confidence": "2",
+          "riskdesc": "High (Medium)",
+          "instances": [{"uri": "https://staging.example.com/search?q=1", "method": "GET", "param": "q"}],
+          "count": "1"
+        },
+        {
+          "pluginid": "10038",
+          "alertRef": "10038-1",
+          "alert": "Content Security Policy (CSP) Header Not Set",
+          "name": "Content Security Policy (CSP) Header Not Set",
+          "riskcode": "2",
+          "confidence": "3",
+          "riskdesc": "Medium (High)",
+          "instances": [
+            {"uri": "https://staging.example.com/", "method": "GET"},
+            {"uri": "https://staging.example.com/login", "method": "GET"}
+          ],
+          "count": "2"
+        },
+        {
+          "pluginid": "10021",
+          "alertRef": "10021",
+          "alert": "X-Content-Type-Options Header Missing",
+          "name": "X-Content-Type-Options Header Missing",
+          "riskcode": "1",
+          "confidence": "2",
+          "riskdesc": "Low (Medium)",
+          "instances": [{"uri": "https://staging.example.com/", "method": "GET"}],
+          "count": "1"
+        }
+      ]
+    }
+  ]
+}
