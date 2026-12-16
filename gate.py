@@ -6,9 +6,14 @@ import json
 import os
 import sys
 import tomllib
+import urllib.parse
 
 RISKS = ["info", "low", "medium", "high"]
 REQUIRED = ("id", "reason", "owner", "expires")
+
+
+def host(url):
+    return urllib.parse.urlsplit(url).hostname
 
 
 def load_findings(path):
@@ -71,6 +76,7 @@ def main(argv=None, today=None):
     p.add_argument("report", help="ZAP JSON report (-J)")
     p.add_argument("--fail-on", choices=RISKS[1:], default="high")
     p.add_argument("--accepted", help="accepted-findings TOML file")
+    p.add_argument("--target", help="only count findings on this URL's host (ZAP also reports third-party hosts it saw)")
     args = p.parse_args(argv)
 
     threshold = RISKS.index(args.fail_on)
@@ -79,12 +85,20 @@ def main(argv=None, today=None):
     except (ValueError, KeyError, AttributeError, TypeError, tomllib.TOMLDecodeError) as e:
         print(f"::error::invalid accepted-findings file: {e}")
         return 2
-    blocking, other = [], []
+    blocking, other, ignored = [], [], 0
     for f in load_findings(args.report):
+        if args.target and host(f["site"]) != host(args.target):
+            ignored += 1
+            continue
         f["accepted"] = is_accepted(f, accepted)
         (blocking if f["risk"] >= threshold and not f["accepted"] else other).append(f)
 
+    if ignored and not blocking and not other:
+        print(f"::error::all {ignored} findings were on hosts other than {args.target}; check the target URL")
+        return 2
     text = summarize(blocking, other, expired, args.fail_on)
+    if ignored:
+        text += f"\n{ignored} finding(s) on other hosts ignored.\n"
     print(text)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:

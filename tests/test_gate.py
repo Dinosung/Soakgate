@@ -68,6 +68,23 @@ class GateTest(unittest.TestCase):
             with open(os.environ["GITHUB_STEP_SUMMARY"]) as f:
                 self.assertIn("BLOCKED", f.read())
 
+    def test_other_hosts_do_not_block(self):
+        import json
+        with open(REPORT) as f:
+            report = json.load(f)
+        cdn = dict(report["site"][0], **{"@name": "https://cdn.example.net"})
+        report["site"] = [dict(report["site"][0], alerts=report["site"][0]["alerts"][1:]), cdn]
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "r.json")
+            with open(path, "w") as f:
+                json.dump(report, f)
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(gate.main([path], today=TODAY), 1)
+                self.assertEqual(gate.main([path, "--target", "https://staging.example.com/app"], today=TODAY), 0)
+                self.assertEqual(gate.main([path, "--target", "http://staging.example.com"], today=TODAY), 0)
+                self.assertEqual(gate.main([path, "--target", "https://cdn.example.net"], today=TODAY), 1)
+                self.assertEqual(gate.main([REPORT, "--target", "https://typo.example.com"], today=TODAY), 2)
+
 
 if __name__ == "__main__":
     unittest.main()
