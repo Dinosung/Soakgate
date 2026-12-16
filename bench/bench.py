@@ -6,14 +6,15 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from gate import RISKS, load_findings  # noqa: E402
+from gate import RISKS, load_findings, host  # noqa: E402
 
 
-def record(app, scan, seconds, report, out_dir):
+def record(app, scan, seconds, report, out_dir, target):
     result = {"app": app, "scan": scan, "minutes": round(int(seconds) / 60, 1), "findings": []}
     if os.path.exists(report):
         result["findings"] = sorted(
-            ({"risk": f["risk"], "name": f["name"], "count": f["count"]} for f in load_findings(report)),
+            ({"risk": f["risk"], "name": f["name"], "count": f["count"]}
+             for f in load_findings(report) if host(f["site"]) == host(target)),
             key=lambda f: -f["risk"])
         result["status"] = "blocked" if any(f["risk"] == 3 for f in result["findings"]) else "passed"
     else:
@@ -39,6 +40,6 @@ def table(in_dir):
 
 if __name__ == "__main__":
     if sys.argv[1] == "record":
-        record(*sys.argv[2:7])
+        record(*sys.argv[2:8])
     else:
         print(table(sys.argv[2]), end="")

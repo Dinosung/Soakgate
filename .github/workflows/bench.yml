@@ -113,7 +113,8 @@ jobs:
           APP: ${{ matrix.app }}
           SCAN: ${{ matrix.scan }}
           T0: ${{ steps.t0.outputs.t }}
-        run: python3 bench/bench.py record "$APP" "$SCAN" "$(( $(date +%s) - ${T0:-$(date +%s)} ))" soakgate-out/report.json bench-out
+          TARGET: http://localhost:${{ matrix.port }}
+        run: python3 bench/bench.py record "$APP" "$SCAN" "$(( $(date +%s) - ${T0:-$(date +%s)} ))" soakgate-out/report.json bench-out "$TARGET"
 
       - uses: actions/upload-artifact@v4
         if: always()

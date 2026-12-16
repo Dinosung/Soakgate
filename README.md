@@ -50,7 +50,7 @@ The security track is one step:
     fail-on: high     # low | medium | high
 ```
 
-It runs an [OWASP ZAP](https://www.zaproxy.org/) scan against the deployed candidate, uploads the HTML and JSON reports as an artifact, writes a findings table to the run summary, and fails the job if any unaccepted finding is at or above `fail-on`.
+It runs an [OWASP ZAP](https://www.zaproxy.org/) scan against the deployed candidate, uploads the HTML and JSON reports as an artifact, writes a findings table to the run summary, and fails the job if any unaccepted finding on the target's host is at or above `fail-on`. Findings ZAP saw on third-party hosts, such as CDNs, are listed as ignored.
 
 | Input | Default | |
 |---|---|---|

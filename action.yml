@@ -76,4 +76,5 @@ runs:
       env:
         FAIL_ON: ${{ inputs.fail-on }}
         ACCEPTED: ${{ inputs.accepted }}
-      run: python3 "$GITHUB_ACTION_PATH/gate.py" soakgate-out/report.json --fail-on "$FAIL_ON" --accepted "$ACCEPTED"
+        TARGET: ${{ inputs.target }}
+      run: python3 "$GITHUB_ACTION_PATH/gate.py" soakgate-out/report.json --fail-on "$FAIL_ON" --accepted "$ACCEPTED" --target "$TARGET"
