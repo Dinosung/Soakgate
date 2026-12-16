@@ -23,6 +23,26 @@ flowchart LR
 
 None of the parts are new: bake time, progressive delivery, DAST in CI. The pattern is the composition and the opinionated defaults below. Full rationale: [docs/pattern.md](docs/pattern.md).
 
+## Benchmark
+
+We ran Soak Gate against throwaway instances of popular open-source apps, started from their official Docker images on GitHub-hosted runners (December 2026). Only findings on the app under test were counted.
+
+| App | Scan | Minutes | Gate | High | Medium | Low |
+|---|---|---|---|---|---|---|
+| OWASP Juice Shop (deliberately vulnerable control) | full, active, AJAX spider | 58.1 | **blocked** | 3 | 5 | 8 |
+| Gitea | baseline, passive | 1.4 | passed | 0 | 4 | 4 |
+| Grafana | baseline, passive | 1.3 | passed | 0 | 1 | 6 |
+| Keycloak | baseline, passive | 0.8 | passed | 0 | 4 | 4 |
+| Ghost | baseline, passive | 0.9 | passed | 0 | 4 | 7 |
+| WordPress | baseline, passive | 0.9 | **blocked** | 1 | 7 | 10 |
+
+- **It catches real issues.** The active scan of Juice Shop found SQL injection and an open redirect, and the gate blocked.
+- **It doesn't block on noise.** On Gitea, Grafana, Keycloak and Ghost the passive scan found no highs. The mediums were mostly missing or weak security headers (CSP, clickjacking, cross-origin policies), plus missing anti-CSRF tokens on Gitea and missing Subresource Integrity on Ghost. They are reported in the summary but never block.
+- **The WordPress block is the accept-or-fix workflow in action.** ZAP flagged the PHP version the official image advertises (it also sends `X-Powered-By`). Hide it (`expose_php = Off`) or accept the finding with an owner and an expiry.
+- **Limits:** scans were unauthenticated, so the passive runs cover public pages only. Ghost and Keycloak ran in development mode. Results reflect each image's latest version on the run date.
+
+Reproduce it with the workflow on the [`bench` branch](https://github.com/Dinosung/soakgate/tree/bench); raw results are in [`bench/results.md`](https://github.com/Dinosung/soakgate/blob/bench/bench/results.md).
+
 ## Defaults
 
 | Knob | Default | Why |
@@ -43,7 +63,7 @@ None of the parts are new: bake time, progressive delivery, DAST in CI. The patt
 The security track is one step:
 
 ```yaml
-- uses: Dinosung/soakgate@v0.1.0
+- uses: Dinosung/soakgate@c4c6fb200ef54646bc4e22ba03790bb3875ffebb
   with:
     target: https://staging.example.com
     scan: full        # or baseline for a passive scan in minutes
@@ -61,6 +81,8 @@ It runs an [OWASP ZAP](https://www.zaproxy.org/) scan against the deployed candi
 | `zap-args` | | Extra ZAP options, whitespace-separated, e.g. `-c rules.tsv -n app.context` (paths relative to the workspace). |
 | `report-name` | `soakgate-report` | Artifact name; make it unique if you scan several targets in one run. |
 | `zap-image` | `ghcr.io/zaproxy/zaproxy:stable` | Pin a version for reproducible runs. |
+
+Pin the action to a full commit SHA, as above, rather than a tag: GitHub recommends it for third-party actions, and a security gate should follow its own advice.
 
 Output: `blocking`, the number of blocking findings. Needs Docker and Python 3.11+ on the runner (`ubuntu-latest` has both).
 
