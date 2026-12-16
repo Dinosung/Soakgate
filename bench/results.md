@@ -4,8 +4,8 @@
 |---|---|---|---|---|---|---|---|
 | ghost | baseline | 0.9 | passed | 0 | 4 | 7 | 6 |
 | gitea | baseline | 1.4 | passed | 0 | 4 | 4 | 6 |
-| grafana | baseline | 1.1 | passed | 0 | 1 | 6 | 3 |
-| juice-shop | full | 53.6 | blocked | 3 | 7 | 16 | 11 |
+| grafana | baseline | 1.3 | passed | 0 | 1 | 6 | 3 |
+| juice-shop | full | 58.1 | blocked | 3 | 5 | 8 | 7 |
 | keycloak | baseline | 0.8 | passed | 0 | 4 | 4 | 4 |
 | wordpress | baseline | 0.9 | blocked | 1 | 7 | 10 | 7 |
 
@@ -37,8 +37,8 @@
 ## grafana
 
 - medium: Content Security Policy (CSP) Header Not Set (3)
-- low: Cross-Origin-Embedder-Policy Header Missing or Invalid (3)
-- low: Cross-Origin-Opener-Policy Header Missing or Invalid (3)
+- low: Cross-Origin-Embedder-Policy Header Missing or Invalid (2)
+- low: Cross-Origin-Opener-Policy Header Missing or Invalid (2)
 - low: Cross-Origin-Resource-Policy Header Missing or Invalid (5)
 - low: Permissions Policy Header Not Set (5)
 - low: Timestamp Disclosure - Unix (3)
@@ -48,22 +48,12 @@
 
 - high: External Redirect (1)
 - high: Off-site Redirect (1)
-- high: SQL Injection (1)
-- medium: CSP: style-src unsafe-inline (2)
-- medium: Sub Resource Integrity Attribute Missing (5)
+- high: SQL Injection (2)
 - medium: Backup File Disclosure (31)
 - medium: Content Security Policy (CSP) Header Not Set (5)
 - medium: Cross-Domain Misconfiguration (5)
 - medium: Missing Anti-clickjacking Header (2)
 - medium: Session ID in URL Rewrite (5)
-- low: Permissions Policy Header Not Set (5)
-- low: Server Leaks Version Information via "Server" HTTP Response Header Field (5)
-- low: X-Content-Type-Options Header Missing (5)
-- low: Cookie No HttpOnly Flag (1)
-- low: Cross-Domain JavaScript Source File Inclusion (5)
-- low: Permissions Policy Header Not Set (1)
-- low: Private IP Disclosure (2)
-- low: Timestamp Disclosure - Unix (3)
 - low: Application Error Disclosure (1)
 - low: Cross-Origin-Embedder-Policy Header Missing or Invalid (5)
 - low: Cross-Origin-Opener-Policy Header Missing or Invalid (5)
