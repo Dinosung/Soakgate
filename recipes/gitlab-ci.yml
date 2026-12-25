@@ -8,7 +8,7 @@ soak-gate:
   variables:
     TARGET: https://staging.example.com   # the staging URL, never production
     SCAN: zap-full-scan.py                # or zap-baseline.py for a passive scan in minutes
-    SOAKGATE_SHA: 2d91712e41390eb32d1d17a51b2996badd269316
+    SOAKGATE_SHA: 9bfafb254605a9b108261b53dfc10bd9730763d7
   script:
     # gate.py is one standard-library file; pinning the commit makes the download immutable.
     - python3 -c "import urllib.request as u; u.urlretrieve('https://raw.githubusercontent.com/Dinosung/soakgate/$SOAKGATE_SHA/gate.py', 'gate.py')"
