@@ -2,12 +2,12 @@
 
 | App | Scan | Minutes | Gate | High | Medium | Low | Info |
 |---|---|---|---|---|---|---|---|
-| ghost | baseline | 0.9 | passed | 0 | 4 | 7 | 6 |
-| gitea | baseline | 1.4 | passed | 0 | 4 | 4 | 6 |
-| grafana | baseline | 1.3 | passed | 0 | 1 | 6 | 3 |
-| juice-shop | full | 58.1 | blocked | 3 | 5 | 8 | 7 |
+| ghost | baseline | 0.8 | passed | 0 | 4 | 7 | 6 |
+| gitea | baseline | 1.0 | passed | 0 | 4 | 4 | 6 |
+| grafana | baseline | 1.0 | passed | 0 | 1 | 6 | 3 |
+| juice-shop | full | 44.4 | blocked | 3 | 7 | 8 | 10 |
 | keycloak | baseline | 0.8 | passed | 0 | 4 | 4 | 4 |
-| wordpress | baseline | 0.9 | blocked | 1 | 7 | 10 | 7 |
+| wordpress | baseline | 0.8 | blocked | 1 | 7 | 10 | 7 |
 
 ## ghost
 
@@ -50,6 +50,8 @@
 - high: Off-site Redirect (1)
 - high: SQL Injection (2)
 - medium: Backup File Disclosure (31)
+- medium: Bypassing 403 (6)
+- medium: CORS Misconfiguration (5)
 - medium: Content Security Policy (CSP) Header Not Set (5)
 - medium: Cross-Domain Misconfiguration (5)
 - medium: Missing Anti-clickjacking Header (2)
