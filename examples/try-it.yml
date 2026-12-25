@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - uses: Dinosung/soakgate@ad063633b648d48ccac9442ad88b3ae23351038a
+      - uses: Dinosung/soakgate@67da8a86ca2394a034b7720521e94489b4d59cfd
         with:
           target: ${{ inputs.url }}
           scan: baseline

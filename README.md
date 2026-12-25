@@ -72,7 +72,7 @@ Nobody adds a gate that might block their deploys in week one, so start by watch
 The security track is one step:
 
 ```yaml
-- uses: Dinosung/soakgate@a10a10b3be592cbf91477593b8b2892c876286f4
+- uses: Dinosung/soakgate@67da8a86ca2394a034b7720521e94489b4d59cfd
   with:
     target: https://staging.example.com
     scan: full        # or baseline for a passive scan in minutes
@@ -104,7 +104,7 @@ Any scanner that writes [SARIF 2.1.0](https://docs.oasis-open.org/sarif/sarif/v2
 ```yaml
 - name: Dependency scan
   run: docker run --rm -v "$PWD:/src" aquasec/trivy fs --format sarif --output /src/trivy.sarif /src
-- uses: Dinosung/soakgate@a10a10b3be592cbf91477593b8b2892c876286f4
+- uses: Dinosung/soakgate@67da8a86ca2394a034b7720521e94489b4d59cfd
   with:
     target: https://staging.example.com
     scan: full          # or none to gate on SARIF alone
