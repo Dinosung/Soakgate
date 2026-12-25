@@ -63,7 +63,7 @@ Reproduce it with the workflow on the [`bench` branch](https://github.com/Dinosu
 The security track is one step:
 
 ```yaml
-- uses: Dinosung/soakgate@c4c6fb200ef54646bc4e22ba03790bb3875ffebb
+- uses: Dinosung/soakgate@a10a10b3be592cbf91477593b8b2892c876286f4
   with:
     target: https://staging.example.com
     scan: full        # or baseline for a passive scan in minutes
@@ -94,7 +94,7 @@ Any scanner that writes [SARIF 2.1.0](https://docs.oasis-open.org/sarif/sarif/v2
 ```yaml
 - name: Dependency scan
   run: docker run --rm -v "$PWD:/src" aquasec/trivy fs --format sarif --output /src/trivy.sarif /src
-- uses: Dinosung/soakgate@211622a7f0afb14c8f2e1782475238198cf4e4e0
+- uses: Dinosung/soakgate@a10a10b3be592cbf91477593b8b2892c876286f4
   with:
     target: https://staging.example.com
     scan: full          # or none to gate on SARIF alone
