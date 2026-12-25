@@ -2,6 +2,10 @@
 
 **AI writes the code faster than anyone can review it. Use the time a release already sits in staging to check it properly.**
 
+![Soak Gate run summary: blocked on SQL injection and redirect findings; medium and low findings reported but not blocking](docs/img/gate-summary.png)
+
+*The gate's output on the [Juice Shop benchmark run](https://github.com/Dinosung/soakgate/blob/bench/bench/reports/juice-shop.json) (raw ZAP report): SQL injection and an open redirect (flagged by two ZAP rules) block the release; medium and low findings are reported and don't. Shortened to the first non-blocking rows.*
+
 Soak Gate is a release pattern plus a small GitHub Action. Every release candidate soaks in staging for a minimum window. During that window three tracks run in parallel, and the candidate is promoted only when all three pass:
 
 ```mermaid
@@ -29,19 +33,19 @@ We ran Soak Gate against throwaway instances of popular open-source apps, starte
 
 | App | Scan | Minutes | Gate | High | Medium | Low |
 |---|---|---|---|---|---|---|
-| OWASP Juice Shop (deliberately vulnerable control) | full, active, AJAX spider | 58.1 | **blocked** | 3 | 5 | 8 |
-| Gitea | baseline, passive | 1.4 | passed | 0 | 4 | 4 |
-| Grafana | baseline, passive | 1.3 | passed | 0 | 1 | 6 |
+| OWASP Juice Shop (deliberately vulnerable control) | full, active, AJAX spider | 44.4 | **blocked** | 3 | 7 | 8 |
+| Gitea | baseline, passive | 1.0 | passed | 0 | 4 | 4 |
+| Grafana | baseline, passive | 1.0 | passed | 0 | 1 | 6 |
 | Keycloak | baseline, passive | 0.8 | passed | 0 | 4 | 4 |
-| Ghost | baseline, passive | 0.9 | passed | 0 | 4 | 7 |
-| WordPress | baseline, passive | 0.9 | **blocked** | 1 | 7 | 10 |
+| Ghost | baseline, passive | 0.8 | passed | 0 | 4 | 7 |
+| WordPress | baseline, passive | 0.8 | **blocked** | 1 | 7 | 10 |
 
-- **It catches real issues.** The active scan of Juice Shop found SQL injection and an open redirect, and the gate blocked.
+- **It catches real issues.** The active scan of Juice Shop found SQL injection and an open redirect (flagged by two ZAP rules), and the gate blocked.
 - **It doesn't block on noise.** On Gitea, Grafana, Keycloak and Ghost the passive scan found no highs. The mediums were mostly missing or weak security headers (CSP, clickjacking, cross-origin policies), plus missing anti-CSRF tokens on Gitea and missing Subresource Integrity on Ghost. They are reported in the summary but never block.
 - **The WordPress block is the accept-or-fix workflow in action.** ZAP flagged the PHP version the official image advertises (it also sends `X-Powered-By`). Hide it (`expose_php = Off`) or accept the finding with an owner and an expiry.
 - **Limits:** scans were unauthenticated, so the passive runs cover public pages only. Ghost and Keycloak ran in development mode. Results reflect each image's latest version on the run date.
 
-Reproduce it with the workflow on the [`bench` branch](https://github.com/Dinosung/soakgate/tree/bench); raw results are in [`bench/results.md`](https://github.com/Dinosung/soakgate/blob/bench/bench/results.md).
+Reproduce it with the workflow on the [`bench` branch](https://github.com/Dinosung/soakgate/tree/bench); the summary is in [`bench/results.md`](https://github.com/Dinosung/soakgate/blob/bench/bench/results.md) and each app's raw ZAP report in [`bench/reports/`](https://github.com/Dinosung/soakgate/tree/bench/bench/reports). Scan times and counts vary a little between runs.
 
 ## Defaults
 
