@@ -74,8 +74,9 @@ It runs an [OWASP ZAP](https://www.zaproxy.org/) scan against the deployed candi
 
 | Input | Default | |
 |---|---|---|
-| `target` | required | URL of the staging deployment. Never point it at production. |
-| `scan` | `full` | `baseline` is passive; `full` sends real attack traffic to `target`. |
+| `target` | | URL of the staging deployment; required unless `scan: none`. Never point it at production. |
+| `scan` | `full` | `baseline` is passive; `full` sends real attack traffic to `target`; `none` skips ZAP and gates only on `sarif`. |
+| `sarif` | | SARIF 2.1.0 files from earlier steps, whitespace- or newline-separated; globs allowed. See below. |
 | `fail-on` | `high` | Lowest risk that blocks. |
 | `accepted` | `.soakgate/accepted.toml` | Accepted-findings file. |
 | `zap-args` | | Extra ZAP options, whitespace-separated, e.g. `-c rules.tsv -n app.context` (paths relative to the workspace). |
@@ -84,7 +85,29 @@ It runs an [OWASP ZAP](https://www.zaproxy.org/) scan against the deployed candi
 
 Pin the action to a full commit SHA, as above, rather than a tag: GitHub recommends it for third-party actions, and a security gate should follow its own advice.
 
-Output: `blocking`, the number of blocking findings. Needs Docker and Python 3.11+ on the runner (`ubuntu-latest` has both).
+Output: `blocking`, the number of blocking findings across all inputs. Needs Docker (for ZAP) and Python 3.11+ on the runner (`ubuntu-latest` has both).
+
+## Bring your own scanner (SARIF)
+
+Any scanner that writes [SARIF 2.1.0](https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html) can feed the same gate, beside ZAP or instead of it. Run the scanner as its own step, then hand the file over:
+
+```yaml
+- name: Dependency scan
+  run: docker run --rm -v "$PWD:/src" aquasec/trivy fs --format sarif --output /src/trivy.sarif /src
+- uses: Dinosung/soakgate@211622a7f0afb14c8f2e1782475238198cf4e4e0
+  with:
+    target: https://staging.example.com
+    scan: full          # or none to gate on SARIF alone
+    sarif: trivy.sarif  # several files or globs: reports/*.sarif
+```
+
+How SARIF findings are judged:
+
+- **Risk** comes from `security-severity` (on the result, else its rule), in GitHub code scanning's bands: 7.0+ high, 4.0–6.9 medium, 0.1–3.9 low. A finding with only a `level` caps at medium, because many tools use `error` for lint and code quality; only a real score reaches high.
+- **In-source suppressions** never block, but they carry no owner or expiry, so the summary lists them in their own table with a count.
+- **Kinds:** `pass` and `notApplicable` are skipped; `review`, `open` and `informational` are shown and never block.
+- **Accepting** works in the same `accepted.toml`, with three optional keys, `tool` (the scanner's name), `path` (a file-path prefix) and `fingerprint` (one exact finding, even when its line moves), plus an `id` ending in `/*` to cover a rule family. A `path` or `url` entry accepts a finding only if every one of its locations is under that prefix. An unknown key is an error, so a typo can't silently widen an acceptance.
+- **It fails closed:** a missing file, a glob that matches nothing, invalid JSON, a version other than 2.1.0, a run with no results array, or a run whose scanner reports `executionSuccessful: false` all fail the gate instead of passing it. A scanner that exits non-zero on findings needs `continue-on-error: true`, so the gate still runs and decides.
 
 ## What it is not
 
@@ -94,7 +117,7 @@ Output: `blocking`, the number of blocking findings. Needs Docker and Python 3.1
 
 ## Status
 
-v0.1. The pattern doc is the main thing; the action covers web apps with ZAP. Ideas for next: SARIF input so any scanner can feed the gate, and baseline diffing against the last promoted release. Issues and critique welcome, especially "we tried this and here's what broke".
+v0.2. The action covers web apps with ZAP and takes findings from any SARIF scanner. Ideas for next: a proof convention so tools that confirm an exploit can say so, and baseline diffing against the last promoted release. Issues and critique welcome, especially "we tried this and here's what broke".
 
 ## License
 
