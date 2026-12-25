@@ -1,0 +1,25 @@
+# Try Soak Gate in a few minutes: copy to .github/workflows/try-soakgate.yml, then
+# Actions -> "Try Soak Gate" -> Run workflow, and paste a staging URL you own.
+# It runs a passive scan (no attack traffic) and only reports: nothing is blocked.
+name: Try Soak Gate
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Staging URL you own (never production)
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Dinosung/soakgate@ad063633b648d48ccac9442ad88b3ae23351038a
+        with:
+          target: ${{ inputs.url }}
+          scan: baseline
+          report-only: true

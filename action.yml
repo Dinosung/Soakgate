@@ -17,6 +17,9 @@ inputs:
   fail-on:
     description: "Lowest risk that blocks promotion: low, medium or high."
     default: high
+  report-only:
+    description: "true to report what would block without failing the job. Gate errors still fail it."
+    default: "false"
   accepted:
     description: Path to the accepted-findings TOML file.
     default: .soakgate/accepted.toml
@@ -84,8 +87,10 @@ runs:
         TARGET: ${{ inputs.target }}
         SCAN: ${{ inputs.scan }}
         SARIF: ${{ inputs.sarif }}
+        REPORT_ONLY: ${{ inputs.report-only }}
       run: |
         args=()
+        [ "$REPORT_ONLY" != true ] || args+=(--report-only)
         [ "$SCAN" = none ] || args+=(soakgate-out/report.json --target "$TARGET")
         set -f  # gate.py expands globs itself, so a pattern that matches nothing fails the gate
         for f in $SARIF; do args+=(--sarif "$f"); done

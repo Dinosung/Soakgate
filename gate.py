@@ -149,8 +149,9 @@ def matches(finding, e):
     return not (e.get("path") and not (paths and all(p.startswith(e["path"]) for p in paths)))
 
 
-def summarize(blocking, other, suppressed, expired, fail_on):
-    lines = [f"## Soak Gate: {'BLOCKED' if blocking else 'passed'}", ""]
+def summarize(blocking, other, suppressed, expired, fail_on, report_only=False):
+    verdict = ("would block (report-only)" if report_only else "BLOCKED") if blocking else "passed"
+    lines = [f"## Soak Gate: {verdict}", ""]
     if expired:
         lines += [f"Expired acceptances (now blocking again if found): {', '.join(expired)}", ""]
     for title, rows in ((f"Blocking (risk >= {fail_on}, not accepted)", blocking), ("Non-blocking", other),
@@ -169,6 +170,7 @@ def main(argv=None, today=None):
     p.add_argument("report", nargs="?", help="ZAP JSON report (-J)")
     p.add_argument("--sarif", action="append", default=[], help="SARIF 2.1.0 file or glob; repeatable")
     p.add_argument("--fail-on", choices=RISKS[1:], default="high")
+    p.add_argument("--report-only", action="store_true", help="report what would block, but exit 0 (errors still exit 2)")
     p.add_argument("--accepted", help="accepted-findings TOML file")
     p.add_argument("--target", help="only count ZAP findings on this URL's host (ZAP also reports third-party hosts it saw)")
     args = p.parse_args(argv)
@@ -213,7 +215,7 @@ def main(argv=None, today=None):
             f["status"] = "accepted"
         (blocking if f["risk"] >= threshold and not f["status"] else other).append(f)
 
-    text = summarize(blocking, other, suppressed, expired, args.fail_on)
+    text = summarize(blocking, other, suppressed, expired, args.fail_on, args.report_only)
     if ignored:
         text += f"\n{ignored} ZAP finding(s) on other hosts ignored.\n"
     print(text)
@@ -223,7 +225,7 @@ def main(argv=None, today=None):
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
             f.write(f"blocking={len(blocking)}\n")
-    return 1 if blocking else 0
+    return 1 if blocking and not args.report_only else 0
 
 
 if __name__ == "__main__":

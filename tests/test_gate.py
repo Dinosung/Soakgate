@@ -242,6 +242,15 @@ class SarifTest(unittest.TestCase):
     def test_unknown_kind_can_block(self):
         self.assertEqual(gate_run(["--sarif", sarif(self.d, [result("R", kind="Fail")], [rule("R", "9.0")])]), 1)
 
+    def test_report_only(self):
+        os.environ["GITHUB_OUTPUT"] = os.path.join(self.d, "out")
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(gate.main(["--sarif", TRIVY, "--report-only"], today=TODAY), 0)
+        self.assertIn("would block (report-only)", out.getvalue())
+        with open(os.environ["GITHUB_OUTPUT"]) as f:
+            self.assertEqual(f.read(), "blocking=1\n")
+        self.assertEqual(gate_run(["--sarif", os.path.join(self.d, "none.sarif"), "--report-only"]), 2)
+
     def test_standard_library_only(self):
         import ast
         with open(gate.__file__) as f:

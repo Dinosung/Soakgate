@@ -54,7 +54,16 @@ Reproduce it with the workflow on the [`bench` branch](https://github.com/Dinosu
 | Releases in flight | one at a time; newer merges batch behind it | A busy repo still ships: the soak doesn't restart on every merge. |
 | Emergency fix | skip the timer with approval, never the scan | See [hotfix lane](docs/pattern.md#hotfix-lane). |
 
-## Quickstart (GitHub Actions)
+## Adopt it in steps
+
+Nobody adds a gate that might block their deploys in week one, so start by watching:
+
+1. **Try it (a few minutes).** Copy [examples/try-it.yml](examples/try-it.yml) into `.github/workflows/`, open Actions, click "Try Soak Gate", and paste a staging URL you own. It runs a passive scan (no attack traffic) and reports findings without blocking anything.
+2. **Report on every release.** Add the step below to your pipeline with `scan: baseline` and `report-only: true`. For a week or two, see what it *would* have blocked, then fix or accept those.
+3. **Gate.** Remove `report-only`. Unaccepted high-risk findings now block promotion.
+4. **Full soak.** Switch to `scan: full` and add the soak timer and parallel tracks below. Feed in other scanners through [SARIF](#bring-your-own-scanner-sarif) whenever you like.
+
+## Full pipeline (GitHub Actions)
 
 1. In **Settings → Environments**, create `soak` with a wait timer (e.g. 120 min) and `production` with required reviewers if you want them. Turn off admin bypass on both. Wait timers and reviewers need a public repo, or GitHub Enterprise for private repos; otherwise see [choosing the soak length](docs/pattern.md#choosing-the-soak-length).
 2. Copy [examples/release.yml](examples/release.yml) to `.github/workflows/` and swap in your deploy and test commands.
@@ -78,6 +87,7 @@ It runs an [OWASP ZAP](https://www.zaproxy.org/) scan against the deployed candi
 | `scan` | `full` | `baseline` is passive; `full` sends real attack traffic to `target`; `none` skips ZAP and gates only on `sarif`. |
 | `sarif` | | SARIF 2.1.0 files from earlier steps, whitespace- or newline-separated; globs allowed. See below. |
 | `fail-on` | `high` | Lowest risk that blocks. |
+| `report-only` | `false` | `true` reports what would block without failing the job. Gate errors (a missing report, a failed scan) still fail it. |
 | `accepted` | `.soakgate/accepted.toml` | Accepted-findings file. |
 | `zap-args` | | Extra ZAP options, whitespace-separated, e.g. `-c rules.tsv -n app.context` (paths relative to the workspace). |
 | `report-name` | `soakgate-report` | Artifact name; make it unique if you scan several targets in one run. |
@@ -117,7 +127,7 @@ How SARIF findings are judged:
 
 ## Status
 
-v0.2. The action covers web apps with ZAP and takes findings from any SARIF scanner. Ideas for next: a proof convention so tools that confirm an exploit can say so, and baseline diffing against the last promoted release. Issues and critique welcome, especially "we tried this and here's what broke".
+v0.2. The action covers web apps with ZAP, takes findings from any SARIF scanner, and can run report-only while you build trust in it. Ideas for next: a proof convention so tools that confirm an exploit can say so, and baseline diffing against the last promoted release. Issues and critique welcome, especially "we tried this and here's what broke".
 
 ## License
 
