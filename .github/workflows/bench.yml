@@ -67,7 +67,7 @@ jobs:
             start: docker run -d -p 3005:2368 -e NODE_ENV=development -e url=http://localhost:3005 ghost
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Start ${{ matrix.app }}
         env:
@@ -114,9 +114,12 @@ jobs:
           SCAN: ${{ matrix.scan }}
           T0: ${{ steps.t0.outputs.t }}
           TARGET: http://localhost:${{ matrix.port }}
-        run: python3 bench/bench.py record "$APP" "$SCAN" "$(( $(date +%s) - ${T0:-$(date +%s)} ))" soakgate-out/report.json bench-out "$TARGET"
+        run: |
+          python3 bench/bench.py record "$APP" "$SCAN" "$(( $(date +%s) - ${T0:-$(date +%s)} ))" soakgate-out/report.json bench-out "$TARGET"
+          mkdir -p bench-out/raw
+          if [ -f soakgate-out/report.json ]; then cp soakgate-out/report.json "bench-out/raw/$APP.json"; fi
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: bench-${{ matrix.app }}
@@ -129,19 +132,20 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
         with:
           pattern: bench-*
           path: bench-out
           merge-multiple: true
       - run: |
           python3 bench/bench.py table bench-out > bench/results.md
+          mkdir -p bench/reports && cp bench-out/raw/*.json bench/reports/ 2>/dev/null || true
           cat bench/results.md >> "$GITHUB_STEP_SUMMARY"
       # Commit the table back so results can be read with a plain git fetch.
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add bench/results.md
+          git add bench/results.md bench/reports
           git commit -m "Bench results for ${GITHUB_SHA::7}" || exit 0
           git push
