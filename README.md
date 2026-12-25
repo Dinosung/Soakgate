@@ -119,6 +119,10 @@ How SARIF findings are judged:
 - **Accepting** works in the same `accepted.toml`, with three optional keys, `tool` (the scanner's name), `path` (a file-path prefix) and `fingerprint` (one exact finding, even when its line moves), plus an `id` ending in `/*` to cover a rule family. A `path` or `url` entry accepts a finding only if every one of its locations is under that prefix. An unknown key is an error, so a typo can't silently widen an acceptance.
 - **It fails closed:** a missing file, a glob that matches nothing, invalid JSON, a version other than 2.1.0, a run with no results array, or a run whose scanner reports `executionSuccessful: false` all fail the gate instead of passing it. A scanner that exits non-zero on findings needs `continue-on-error: true`, so the gate still runs and decides.
 
+## Other CI systems
+
+`gate.py` is one standard-library Python file, so it runs anywhere: download it at a pinned commit and point it at a ZAP report, SARIF files or both. [recipes/gitlab-ci.yml](recipes/gitlab-ci.yml) is a GitLab CI job to start from. More recipes are welcome.
+
 ## What it is not
 
 - **Not a pentest.** Automated scanners find a known class of issues. Keep your human testers for logic flaws and chained attacks.
