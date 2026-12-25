@@ -1,0 +1,24 @@
+# Soak Gate in GitLab CI: scan the staging deploy with OWASP ZAP, then gate the findings.
+# Add this job to your .gitlab-ci.yml after the job that deploys staging.
+# Not yet run in GitLab by the maintainer: if it needs a fix, please open an issue.
+soak-gate:
+  stage: soak                          # a stage after your staging deploy
+  image: ghcr.io/zaproxy/zaproxy:stable
+  timeout: 6h                          # capped by your runner's maximum timeout
+  variables:
+    TARGET: https://staging.example.com   # the staging URL, never production
+    SCAN: zap-full-scan.py                # or zap-baseline.py for a passive scan in minutes
+    SOAKGATE_SHA: 9bfafb254605a9b108261b53dfc10bd9730763d7
+  script:
+    # gate.py is one standard-library file; pinning the commit makes the download immutable.
+    - python3 -c "import urllib.request as u; u.urlretrieve('https://raw.githubusercontent.com/Dinosung/soakgate/$SOAKGATE_SHA/gate.py', 'gate.py')"
+    - mkdir -p /zap/wrk
+    - rc=0; $SCAN -t "$TARGET" -J report.json -r report.html -I || rc=$?
+    # ZAP exits 0-2 for pass/fail/warn; the gate decides. 3 or more means the scan itself broke.
+    - if [ "$rc" -ge 3 ] || [ ! -s /zap/wrk/report.json ]; then echo "ZAP scan did not complete (exit $rc)"; exit 1; fi
+    - cp /zap/wrk/report.json /zap/wrk/report.html .
+    # Add --report-only while you build trust, or --sarif other.sarif to gate another scanner too.
+    - python3 gate.py report.json --target "$TARGET" --fail-on high --accepted .soakgate/accepted.toml
+  artifacts:
+    when: always
+    paths: [report.json, report.html]

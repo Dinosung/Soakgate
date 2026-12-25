@@ -7,7 +7,7 @@ jobs:
   unit:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: python3 -m unittest discover -s tests -v
 
   e2e:
@@ -18,7 +18,7 @@ jobs:
         image: nginx:alpine
         ports: ["8080:80"]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: ./
         with:
           target: http://localhost:8080
@@ -29,7 +29,7 @@ jobs:
   sarif:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - id: gate
         uses: ./
         continue-on-error: true

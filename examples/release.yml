@@ -25,7 +25,7 @@ jobs:
     outputs:
       url: ${{ steps.deploy.outputs.url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - id: deploy
         run: |
           ./deploy.sh staging
@@ -44,7 +44,7 @@ jobs:
     needs: deploy-staging
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: ./smoke-tests.sh "$URL"
         env:
           URL: ${{ needs.deploy-staging.outputs.url }}
@@ -55,8 +55,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
-      - uses: actions/checkout@v4
-      - uses: Dinosung/soakgate@67da8a86ca2394a034b7720521e94489b4d59cfd
+      - uses: actions/checkout@v7
+      - uses: Dinosung/soakgate@9bfafb254605a9b108261b53dfc10bd9730763d7
         with:
           target: ${{ needs.deploy-staging.outputs.url }}
           scan: full
@@ -67,6 +67,6 @@ jobs:
     runs-on: ubuntu-latest
     environment: production
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # Ship the exact artifact that soaked (same image digest), not a rebuild from source.
       - run: ./deploy.sh production
