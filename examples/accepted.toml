@@ -10,3 +10,11 @@ owner = "@platform-team"
 expires = 2027-03-01
 # Without url, the entry accepts this rule on every page. Scope it when you can:
 url = "https://staging.example.com/legacy/"
+
+[[accept]]
+tool = "Trivy"   # scope SARIF entries to one tool: rule ids from different tools can collide
+id = "CVE-2024-0002"
+path = "services/legacy/"
+reason = "no fixed version yet; the service is retired in SEC-140"
+owner = "@platform-team"
+expires = 2027-02-15

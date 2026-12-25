@@ -1,6 +1,7 @@
 import contextlib
 import datetime
 import io
+import json
 import os
 import sys
 import tempfile
@@ -84,6 +85,179 @@ class GateTest(unittest.TestCase):
                 self.assertEqual(gate.main([path, "--target", "http://staging.example.com"], today=TODAY), 0)
                 self.assertEqual(gate.main([path, "--target", "https://cdn.example.net"], today=TODAY), 1)
                 self.assertEqual(gate.main([REPORT, "--target", "https://typo.example.com"], today=TODAY), 2)
+
+
+TRIVY = os.path.join(os.path.dirname(__file__), "fixtures", "trivy.sarif")
+
+
+def sarif(d, results, rules=(), tool="Tool", version="2.1.0", ok=True, name="r.sarif"):
+    path = os.path.join(d, name)
+    report = {"version": version, "runs": [{
+        "tool": {"driver": {"name": tool, "rules": list(rules)}},
+        "invocations": [{"executionSuccessful": ok}], "results": list(results)}]}
+    with open(path, "w") as f:
+        json.dump(report, f)
+    return path
+
+
+def rule(rid, score=None, level=None):
+    r = {"id": rid}
+    if score is not None:
+        r["properties"] = {"security-severity": score}
+    if level:
+        r["defaultConfiguration"] = {"level": level}
+    return r
+
+
+def result(rid, path="src/app.py", **extra):
+    return {"ruleId": rid, "message": {"text": rid},
+            "locations": [{"physicalLocation": {"artifactLocation": {"uri": path}, "region": {"startLine": 1}}}], **extra}
+
+
+def gate_run(argv, accepted=None):
+    with tempfile.TemporaryDirectory() as d:
+        if accepted is not None:
+            acc = os.path.join(d, "accepted.toml")
+            with open(acc, "w") as f:
+                f.write(accepted)
+            argv = [*argv, "--accepted", acc]
+        with contextlib.redirect_stdout(io.StringIO()):
+            return gate.main(argv, today=TODAY)
+
+
+def entry(**keys):
+    keys = {"reason": "r", "owner": "@o", "expires": "2027-01-01", **keys}
+    return "[[accept]]\n" + "".join(f'{k} = "{v}"\n' for k, v in keys.items())
+
+
+class SarifTest(unittest.TestCase):
+    def setUp(self):
+        for var in ("GITHUB_STEP_SUMMARY", "GITHUB_OUTPUT"):
+            os.environ.pop(var, None)
+        self.tmp = tempfile.TemporaryDirectory()
+        self.d = self.tmp.name
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_trivy_report_blocks_on_its_critical(self):
+        self.assertEqual(gate_run(["--sarif", TRIVY]), 1)
+        self.assertEqual(gate_run(["--sarif", TRIVY], accepted=entry(tool="trivy", id="CVE-2024-0001")), 0)
+
+    def test_level_alone_caps_at_medium(self):
+        p = sarif(self.d, [result("E", level="error"), result("W", level="warning")])
+        self.assertEqual(gate_run(["--sarif", p, "--fail-on", "high"]), 0)
+        self.assertEqual(gate_run(["--sarif", p, "--fail-on", "medium"]), 1)
+
+    def test_result_score_overrides_rule_score(self):
+        low_rule = sarif(self.d, [result("R", properties={"security-severity": "8.1"})], [rule("R", "2.0")], name="a.sarif")
+        high_rule = sarif(self.d, [result("R", properties={"security-severity": "1.0"})], [rule("R", "9.0")], name="b.sarif")
+        self.assertEqual(gate_run(["--sarif", low_rule]), 1)
+        self.assertEqual(gate_run(["--sarif", high_rule]), 0)
+
+    def test_suppressions(self):
+        hi = [rule("R", "9.0")]
+        for sup, code in (({"kind": "inSource"}, 0), ({"kind": "external", "status": "accepted"}, 0),
+                          ({"kind": "external", "status": "underReview"}, 1)):
+            p = sarif(self.d, [result("R", suppressions=[sup])], hi)
+            self.assertEqual(gate_run(["--sarif", p]), code, sup)
+
+    def test_kinds(self):
+        hi = [rule("R", "9.0")]
+        self.assertEqual(gate_run(["--sarif", sarif(self.d, [result("R", kind="pass")], hi)]), 0)
+        self.assertEqual(gate_run(["--sarif", sarif(self.d, [result("R", kind="review")], hi)]), 0)
+
+    def test_acceptance_keys(self):
+        p = sarif(self.d, [result("auth/high", path="app/api/x.ts", partialFingerprints={"tryx/v1": "abc123"})],
+                  [rule("auth/high", "8.0")], tool="Scanner")
+        self.assertEqual(gate_run(["--sarif", p]), 1)
+        for e in (entry(tool="Scanner", id="auth/high"), entry(id="auth/*"), entry(id="auth/high", path="app/"),
+                  entry(id="auth/high", fingerprint="abc123")):
+            self.assertEqual(gate_run(["--sarif", p], accepted=e), 0, e)
+        for e in (entry(id="auth/high", path="lib/"), entry(id="auth/high", fingerprint="zzz"),
+                  entry(id="auth/high", expires="2026-12-14"), entry(id="au/*")):
+            self.assertEqual(gate_run(["--sarif", p], accepted=e), 1, e)
+
+    def test_tool_scoped_acceptance(self):
+        a = sarif(self.d, [result("X1")], [rule("X1", "9.0")], tool="ToolA", name="a.sarif")
+        b = sarif(self.d, [result("X1")], [rule("X1", "9.0")], tool="ToolB", name="b.sarif")
+        self.assertEqual(gate_run(["--sarif", a, "--sarif", b], accepted=entry(tool="ToolA", id="X1")), 1)
+        self.assertEqual(gate_run(["--sarif", a], accepted=entry(tool="ToolA", id="X1")), 0)
+
+    def test_errors_fail_closed(self):
+        bad = os.path.join(self.d, "bad.sarif")
+        with open(bad, "w") as f:
+            f.write("{not json")
+        for argv in (["--sarif", os.path.join(self.d, "missing.sarif")], ["--sarif", os.path.join(self.d, "*.nothing")],
+                     ["--sarif", bad], ["--sarif", sarif(self.d, [], version="2.0.0")],
+                     ["--sarif", sarif(self.d, [], ok=False)], []):
+            self.assertEqual(gate_run(argv), 2, argv)
+        self.assertEqual(gate_run(["--sarif", TRIVY], accepted=entry(id="X", fingerprnt="abc")), 2)
+
+    def test_zap_plus_two_sarif_files(self):
+        a = sarif(self.d, [result("A")], [rule("A", "9.0")], name="a.sarif")
+        os.environ["GITHUB_OUTPUT"] = os.path.join(self.d, "out")
+        self.assertEqual(gate_run([REPORT, "--sarif", a, "--sarif", TRIVY]), 1)
+        with open(os.environ["GITHUB_OUTPUT"]) as f:
+            self.assertEqual(f.read(), "blocking=3\n")
+
+    def test_glob_and_empty_report(self):
+        sarif(self.d, [], name="x.sarif")
+        self.assertEqual(gate_run(["--sarif", os.path.join(self.d, "*.sarif")]), 0)
+
+    def test_scoped_acceptance_needs_a_matching_location(self):
+        hi = [rule("R", "9.0")]
+        for res in ({"ruleId": "R", "message": {"text": "x"}}, result("R", path="https://other.example/x"),
+                    {"ruleId": "R", "message": {"text": "x"}, "locations": [
+                        {"physicalLocation": {"artifactLocation": {"uri": "services/legacy/a.py"}}},
+                        {"physicalLocation": {"artifactLocation": {"uri": "src/b.py"}}}]}):
+            p = sarif(self.d, [res], hi)
+            self.assertEqual(gate_run(["--sarif", p], accepted=entry(id="R", path="services/legacy/")), 1, res)
+            self.assertEqual(gate_run(["--sarif", p], accepted=entry(id="R", url="https://staging.example.com")), 1, res)
+
+    def test_negative_rule_index_uses_no_rule(self):
+        p = sarif(self.d, [{"ruleIndex": -1, "level": "error", "message": {"text": "x"}}], [rule("A", "9.0"), rule("B", "1.0")])
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            gate.main(["--sarif", p, "--fail-on", "low"], today=TODAY)
+        self.assertIn("| medium |", out.getvalue())  # level alone, not rule B's low score
+
+    def test_rules_in_tool_extensions(self):
+        path = os.path.join(self.d, "codeql.sarif")
+        report = {"version": "2.1.0", "runs": [{"tool": {
+            "driver": {"name": "CodeQL", "rules": [{"id": "decoy", "properties": {"security-severity": "1.0"}}]},
+            "extensions": [{"name": "codeql/python-queries", "rules": [
+                {"id": "py/sql-injection", "properties": {"security-severity": "8.8"}}]}]},
+            "results": [{"ruleId": "py/sql-injection", "rule": {"id": "py/sql-injection", "index": 0, "toolComponent": {"index": 0}},
+                         "ruleIndex": 0, "level": "error", "message": {"text": "x"}}]}]}
+        with open(path, "w") as f:
+            json.dump(report, f)
+        self.assertEqual(gate_run(["--sarif", path]), 1)
+
+    def test_missing_results_fails_closed(self):
+        path = os.path.join(self.d, "nores.sarif")
+        with open(path, "w") as f:
+            json.dump({"version": "2.1.0", "runs": [{"tool": {"driver": {"name": "T"}}}]}, f)
+        self.assertEqual(gate_run(["--sarif", path]), 2)
+
+    def test_unknown_kind_can_block(self):
+        self.assertEqual(gate_run(["--sarif", sarif(self.d, [result("R", kind="Fail")], [rule("R", "9.0")])]), 1)
+
+    def test_report_only(self):
+        os.environ["GITHUB_OUTPUT"] = os.path.join(self.d, "out")
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(gate.main(["--sarif", TRIVY, "--report-only"], today=TODAY), 0)
+        self.assertIn("would block (report-only)", out.getvalue())
+        with open(os.environ["GITHUB_OUTPUT"]) as f:
+            self.assertEqual(f.read(), "blocking=1\n")
+        self.assertEqual(gate_run(["--sarif", os.path.join(self.d, "none.sarif"), "--report-only"]), 2)
+
+    def test_standard_library_only(self):
+        import ast
+        with open(gate.__file__) as f:
+            tree = ast.parse(f.read())
+        names = {a.name.split(".")[0] for n in ast.walk(tree) if isinstance(n, ast.Import) for a in n.names}
+        names |= {n.module.split(".")[0] for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)}
+        self.assertTrue(names <= set(sys.stdlib_module_names), names - set(sys.stdlib_module_names))
 
 
 if __name__ == "__main__":

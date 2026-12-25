@@ -25,3 +25,31 @@ jobs:
           scan: baseline
           fail-on: high
           zap-args: -c tests/fixtures/rules.tsv
+
+  sarif:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: gate
+        uses: ./
+        continue-on-error: true
+        with:
+          scan: none
+          sarif: tests/fixtures/trivy.sarif
+      - name: Expect exactly one blocking finding
+        env:
+          BLOCKING: ${{ steps.gate.outputs.blocking }}
+        run: |
+          [ "$BLOCKING" = 1 ] || { echo "::error::expected 1 blocking finding, got '$BLOCKING'"; exit 1; }
+      - id: report
+        uses: ./
+        with:
+          scan: none
+          sarif: tests/fixtures/trivy.sarif
+          report-only: true
+          report-name: soakgate-report-only
+      - name: Expect report-only to pass but still count it
+        env:
+          BLOCKING: ${{ steps.report.outputs.blocking }}
+        run: |
+          [ "$BLOCKING" = 1 ] || { echo "::error::expected 1 would-block finding, got '$BLOCKING'"; exit 1; }

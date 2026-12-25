@@ -23,6 +23,26 @@ flowchart LR
 
 None of the parts are new: bake time, progressive delivery, DAST in CI. The pattern is the composition and the opinionated defaults below. Full rationale: [docs/pattern.md](docs/pattern.md).
 
+## Benchmark
+
+We ran Soak Gate against throwaway instances of popular open-source apps, started from their official Docker images on GitHub-hosted runners (December 2026). Only findings on the app under test were counted.
+
+| App | Scan | Minutes | Gate | High | Medium | Low |
+|---|---|---|---|---|---|---|
+| OWASP Juice Shop (deliberately vulnerable control) | full, active, AJAX spider | 58.1 | **blocked** | 3 | 5 | 8 |
+| Gitea | baseline, passive | 1.4 | passed | 0 | 4 | 4 |
+| Grafana | baseline, passive | 1.3 | passed | 0 | 1 | 6 |
+| Keycloak | baseline, passive | 0.8 | passed | 0 | 4 | 4 |
+| Ghost | baseline, passive | 0.9 | passed | 0 | 4 | 7 |
+| WordPress | baseline, passive | 0.9 | **blocked** | 1 | 7 | 10 |
+
+- **It catches real issues.** The active scan of Juice Shop found SQL injection and an open redirect, and the gate blocked.
+- **It doesn't block on noise.** On Gitea, Grafana, Keycloak and Ghost the passive scan found no highs. The mediums were mostly missing or weak security headers (CSP, clickjacking, cross-origin policies), plus missing anti-CSRF tokens on Gitea and missing Subresource Integrity on Ghost. They are reported in the summary but never block.
+- **The WordPress block is the accept-or-fix workflow in action.** ZAP flagged the PHP version the official image advertises (it also sends `X-Powered-By`). Hide it (`expose_php = Off`) or accept the finding with an owner and an expiry.
+- **Limits:** scans were unauthenticated, so the passive runs cover public pages only. Ghost and Keycloak ran in development mode. Results reflect each image's latest version on the run date.
+
+Reproduce it with the workflow on the [`bench` branch](https://github.com/Dinosung/soakgate/tree/bench); raw results are in [`bench/results.md`](https://github.com/Dinosung/soakgate/blob/bench/bench/results.md).
+
 ## Defaults
 
 | Knob | Default | Why |
@@ -34,7 +54,16 @@ None of the parts are new: bake time, progressive delivery, DAST in CI. The patt
 | Releases in flight | one at a time; newer merges batch behind it | A busy repo still ships: the soak doesn't restart on every merge. |
 | Emergency fix | skip the timer with approval, never the scan | See [hotfix lane](docs/pattern.md#hotfix-lane). |
 
-## Quickstart (GitHub Actions)
+## Adopt it in steps
+
+Nobody adds a gate that might block their deploys in week one, so start by watching:
+
+1. **Try it (a few minutes).** Copy [examples/try-it.yml](examples/try-it.yml) into `.github/workflows/`, open Actions, click "Try Soak Gate", and paste a staging URL you own. It runs a passive scan (no attack traffic) and reports findings without blocking anything.
+2. **Report on every release.** Add the step below to your pipeline with `scan: baseline` and `report-only: true`. For a week or two, see what it *would* have blocked, then fix or accept those.
+3. **Gate.** Remove `report-only`. Unaccepted high-risk findings now block promotion.
+4. **Full soak.** Switch to `scan: full` and add the soak timer and parallel tracks below. Feed in other scanners through [SARIF](#bring-your-own-scanner-sarif) whenever you like.
+
+## Full pipeline (GitHub Actions)
 
 1. In **Settings → Environments**, create `soak` with a wait timer (e.g. 120 min) and `production` with required reviewers if you want them. Turn off admin bypass on both. Wait timers and reviewers need a public repo, or GitHub Enterprise for private repos; otherwise see [choosing the soak length](docs/pattern.md#choosing-the-soak-length).
 2. Copy [examples/release.yml](examples/release.yml) to `.github/workflows/` and swap in your deploy and test commands.
@@ -43,7 +72,7 @@ None of the parts are new: bake time, progressive delivery, DAST in CI. The patt
 The security track is one step:
 
 ```yaml
-- uses: Dinosung/soakgate@v0.1.0
+- uses: Dinosung/soakgate@67da8a86ca2394a034b7720521e94489b4d59cfd
   with:
     target: https://staging.example.com
     scan: full        # or baseline for a passive scan in minutes
@@ -54,15 +83,41 @@ It runs an [OWASP ZAP](https://www.zaproxy.org/) scan against the deployed candi
 
 | Input | Default | |
 |---|---|---|
-| `target` | required | URL of the staging deployment. Never point it at production. |
-| `scan` | `full` | `baseline` is passive; `full` sends real attack traffic to `target`. |
+| `target` | | URL of the staging deployment; required unless `scan: none`. Never point it at production. |
+| `scan` | `full` | `baseline` is passive; `full` sends real attack traffic to `target`; `none` skips ZAP and gates only on `sarif`. |
+| `sarif` | | SARIF 2.1.0 files from earlier steps, whitespace- or newline-separated; globs allowed. See below. |
 | `fail-on` | `high` | Lowest risk that blocks. |
+| `report-only` | `false` | `true` reports what would block without failing the job. Gate errors (a missing report, a failed scan) still fail it. |
 | `accepted` | `.soakgate/accepted.toml` | Accepted-findings file. |
 | `zap-args` | | Extra ZAP options, whitespace-separated, e.g. `-c rules.tsv -n app.context` (paths relative to the workspace). |
 | `report-name` | `soakgate-report` | Artifact name; make it unique if you scan several targets in one run. |
 | `zap-image` | `ghcr.io/zaproxy/zaproxy:stable` | Pin a version for reproducible runs. |
 
-Output: `blocking`, the number of blocking findings. Needs Docker and Python 3.11+ on the runner (`ubuntu-latest` has both).
+Pin the action to a full commit SHA, as above, rather than a tag: GitHub recommends it for third-party actions, and a security gate should follow its own advice.
+
+Output: `blocking`, the number of blocking findings across all inputs. Needs Docker (for ZAP) and Python 3.11+ on the runner (`ubuntu-latest` has both).
+
+## Bring your own scanner (SARIF)
+
+Any scanner that writes [SARIF 2.1.0](https://docs.oasis-open.org/sarif/sarif/v2.1.0/sarif-v2.1.0.html) can feed the same gate, beside ZAP or instead of it. Run the scanner as its own step, then hand the file over:
+
+```yaml
+- name: Dependency scan
+  run: docker run --rm -v "$PWD:/src" aquasec/trivy fs --format sarif --output /src/trivy.sarif /src
+- uses: Dinosung/soakgate@67da8a86ca2394a034b7720521e94489b4d59cfd
+  with:
+    target: https://staging.example.com
+    scan: full          # or none to gate on SARIF alone
+    sarif: trivy.sarif  # several files or globs: reports/*.sarif
+```
+
+How SARIF findings are judged:
+
+- **Risk** comes from `security-severity` (on the result, else its rule), in GitHub code scanning's bands: 7.0+ high, 4.0–6.9 medium, 0.1–3.9 low. A finding with only a `level` caps at medium, because many tools use `error` for lint and code quality; only a real score reaches high.
+- **In-source suppressions** never block, but they carry no owner or expiry, so the summary lists them in their own table with a count.
+- **Kinds:** `pass` and `notApplicable` are skipped; `review`, `open` and `informational` are shown and never block.
+- **Accepting** works in the same `accepted.toml`, with three optional keys, `tool` (the scanner's name), `path` (a file-path prefix) and `fingerprint` (one exact finding, even when its line moves), plus an `id` ending in `/*` to cover a rule family. A `path` or `url` entry accepts a finding only if every one of its locations is under that prefix. An unknown key is an error, so a typo can't silently widen an acceptance.
+- **It fails closed:** a missing file, a glob that matches nothing, invalid JSON, a version other than 2.1.0, a run with no results array, or a run whose scanner reports `executionSuccessful: false` all fail the gate instead of passing it. A scanner that exits non-zero on findings needs `continue-on-error: true`, so the gate still runs and decides.
 
 ## What it is not
 
@@ -72,7 +127,7 @@ Output: `blocking`, the number of blocking findings. Needs Docker and Python 3.1
 
 ## Status
 
-v0.1. The pattern doc is the main thing; the action covers web apps with ZAP. Ideas for next: SARIF input so any scanner can feed the gate, and baseline diffing against the last promoted release. Issues and critique welcome, especially "we tried this and here's what broke".
+v0.2. The action covers web apps with ZAP, takes findings from any SARIF scanner, and can run report-only while you build trust in it. Ideas for next: a proof convention so tools that confirm an exploit can say so, and baseline diffing against the last promoted release. Issues and critique welcome, especially "we tried this and here's what broke".
 
 ## License
 

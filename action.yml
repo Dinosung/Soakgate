@@ -1,19 +1,25 @@
 name: Soak Gate
-description: Deep-scan a deployed release candidate during its staging soak and block promotion on unaccepted findings.
+description: Deep-scan a release candidate during its staging soak, gate ZAP and any SARIF scanner's findings, and block promotion on unaccepted ones.
 branding:
   icon: shield
   color: orange
 
 inputs:
   target:
-    description: URL of the deployed release candidate (staging, never production).
-    required: true
+    description: URL of the deployed release candidate (staging, never production). Required unless scan is none.
+    default: ""
   scan:
-    description: "baseline (passive, a few minutes) or full (active attacks, long-running)."
+    description: "baseline (passive, a few minutes), full (active attacks, long-running), or none (skip ZAP and gate only on sarif)."
     default: full
+  sarif:
+    description: SARIF 2.1.0 files from earlier steps to gate on, whitespace- or newline-separated, relative to the workspace. Globs allowed.
+    default: ""
   fail-on:
     description: "Lowest risk that blocks promotion: low, medium or high."
     default: high
+  report-only:
+    description: "true to report what would block without failing the job. Gate errors still fail it."
+    default: "false"
   accepted:
     description: Path to the accepted-findings TOML file.
     default: .soakgate/accepted.toml
@@ -36,6 +42,7 @@ runs:
   using: composite
   steps:
     - name: Scan
+      if: inputs.scan != 'none'
       shell: bash
       env:
         TARGET: ${{ inputs.target }}
@@ -46,8 +53,9 @@ runs:
         case "$SCAN" in
           baseline) script=zap-baseline.py ;;
           full) script=zap-full-scan.py ;;
-          *) echo "::error::scan must be 'baseline' or 'full'"; exit 1 ;;
+          *) echo "::error::scan must be 'baseline', 'full' or 'none'"; exit 1 ;;
         esac
+        [ -n "$TARGET" ] || { echo "::error::target is required when scan is $SCAN"; exit 1; }
         mkdir -p soakgate-out
         chmod a+w soakgate-out  # ZAP runs as its own non-root user
         read -ra extra <<< "$ZAP_ARGS"
@@ -77,4 +85,13 @@ runs:
         FAIL_ON: ${{ inputs.fail-on }}
         ACCEPTED: ${{ inputs.accepted }}
         TARGET: ${{ inputs.target }}
-      run: python3 "$GITHUB_ACTION_PATH/gate.py" soakgate-out/report.json --fail-on "$FAIL_ON" --accepted "$ACCEPTED" --target "$TARGET"
+        SCAN: ${{ inputs.scan }}
+        SARIF: ${{ inputs.sarif }}
+        REPORT_ONLY: ${{ inputs.report-only }}
+      run: |
+        args=()
+        [ "$REPORT_ONLY" != true ] || args+=(--report-only)
+        [ "$SCAN" = none ] || args+=(soakgate-out/report.json --target "$TARGET")
+        set -f  # gate.py expands globs itself, so a pattern that matches nothing fails the gate
+        for f in $SARIF; do args+=(--sarif "$f"); done
+        python3 "$GITHUB_ACTION_PATH/gate.py" "${args[@]}" --fail-on "$FAIL_ON" --accepted "$ACCEPTED"
