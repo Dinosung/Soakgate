@@ -62,7 +62,7 @@ Reproduce it with the workflow on the [`bench` branch](https://github.com/Dinosu
 
 Nobody adds a gate that might block their deploys in week one, so start by watching:
 
-1. **Try it (a few minutes).** Copy [examples/try-it.yml](examples/try-it.yml) into `.github/workflows/`, open Actions, click "Try Soak Gate", and paste a staging URL you own. It runs a passive scan (no attack traffic) and reports findings without blocking anything.
+1. **Try it (a few minutes).** Copy [examples/try-it.yml](examples/try-it.yml) into `.github/workflows/`, open Actions, click "Try Soak Gate", and paste a staging URL you own. It runs a passive scan (no attack traffic) and reports findings without blocking anything. No staging site? Leave the URL blank: demo mode scans a throwaway OWASP Juice Shop inside the runner.
 2. **Report on every release.** Add the step below to your pipeline with `scan: baseline` and `report-only: true`. For a week or two, see what it *would* have blocked, then fix or accept those.
 3. **Gate.** Remove `report-only`. Unaccepted high-risk findings now block promotion.
 4. **Full soak.** Switch to `scan: full` and add the soak timer and parallel tracks below. Feed in other scanners through [SARIF](#bring-your-own-scanner-sarif) whenever you like.

@@ -53,3 +53,27 @@ jobs:
           BLOCKING: ${{ steps.report.outputs.blocking }}
         run: |
           [ "$BLOCKING" = 1 ] || { echo "::error::expected 1 would-block finding, got '$BLOCKING'"; exit 1; }
+
+  # Keeps the starter workflow's demo claim true: a passive scan of Juice Shop would block at medium.
+  demo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          docker run -d -p 3000:3000 bkimminich/juice-shop
+          for _ in $(seq 1 60); do curl -fsS -o /dev/null http://localhost:3000 && exit 0; sleep 2; done
+          exit 1
+      - id: gate
+        uses: ./
+        with:
+          target: http://localhost:3000
+          scan: baseline
+          fail-on: medium
+          report-only: true
+          report-name: soakgate-demo
+      - name: Expect the demo to show at least one would-block finding
+        env:
+          BLOCKING: ${{ steps.gate.outputs.blocking }}
+        run: |
+          [ "${BLOCKING:-0}" -gt 0 ] || { echo "::error::demo found nothing at medium; fix examples/try-it.yml"; exit 1; }

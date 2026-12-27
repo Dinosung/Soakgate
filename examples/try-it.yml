@@ -1,13 +1,18 @@
 # Try Soak Gate in a few minutes: copy to .github/workflows/try-soakgate.yml, then
-# Actions -> "Try Soak Gate" -> Run workflow, and paste a staging URL you own.
-# It runs a passive scan (no attack traffic) and only reports: nothing is blocked.
+# Actions -> "Try Soak Gate" -> Run workflow.
+# With a URL: a passive scan (no attack traffic) of your staging site, report-only.
+# Without one: demo mode. It starts OWASP Juice Shop, a deliberately vulnerable app, inside the
+# runner and scans that, nothing outside the runner is touched. The demo lowers the bar to medium
+# so a passive scan shows a block in minutes; finding Juice Shop's SQL injection takes a full
+# active scan (about 45 minutes, see the README benchmark).
 name: Try Soak Gate
 on:
   workflow_dispatch:
     inputs:
       url:
-        description: Staging URL you own (never production)
-        required: true
+        description: Staging URL you own (never production). Leave blank for the demo.
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -18,8 +23,15 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
+      - name: Start the demo app
+        if: inputs.url == ''
+        run: |
+          docker run -d -p 3000:3000 bkimminich/juice-shop
+          for _ in $(seq 1 60); do curl -fsS -o /dev/null http://localhost:3000 && exit 0; sleep 2; done
+          echo "::error::Juice Shop did not start"; exit 1
       - uses: Dinosung/soakgate@9bfafb254605a9b108261b53dfc10bd9730763d7
         with:
-          target: ${{ inputs.url }}
+          target: ${{ inputs.url || 'http://localhost:3000' }}
           scan: baseline
+          fail-on: ${{ inputs.url && 'high' || 'medium' }}
           report-only: true
