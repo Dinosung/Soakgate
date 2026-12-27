@@ -13,18 +13,21 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     strategy:
       fail-fast: false
       matrix:
         include:
+          # Active scans run behind a proxy that adds a seeded SQL injection on the same origin
+          # (bench/canary.py, linked from every page). A scan that misses it was blind there.
           # Control: deliberately vulnerable, so a full scan should find highs.
           - app: juice-shop
             port: 3000
             health: /
             scan: full
             zap_args: -j -m 5
-            start: docker run -d -p 3000:3000 bkimminich/juice-shop
+            upstream: app:3000
+            start: docker run -d --name app --network bench bkimminich/juice-shop
           - app: gitea
             port: 3001
             health: /api/healthz
@@ -35,19 +38,51 @@ jobs:
             health: /api/health
             scan: baseline
             start: docker run -d -p 3002:3000 grafana/grafana
-          # Active scans of two mature apps, same settings as the Juice Shop control: time and noise.
+          # Mature apps scanned as a logged-in admin, same settings as the control.
+          # Gitea: the proxy logs every request in as admin "bench" (reverse-proxy authentication).
           - app: gitea-active
             port: 3006
             health: /api/healthz
             scan: full
             zap_args: -j -m 5
-            start: docker run -d -p 3006:3000 -e GITEA__security__INSTALL_LOCK=true gitea/gitea
+            upstream: app:3000
+            proxy_user: bench
+            start: >-
+              docker run -d --name app --network bench -e GITEA__security__INSTALL_LOCK=true
+              -e GITEA__server__ROOT_URL=http://localhost:3006/
+              -e GITEA__service__ENABLE_REVERSE_PROXY_AUTHENTICATION=true
+              -e GITEA__service__ENABLE_REVERSE_PROXY_AUTHENTICATION_API=true
+              -e GITEA__admin__USER_DISABLED_FEATURES=change_username,deletion
+              -e 'GITEA__security__REVERSE_PROXY_TRUSTED_PROXIES=*' gitea/gitea
+            prepare: |
+              for _ in $(seq 1 10); do
+                docker exec -u git app gitea admin user create --admin --username bench --password bench-only-pw1 \
+                  --email bench@example.com --must-change-password=false && break
+                sleep 3
+              done
+              curl -fsS -u bench:bench-only-pw1 -H 'Content-Type: application/json' \
+                -d '{"name":"demo","auto_init":true}' http://localhost:3006/api/v1/user/repos > /dev/null
+            # Logged in as admin? Settings redirects to the login page when anonymous. Checked before and after the scan.
+            verify: '[ "$(curl -s -o /dev/null -w "%{http_code}" http://localhost:3006/user/settings)" = 200 ]'
+          # Grafana: anonymous visitors get the org Admin role, so the scanner sees the whole app.
           - app: grafana-active
             port: 3007
             health: /api/health
             scan: full
             zap_args: -j -m 5
-            start: docker run -d -p 3007:3000 grafana/grafana
+            upstream: app:3000
+            start: >-
+              docker run -d --name app --network bench -e GF_AUTH_ANONYMOUS_ENABLED=true
+              -e GF_AUTH_ANONYMOUS_ORG_ROLE=Admin -e GF_SERVER_ROOT_URL=http://localhost:3007/ grafana/grafana
+            # Admin? Listing org users needs the Admin role. Checked before and after the scan.
+            verify: '[ "$(curl -s -o /dev/null -w "%{http_code}" http://localhost:3007/api/org/users)" = 200 ]'
+          - app: ghost-active
+            port: 3008
+            health: /
+            scan: full
+            zap_args: -j -m 5
+            upstream: app:2368
+            start: docker run -d --name app --network bench -e NODE_ENV=development -e url=http://localhost:3008 ghost
           - app: keycloak
             port: 3003
             health: /realms/master
@@ -82,10 +117,41 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      - name: Network for the proxy
+        if: matrix.upstream
+        run: docker network create bench
+
       - name: Start ${{ matrix.app }}
         env:
           START: ${{ matrix.start }}
         run: bash -ec "$START"
+
+      - name: Proxy with the seeded bug
+        if: matrix.upstream
+        env:
+          UPSTREAM: ${{ matrix.upstream }}
+          PORT: ${{ matrix.port }}
+          PROXY_USER: ${{ matrix.proxy_user }}
+        run: |
+          auth=""
+          if [ -n "$PROXY_USER" ]; then auth="proxy_set_header X-WEBAUTH-USER $PROXY_USER;"; fi
+          cat > nginx.conf <<CONF
+          server {
+            listen 80;
+            server_tokens off;
+            location /soak-canary { proxy_pass http://canary:8000; }
+            location / {
+              proxy_pass http://$UPSTREAM;
+              proxy_set_header Host \$http_host;
+              proxy_set_header Accept-Encoding "";
+              $auth
+              sub_filter '</body>' '<a href="/soak-canary?id=1">status</a></body>';
+              sub_filter_once on;
+            }
+          }
+          CONF
+          docker run -d --name canary --network bench -v "$PWD/bench/canary.py:/canary.py:ro" python:3.12-alpine python /canary.py
+          docker run -d --name proxy --network bench -p "$PORT:80" -v "$PWD/nginx.conf:/etc/nginx/conf.d/default.conf:ro" nginx:alpine
 
       - name: Wait until it answers
         env:
@@ -105,6 +171,12 @@ jobs:
           PREPARE: ${{ matrix.prepare }}
         run: bash -ec "$PREPARE"
 
+      - name: Logged in before the scan
+        if: matrix.verify
+        env:
+          VERIFY: ${{ matrix.verify }}
+        run: bash -ec "$VERIFY"
+
       - run: docker pull -q ghcr.io/zaproxy/zaproxy:stable
 
       - id: t0
@@ -113,12 +185,21 @@ jobs:
       - name: Soak Gate
         uses: ./
         continue-on-error: true
-        timeout-minutes: 100
+        timeout-minutes: 200
         with:
           target: http://localhost:${{ matrix.port }}
           scan: ${{ matrix.scan }}
           zap-args: ${{ matrix.zap_args }}
           report-name: report-${{ matrix.app }}
+
+      # Active scans can log the scanner out mid-run (e.g. by renaming its user). Record it rather than pass quietly.
+      - name: Still logged in after the scan
+        id: after
+        if: always() && matrix.verify
+        continue-on-error: true
+        env:
+          VERIFY: ${{ matrix.verify }}
+        run: bash -ec "$VERIFY"
 
       - name: Record
         if: always()
@@ -127,8 +208,10 @@ jobs:
           SCAN: ${{ matrix.scan }}
           T0: ${{ steps.t0.outputs.t }}
           TARGET: http://localhost:${{ matrix.port }}
+          SEEDED: ${{ matrix.upstream && 'yes' || 'no' }}
+          LOGIN: ${{ steps.after.outcome }}
         run: |
-          python3 bench/bench.py record "$APP" "$SCAN" "$(( $(date +%s) - ${T0:-$(date +%s)} ))" soakgate-out/report.json bench-out "$TARGET"
+          python3 bench/bench.py record "$APP" "$SCAN" "$(( $(date +%s) - ${T0:-$(date +%s)} ))" soakgate-out/report.json bench-out "$TARGET" "$SEEDED" "$LOGIN"
           mkdir -p bench-out/raw
           if [ -f soakgate-out/report.json ]; then cp soakgate-out/report.json "bench-out/raw/$APP.json"; fi
 
