@@ -44,7 +44,7 @@ jobs:
             port: 3006
             health: /api/healthz
             scan: full
-            zap_args: -j -m 5
+            zap_args: -m 5   # server-rendered, so the classic spider suffices; the AJAX spider crashed the logged-in run
             upstream: app:3000
             proxy_user: bench
             start: >-

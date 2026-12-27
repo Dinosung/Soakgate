@@ -6,7 +6,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from gate import RISKS, load_findings, host  # noqa: E402
+from gate import NOISY_ZAP_RULES, RISKS, host, load_findings  # noqa: E402
 
 
 def on_seed(uri):
@@ -23,10 +23,11 @@ def record(app, scan, seconds, report, out_dir, target, has_seed="no", login="")
                                              for f in own) else "MISSED"
         # The seeded bug is ours, not the app's: leave findings that only hit it out of the app's counts.
         result["findings"] = sorted(
-            ({"risk": f["risk"], "name": f["name"], "count": f["count"]}
+            ({"risk": f["risk"], "name": f["name"], "count": f["count"], "noisy": bool(f["ids"] & NOISY_ZAP_RULES)}
              for f in own if not (f["uris"] and all(map(on_seed, f["uris"])))),
             key=lambda f: -f["risk"])
-        result["status"] = "blocked" if any(f["risk"] == 3 for f in result["findings"]) else "passed"
+        # Same rule as the gate's default: known-noisy rules are advisory and don't block.
+        result["status"] = "blocked" if any(f["risk"] == 3 and not f["noisy"] for f in result["findings"]) else "passed"
         if login == "failure":
             result["status"] += " (login lost mid-scan)"
     else:
@@ -46,7 +47,8 @@ def table(in_dir):
     for r in rows:
         shown = [f for f in r["findings"] if f["risk"] >= 1]
         if shown:
-            out += ["", f"## {r['app']}", ""] + [f"- {RISKS[f['risk']]}: {f['name']} ({f['count']})" for f in shown]
+            out += ["", f"## {r['app']}", ""] + [f"- {RISKS[f['risk']]}: {f['name']} ({f['count']}){' [advisory]' if f.get('noisy') else ''}"
+                                                   for f in shown]
     return "\n".join(out) + "\n"
 
 
