@@ -42,8 +42,11 @@ def table(in_dir):
     out = ["# Soak Gate benchmark", "",
            "| App | Scan | Minutes | Seeded bug | Gate | High | Medium | Low | Info |", "|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
-        n = [sum(1 for f in r["findings"] if f["risk"] == i) for i in (3, 2, 1, 0)]
-        out.append(f"| {r['app']} | {r['scan']} | {r['minutes']} | {r.get('seed', '-')} | {r['status']} | " + " | ".join(map(str, n)) + " |")
+        # Advisory highs (known-noisy rules) don't block, so they are counted apart from High.
+        n = [sum(1 for f in r["findings"] if f["risk"] == i and not (i == 3 and f.get("noisy"))) for i in (3, 2, 1, 0)]
+        adv = sum(1 for f in r["findings"] if f["risk"] == 3 and f.get("noisy"))
+        status = r["status"] + (f" ({adv} advisory)" if adv else "")
+        out.append(f"| {r['app']} | {r['scan']} | {r['minutes']} | {r.get('seed', '-')} | {status} | " + " | ".join(map(str, n)) + " |")
     for r in rows:
         shown = [f for f in r["findings"] if f["risk"] >= 1]
         if shown:
