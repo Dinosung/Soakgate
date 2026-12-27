@@ -1,8 +1,8 @@
 {
 	"@programName": "ZAP",
 	"@version": "2.17.1",
-	"@generated": "Sun, 27 Dec 2026 17:33:46",
-	"created": "2026-12-27T17:33:46.214378673Z",
+	"@generated": "Sun, 27 Dec 2026 20:27:37",
+	"created": "2026-12-27T20:27:37.946508653Z",
 	"insights":[
 		{
 			"level": "Low",
@@ -111,7 +111,7 @@
 					"desc": "<p>The Content Security Policy fails to define one of the directives that has no fallback. Missing/excluding them is the same as allowing anything.</p>",
 					"instances":[ 
 						{
-							"id": "0",
+							"id": "1",
 							"uri": "http://localhost:3003",
 							"nodeName": "http:\/\/localhost:3003",
 							"method": "GET",
@@ -121,7 +121,7 @@
 							"otherinfo": "The directive(s): form-action, base-uri is/are among the directives that do not fallback to default-src."
 						},
 						{
-							"id": "14",
+							"id": "8",
 							"uri": "http://localhost:3003/admin/master/console/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/master\/console\/",
 							"method": "GET",
@@ -151,7 +151,7 @@
 					"desc": "<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks. Including (but not limited to) Cross Site Scripting (XSS), and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page \u2014 covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>",
 					"instances":[ 
 						{
-							"id": "1",
+							"id": "2",
 							"uri": "http://localhost:3003",
 							"nodeName": "http:\/\/localhost:3003",
 							"method": "GET",
@@ -161,7 +161,7 @@
 							"otherinfo": "The following directives either allow wildcard sources (or ancestors), are not defined, or are overly broadly defined:\nscript-src, style-src, img-src, connect-src, font-src, media-src, manifest-src, worker-src"
 						},
 						{
-							"id": "16",
+							"id": "9",
 							"uri": "http://localhost:3003/admin/master/console/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/master\/console\/",
 							"method": "GET",
@@ -191,7 +191,7 @@
 					"desc": "<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks. Including (but not limited to) Cross Site Scripting (XSS), and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page \u2014 covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>",
 					"instances":[ 
 						{
-							"id": "2",
+							"id": "3",
 							"uri": "http://localhost:3003",
 							"nodeName": "http:\/\/localhost:3003",
 							"method": "GET",
@@ -201,7 +201,7 @@
 							"otherinfo": "script-src includes unsafe-inline."
 						},
 						{
-							"id": "18",
+							"id": "11",
 							"uri": "http://localhost:3003/admin/master/console/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/master\/console\/",
 							"method": "GET",
@@ -231,7 +231,7 @@
 					"desc": "<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks. Including (but not limited to) Cross Site Scripting (XSS), and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page \u2014 covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>",
 					"instances":[ 
 						{
-							"id": "3",
+							"id": "4",
 							"uri": "http://localhost:3003",
 							"nodeName": "http:\/\/localhost:3003",
 							"method": "GET",
@@ -241,7 +241,7 @@
 							"otherinfo": "style-src includes unsafe-inline."
 						},
 						{
-							"id": "19",
+							"id": "12",
 							"uri": "http://localhost:3003/admin/master/console/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/master\/console\/",
 							"method": "GET",
@@ -271,7 +271,7 @@
 					"desc": "<p>Cross-Origin-Embedder-Policy header is a response header that prevents a document from loading any cross-origin resources that don't explicitly grant the document permission (using CORP or CORS).</p>",
 					"instances":[ 
 						{
-							"id": "8",
+							"id": "24",
 							"uri": "http://localhost:3003",
 							"nodeName": "http:\/\/localhost:3003",
 							"method": "GET",
@@ -281,7 +281,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "24",
+							"id": "19",
 							"uri": "http://localhost:3003/admin/master/console/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/master\/console\/",
 							"method": "GET",
@@ -311,7 +311,7 @@
 					"desc": "<p>Cross-Origin-Opener-Policy header is a response header that allows a site to control if others included documents share the same browsing context. Sharing the same browsing context with untrusted documents might lead to data leak.</p>",
 					"instances":[ 
 						{
-							"id": "9",
+							"id": "25",
 							"uri": "http://localhost:3003",
 							"nodeName": "http:\/\/localhost:3003",
 							"method": "GET",
@@ -321,7 +321,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "25",
+							"id": "20",
 							"uri": "http://localhost:3003/admin/master/console/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/master\/console\/",
 							"method": "GET",
@@ -351,7 +351,7 @@
 					"desc": "<p>Cross-Origin-Resource-Policy header is an opt-in header designed to counter side-channels attacks like Spectre. Resource should be specifically set as shareable amongst different origins.</p>",
 					"instances":[ 
 						{
-							"id": "7",
+							"id": "23",
 							"uri": "http://localhost:3003",
 							"nodeName": "http:\/\/localhost:3003",
 							"method": "GET",
@@ -361,7 +361,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "23",
+							"id": "17",
 							"uri": "http://localhost:3003/admin/master/console/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/master\/console\/",
 							"method": "GET",
@@ -372,8 +372,8 @@
 						},
 						{
 							"id": "27",
-							"uri": "http://localhost:3003/resources/vsm0n/admin/keycloak.v2/assets/main-DmoViYol.css",
-							"nodeName": "http:\/\/localhost:3003\/resources\/vsm0n\/admin\/keycloak.v2\/assets\/main-DmoViYol.css",
+							"uri": "http://localhost:3003/resources/ovwn5/admin/keycloak.v2/assets/main-DmoViYol.css",
+							"nodeName": "http:\/\/localhost:3003\/resources\/ovwn5\/admin\/keycloak.v2\/assets\/main-DmoViYol.css",
 							"method": "GET",
 							"param": "Cross-Origin-Resource-Policy",
 							"attack": "",
@@ -382,8 +382,8 @@
 						},
 						{
 							"id": "30",
-							"uri": "http://localhost:3003/resources/vsm0n/admin/keycloak.v2/assets/main-g4lhrGw7.js",
-							"nodeName": "http:\/\/localhost:3003\/resources\/vsm0n\/admin\/keycloak.v2\/assets\/main-g4lhrGw7.js",
+							"uri": "http://localhost:3003/resources/ovwn5/admin/keycloak.v2/assets/main-g4lhrGw7.js",
+							"nodeName": "http:\/\/localhost:3003\/resources\/ovwn5\/admin\/keycloak.v2\/assets\/main-g4lhrGw7.js",
 							"method": "GET",
 							"param": "Cross-Origin-Resource-Policy",
 							"attack": "",
@@ -391,9 +391,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "17",
-							"uri": "http://localhost:3003/resources/vsm0n/admin/keycloak.v2/favicon.svg",
-							"nodeName": "http:\/\/localhost:3003\/resources\/vsm0n\/admin\/keycloak.v2\/favicon.svg",
+							"id": "18",
+							"uri": "http://localhost:3003/resources/ovwn5/admin/keycloak.v2/favicon.svg",
+							"nodeName": "http:\/\/localhost:3003\/resources\/ovwn5\/admin\/keycloak.v2\/favicon.svg",
 							"method": "GET",
 							"param": "Cross-Origin-Resource-Policy",
 							"attack": "",
@@ -421,7 +421,7 @@
 					"desc": "<p>Permissions Policy Header is an added layer of security that helps to restrict from unauthorized access or usage of browser/client features by web resources. This policy ensures the user privacy by limiting or specifying the features of the browsers can be used by the web resources. Permissions Policy provides a set of standard HTTP headers that allow website owners to limit which features of browsers can be used by the page such as camera, microphone, location, full screen etc.</p>",
 					"instances":[ 
 						{
-							"id": "6",
+							"id": "22",
 							"uri": "http://localhost:3003",
 							"nodeName": "http:\/\/localhost:3003",
 							"method": "GET",
@@ -431,7 +431,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "22",
+							"id": "15",
 							"uri": "http://localhost:3003/admin/master/console/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/master\/console\/",
 							"method": "GET",
@@ -442,8 +442,8 @@
 						},
 						{
 							"id": "29",
-							"uri": "http://localhost:3003/resources/vsm0n/admin/keycloak.v2/assets/main-g4lhrGw7.js",
-							"nodeName": "http:\/\/localhost:3003\/resources\/vsm0n\/admin\/keycloak.v2\/assets\/main-g4lhrGw7.js",
+							"uri": "http://localhost:3003/resources/ovwn5/admin/keycloak.v2/assets/main-g4lhrGw7.js",
+							"nodeName": "http:\/\/localhost:3003\/resources\/ovwn5\/admin\/keycloak.v2\/assets\/main-g4lhrGw7.js",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -471,23 +471,23 @@
 					"desc": "<p>The application appears to be a modern web application. If you need to explore it automatically then the Client Spider may well be more effective than the standard one.</p>",
 					"instances":[ 
 						{
-							"id": "4",
+							"id": "5",
 							"uri": "http://localhost:3003",
 							"nodeName": "http:\/\/localhost:3003",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "<script type=\"importmap\">\n      {\n        \"imports\": {\n          \"react\": \"/resources/vsm0n/common/keycloak/vendor/react/react.production.min.js\",\n          \"react/jsx-runtime\": \"/resources/vsm0n/common/keycloak/vendor/react/react-jsx-runtime.production.min.js\",\n          \"react-dom\": \"/resources/vsm0n/common/keycloak/vendor/react-dom/react-dom.production.min.js\"\n        }\n      }\n    </script>",
+							"evidence": "<script type=\"importmap\">\n      {\n        \"imports\": {\n          \"react\": \"/resources/ovwn5/common/keycloak/vendor/react/react.production.min.js\",\n          \"react/jsx-runtime\": \"/resources/ovwn5/common/keycloak/vendor/react/react-jsx-runtime.production.min.js\",\n          \"react-dom\": \"/resources/ovwn5/common/keycloak/vendor/react-dom/react-dom.production.min.js\"\n        }\n      }\n    </script>",
 							"otherinfo": "No links have been found while there are scripts, which is an indication that this is a modern web application."
 						},
 						{
-							"id": "20",
+							"id": "13",
 							"uri": "http://localhost:3003/admin/master/console/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/master\/console\/",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "<script type=\"importmap\">\n      {\n        \"imports\": {\n          \"react\": \"/resources/vsm0n/common/keycloak/vendor/react/react.production.min.js\",\n          \"react/jsx-runtime\": \"/resources/vsm0n/common/keycloak/vendor/react/react-jsx-runtime.production.min.js\",\n          \"react-dom\": \"/resources/vsm0n/common/keycloak/vendor/react-dom/react-dom.production.min.js\"\n        }\n      }\n    </script>",
+							"evidence": "<script type=\"importmap\">\n      {\n        \"imports\": {\n          \"react\": \"/resources/ovwn5/common/keycloak/vendor/react/react.production.min.js\",\n          \"react/jsx-runtime\": \"/resources/ovwn5/common/keycloak/vendor/react/react-jsx-runtime.production.min.js\",\n          \"react-dom\": \"/resources/ovwn5/common/keycloak/vendor/react-dom/react-dom.production.min.js\"\n        }\n      }\n    </script>",
 							"otherinfo": "No links have been found while there are scripts, which is an indication that this is a modern web application."
 						}
 					],
@@ -511,7 +511,7 @@
 					"desc": "<p>The response contents are not storable by caching components such as proxy servers. If the response does not contain sensitive, personal or user-specific information, it may benefit from being stored and cached, to improve performance.</p>",
 					"instances":[ 
 						{
-							"id": "12",
+							"id": "7",
 							"uri": "http://localhost:3003",
 							"nodeName": "http:\/\/localhost:3003",
 							"method": "GET",
@@ -521,7 +521,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "13",
+							"id": "10",
 							"uri": "http://localhost:3003/admin/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/",
 							"method": "GET",
@@ -551,7 +551,7 @@
 					"desc": "<p>The response contents are storable by caching components such as proxy servers, and may be retrieved directly from the cache, rather than from the origin server by the caching servers, in response to similar requests from other users. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where \"shared\" caching servers such as \"proxy\" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>",
 					"instances":[ 
 						{
-							"id": "10",
+							"id": "6",
 							"uri": "http://localhost:3003/robots.txt",
 							"nodeName": "http:\/\/localhost:3003\/robots.txt",
 							"method": "GET",
@@ -561,7 +561,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "11",
+							"id": "0",
 							"uri": "http://localhost:3003/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3003\/sitemap.xml",
 							"method": "GET",
@@ -591,7 +591,7 @@
 					"desc": "<p>The response contents are storable by caching components such as proxy servers, but will not be retrieved directly from the cache, without validating the request upstream, in response to similar requests from other users.</p>",
 					"instances":[ 
 						{
-							"id": "5",
+							"id": "21",
 							"uri": "http://localhost:3003",
 							"nodeName": "http:\/\/localhost:3003",
 							"method": "GET",
@@ -601,7 +601,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "21",
+							"id": "14",
 							"uri": "http://localhost:3003/admin/master/console/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/master\/console\/",
 							"method": "GET",
@@ -612,8 +612,8 @@
 						},
 						{
 							"id": "26",
-							"uri": "http://localhost:3003/resources/vsm0n/admin/keycloak.v2/assets/main-DmoViYol.css",
-							"nodeName": "http:\/\/localhost:3003\/resources\/vsm0n\/admin\/keycloak.v2\/assets\/main-DmoViYol.css",
+							"uri": "http://localhost:3003/resources/ovwn5/admin/keycloak.v2/assets/main-DmoViYol.css",
+							"nodeName": "http:\/\/localhost:3003\/resources\/ovwn5\/admin\/keycloak.v2\/assets\/main-DmoViYol.css",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -622,8 +622,8 @@
 						},
 						{
 							"id": "28",
-							"uri": "http://localhost:3003/resources/vsm0n/admin/keycloak.v2/assets/main-g4lhrGw7.js",
-							"nodeName": "http:\/\/localhost:3003\/resources\/vsm0n\/admin\/keycloak.v2\/assets\/main-g4lhrGw7.js",
+							"uri": "http://localhost:3003/resources/ovwn5/admin/keycloak.v2/assets/main-g4lhrGw7.js",
+							"nodeName": "http:\/\/localhost:3003\/resources\/ovwn5\/admin\/keycloak.v2\/assets\/main-g4lhrGw7.js",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -631,9 +631,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "15",
-							"uri": "http://localhost:3003/resources/vsm0n/admin/keycloak.v2/favicon.svg",
-							"nodeName": "http:\/\/localhost:3003\/resources\/vsm0n\/admin\/keycloak.v2\/favicon.svg",
+							"id": "16",
+							"uri": "http://localhost:3003/resources/ovwn5/admin/keycloak.v2/favicon.svg",
+							"nodeName": "http:\/\/localhost:3003\/resources\/ovwn5\/admin\/keycloak.v2\/favicon.svg",
 							"method": "GET",
 							"param": "",
 							"attack": "",
