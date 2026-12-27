@@ -1,8 +1,8 @@
 {
 	"@programName": "ZAP",
 	"@version": "2.17.1",
-	"@generated": "Sun, 27 Dec 2026 06:26:28",
-	"created": "2026-12-27T06:26:28.355446527Z",
+	"@generated": "Sun, 27 Dec 2026 16:06:38",
+	"created": "2026-12-27T16:06:38.766540804Z",
 	"insights":[
 		{
 			"level": "Info",
@@ -113,7 +113,7 @@
 							"otherinfo": "The directive(s): form-action, base-uri is/are among the directives that do not fallback to default-src."
 						},
 						{
-							"id": "10",
+							"id": "9",
 							"uri": "http://localhost:3003/admin/master/console/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/master\/console\/",
 							"method": "GET",
@@ -153,7 +153,7 @@
 							"otherinfo": "The following directives either allow wildcard sources (or ancestors), are not defined, or are overly broadly defined:\nscript-src, style-src, img-src, connect-src, font-src, media-src, manifest-src, worker-src"
 						},
 						{
-							"id": "11",
+							"id": "10",
 							"uri": "http://localhost:3003/admin/master/console/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/master\/console\/",
 							"method": "GET",
@@ -193,7 +193,7 @@
 							"otherinfo": "script-src includes unsafe-inline."
 						},
 						{
-							"id": "12",
+							"id": "11",
 							"uri": "http://localhost:3003/admin/master/console/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/master\/console\/",
 							"method": "GET",
@@ -233,7 +233,7 @@
 							"otherinfo": "style-src includes unsafe-inline."
 						},
 						{
-							"id": "13",
+							"id": "12",
 							"uri": "http://localhost:3003/admin/master/console/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/master\/console\/",
 							"method": "GET",
@@ -364,8 +364,8 @@
 						},
 						{
 							"id": "27",
-							"uri": "http://localhost:3003/resources/ifgjl/admin/keycloak.v2/assets/main-DmoViYol.css",
-							"nodeName": "http:\/\/localhost:3003\/resources\/ifgjl\/admin\/keycloak.v2\/assets\/main-DmoViYol.css",
+							"uri": "http://localhost:3003/resources/rj0xi/admin/keycloak.v2/assets/main-DmoViYol.css",
+							"nodeName": "http:\/\/localhost:3003\/resources\/rj0xi\/admin\/keycloak.v2\/assets\/main-DmoViYol.css",
 							"method": "GET",
 							"param": "Cross-Origin-Resource-Policy",
 							"attack": "",
@@ -374,8 +374,8 @@
 						},
 						{
 							"id": "30",
-							"uri": "http://localhost:3003/resources/ifgjl/admin/keycloak.v2/assets/main-g4lhrGw7.js",
-							"nodeName": "http:\/\/localhost:3003\/resources\/ifgjl\/admin\/keycloak.v2\/assets\/main-g4lhrGw7.js",
+							"uri": "http://localhost:3003/resources/rj0xi/admin/keycloak.v2/assets/main-g4lhrGw7.js",
+							"nodeName": "http:\/\/localhost:3003\/resources\/rj0xi\/admin\/keycloak.v2\/assets\/main-g4lhrGw7.js",
 							"method": "GET",
 							"param": "Cross-Origin-Resource-Policy",
 							"attack": "",
@@ -384,8 +384,8 @@
 						},
 						{
 							"id": "14",
-							"uri": "http://localhost:3003/resources/ifgjl/admin/keycloak.v2/favicon.svg",
-							"nodeName": "http:\/\/localhost:3003\/resources\/ifgjl\/admin\/keycloak.v2\/favicon.svg",
+							"uri": "http://localhost:3003/resources/rj0xi/admin/keycloak.v2/favicon.svg",
+							"nodeName": "http:\/\/localhost:3003\/resources\/rj0xi\/admin\/keycloak.v2\/favicon.svg",
 							"method": "GET",
 							"param": "Cross-Origin-Resource-Policy",
 							"attack": "",
@@ -434,8 +434,8 @@
 						},
 						{
 							"id": "29",
-							"uri": "http://localhost:3003/resources/ifgjl/admin/keycloak.v2/assets/main-g4lhrGw7.js",
-							"nodeName": "http:\/\/localhost:3003\/resources\/ifgjl\/admin\/keycloak.v2\/assets\/main-g4lhrGw7.js",
+							"uri": "http://localhost:3003/resources/rj0xi/admin/keycloak.v2/assets/main-g4lhrGw7.js",
+							"nodeName": "http:\/\/localhost:3003\/resources\/rj0xi\/admin\/keycloak.v2\/assets\/main-g4lhrGw7.js",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -469,7 +469,7 @@
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "<script type=\"importmap\">\n      {\n        \"imports\": {\n          \"react\": \"/resources/ifgjl/common/keycloak/vendor/react/react.production.min.js\",\n          \"react/jsx-runtime\": \"/resources/ifgjl/common/keycloak/vendor/react/react-jsx-runtime.production.min.js\",\n          \"react-dom\": \"/resources/ifgjl/common/keycloak/vendor/react-dom/react-dom.production.min.js\"\n        }\n      }\n    </script>",
+							"evidence": "<script type=\"importmap\">\n      {\n        \"imports\": {\n          \"react\": \"/resources/rj0xi/common/keycloak/vendor/react/react.production.min.js\",\n          \"react/jsx-runtime\": \"/resources/rj0xi/common/keycloak/vendor/react/react-jsx-runtime.production.min.js\",\n          \"react-dom\": \"/resources/rj0xi/common/keycloak/vendor/react-dom/react-dom.production.min.js\"\n        }\n      }\n    </script>",
 							"otherinfo": "No links have been found while there are scripts, which is an indication that this is a modern web application."
 						},
 						{
@@ -479,7 +479,7 @@
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "<script type=\"importmap\">\n      {\n        \"imports\": {\n          \"react\": \"/resources/ifgjl/common/keycloak/vendor/react/react.production.min.js\",\n          \"react/jsx-runtime\": \"/resources/ifgjl/common/keycloak/vendor/react/react-jsx-runtime.production.min.js\",\n          \"react-dom\": \"/resources/ifgjl/common/keycloak/vendor/react-dom/react-dom.production.min.js\"\n        }\n      }\n    </script>",
+							"evidence": "<script type=\"importmap\">\n      {\n        \"imports\": {\n          \"react\": \"/resources/rj0xi/common/keycloak/vendor/react/react.production.min.js\",\n          \"react/jsx-runtime\": \"/resources/rj0xi/common/keycloak/vendor/react/react-jsx-runtime.production.min.js\",\n          \"react-dom\": \"/resources/rj0xi/common/keycloak/vendor/react-dom/react-dom.production.min.js\"\n        }\n      }\n    </script>",
 							"otherinfo": "No links have been found while there are scripts, which is an indication that this is a modern web application."
 						}
 					],
@@ -503,7 +503,7 @@
 					"desc": "<p>The response contents are not storable by caching components such as proxy servers. If the response does not contain sensitive, personal or user-specific information, it may benefit from being stored and cached, to improve performance.</p>",
 					"instances":[ 
 						{
-							"id": "8",
+							"id": "6",
 							"uri": "http://localhost:3003",
 							"nodeName": "http:\/\/localhost:3003",
 							"method": "GET",
@@ -513,7 +513,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "7",
+							"id": "8",
 							"uri": "http://localhost:3003/admin/",
 							"nodeName": "http:\/\/localhost:3003\/admin\/",
 							"method": "GET",
@@ -530,7 +530,7 @@
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
 					"cweid": "524",
 					"wascid": "13",
-					"sourceid": "7"
+					"sourceid": "6"
 				},
 				{
 					"pluginid": "10049",
@@ -543,7 +543,7 @@
 					"desc": "<p>The response contents are storable by caching components such as proxy servers, and may be retrieved directly from the cache, rather than from the origin server by the caching servers, in response to similar requests from other users. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where \"shared\" caching servers such as \"proxy\" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>",
 					"instances":[ 
 						{
-							"id": "6",
+							"id": "7",
 							"uri": "http://localhost:3003/robots.txt",
 							"nodeName": "http:\/\/localhost:3003\/robots.txt",
 							"method": "GET",
@@ -570,7 +570,7 @@
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
 					"cweid": "524",
 					"wascid": "13",
-					"sourceid": "6"
+					"sourceid": "9"
 				},
 				{
 					"pluginid": "10049",
@@ -604,8 +604,8 @@
 						},
 						{
 							"id": "26",
-							"uri": "http://localhost:3003/resources/ifgjl/admin/keycloak.v2/assets/main-DmoViYol.css",
-							"nodeName": "http:\/\/localhost:3003\/resources\/ifgjl\/admin\/keycloak.v2\/assets\/main-DmoViYol.css",
+							"uri": "http://localhost:3003/resources/rj0xi/admin/keycloak.v2/assets/main-DmoViYol.css",
+							"nodeName": "http:\/\/localhost:3003\/resources\/rj0xi\/admin\/keycloak.v2\/assets\/main-DmoViYol.css",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -614,8 +614,8 @@
 						},
 						{
 							"id": "28",
-							"uri": "http://localhost:3003/resources/ifgjl/admin/keycloak.v2/assets/main-g4lhrGw7.js",
-							"nodeName": "http:\/\/localhost:3003\/resources\/ifgjl\/admin\/keycloak.v2\/assets\/main-g4lhrGw7.js",
+							"uri": "http://localhost:3003/resources/rj0xi/admin/keycloak.v2/assets/main-g4lhrGw7.js",
+							"nodeName": "http:\/\/localhost:3003\/resources\/rj0xi\/admin\/keycloak.v2\/assets\/main-g4lhrGw7.js",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -623,9 +623,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "9",
-							"uri": "http://localhost:3003/resources/ifgjl/admin/keycloak.v2/favicon.svg",
-							"nodeName": "http:\/\/localhost:3003\/resources\/ifgjl\/admin\/keycloak.v2\/favicon.svg",
+							"id": "13",
+							"uri": "http://localhost:3003/resources/rj0xi/admin/keycloak.v2/favicon.svg",
+							"nodeName": "http:\/\/localhost:3003\/resources\/rj0xi\/admin\/keycloak.v2\/favicon.svg",
 							"method": "GET",
 							"param": "",
 							"attack": "",

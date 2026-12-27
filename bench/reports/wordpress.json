@@ -1,8 +1,8 @@
 {
 	"@programName": "ZAP",
 	"@version": "2.17.1",
-	"@generated": "Sun, 27 Dec 2026 06:26:18",
-	"created": "2026-12-27T06:26:18.399693078Z",
+	"@generated": "Sun, 27 Dec 2026 16:06:39",
+	"created": "2026-12-27T16:06:39.729846850Z",
 	"insights":[
 		{
 			"level": "Info",
@@ -114,7 +114,7 @@
 			"site": "http://localhost:3004",
 			"key": "insight.response.slow",
 			"description": "Percentage of slow responses",
-			"statistic": "2"
+			"statistic": "3"
 		}
 	],
 	"site":[ 
@@ -136,8 +136,8 @@
 					"instances":[ 
 						{
 							"id": "15",
-							"uri": "http://localhost:3004/sitemap.xml",
-							"nodeName": "http:\/\/localhost:3004\/sitemap.xml",
+							"uri": "http://localhost:3004/robots.txt",
+							"nodeName": "http:\/\/localhost:3004\/robots.txt",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -152,7 +152,7 @@
 					"reference": "<p>https://www.php.net/supported-versions.php</p><p>https://github.com/php/php-src/security/advisories</p><p>https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-17544</p><p>https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-7263</p><p>https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/php-known-vulnerabilities/#cve-2026-6104</p>",
 					"cweid": "1395",
 					"wascid": "13",
-					"sourceid": "6"
+					"sourceid": "7"
 				},
 				{
 					"pluginid": "10202",
@@ -165,17 +165,7 @@
 					"desc": "<p>No Anti-CSRF tokens were found in a HTML submission form.</p><p>A cross-site request forgery is an attack that involves forcing a victim to send an HTTP request to a target destination without their knowledge or intent in order to perform an action as the victim. The underlying cause is application functionality using predictable URL/form actions in a repeatable way. The nature of the attack is that CSRF exploits the trust that a web site has for a user. By contrast, cross-site scripting (XSS) exploits the trust that a user has for a web site. Like XSS, CSRF attacks are not necessarily cross-site, but they can be. Cross-site request forgery is also known as CSRF, XSRF, one-click attack, session riding, confused deputy, and sea surf.</p><p></p><p>CSRF attacks are effective in a number of situations, including:</p><p>    * The victim has an active session on the target site.</p><p>    * The victim is authenticated via HTTP auth on the target site.</p><p>    * The victim is on the same local network as the target site.</p><p></p><p>CSRF has primarily been used to perform an action against a target site using the victim's privileges, but recent techniques have been discovered to disclose information by gaining access to the response. The risk of information disclosure is dramatically increased when the target site is vulnerable to XSS, because XSS can be used as a platform for CSRF, allowing the attack to operate within the bounds of the same-origin policy.</p>",
 					"instances":[ 
 						{
-							"id": "174",
-							"uri": "http://localhost:3004/?amp;embed=true&p=1",
-							"nodeName": "http:\/\/localhost:3004\/ (amp;embed,p)",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "<form action=\"http://localhost:3004/wp-comments-post.php\" method=\"post\" id=\"commentform\" class=\"comment-form\">",
-							"otherinfo": "No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] was found in the following HTML form: [Form 1: \"author\" \"comment_parent\" \"comment_post_ID\" \"email\" \"submit\" \"url\" \"wp-comment-cookies-consent\" ]."
-						},
-						{
-							"id": "101",
+							"id": "96",
 							"uri": "http://localhost:3004/?p=1",
 							"nodeName": "http:\/\/localhost:3004\/ (p)",
 							"method": "GET",
@@ -185,7 +175,7 @@
 							"otherinfo": "No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] was found in the following HTML form: [Form 1: \"author\" \"comment_parent\" \"comment_post_ID\" \"email\" \"submit\" \"url\" \"wp-comment-cookies-consent\" ]."
 						},
 						{
-							"id": "114",
+							"id": "138",
 							"uri": "http://localhost:3004/?p=1&replytocom=1",
 							"nodeName": "http:\/\/localhost:3004\/ (p,replytocom)",
 							"method": "GET",
@@ -195,7 +185,17 @@
 							"otherinfo": "No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] was found in the following HTML form: [Form 1: \"author\" \"comment_parent\" \"comment_post_ID\" \"email\" \"submit\" \"url\" \"wp-comment-cookies-consent\" ]."
 						},
 						{
-							"id": "175",
+							"id": "179",
+							"uri": "http://localhost:3004/wp-login.php",
+							"nodeName": "http:\/\/localhost:3004\/wp-login.php",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "<form name=\"loginform\" id=\"loginform\" action=\"http://localhost:3004/wp-login.php\" method=\"post\">",
+							"otherinfo": "No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] was found in the following HTML form: [Form 1: \"redirect_to\" \"rememberme\" \"testcookie\" \"user_login\" \"user_pass\" \"wp-submit\" ]."
+						},
+						{
+							"id": "155",
 							"uri": "http://localhost:3004/wp-login.php?action=lostpassword",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (action)",
 							"method": "GET",
@@ -205,7 +205,7 @@
 							"otherinfo": "No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] was found in the following HTML form: [Form 1: \"redirect_to\" \"user_login\" \"wp-submit\" ]."
 						},
 						{
-							"id": "142",
+							"id": "122",
 							"uri": "http://localhost:3004/wp-login.php?reauth=1&redirect_to=http%3A%2F%2Flocalhost%3A3004%2Fwp-admin%2F",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (reauth,redirect_to)",
 							"method": "GET",
@@ -222,7 +222,7 @@
 					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html</p><p>https://cwe.mitre.org/data/definitions/352.html</p>",
 					"cweid": "352",
 					"wascid": "9",
-					"sourceid": "105"
+					"sourceid": "39"
 				},
 				{
 					"pluginid": "10055",
@@ -235,7 +235,7 @@
 					"desc": "<p>The Content Security Policy fails to define one of the directives that has no fallback. Missing/excluding them is the same as allowing anything.</p>",
 					"instances":[ 
 						{
-							"id": "177",
+							"id": "174",
 							"uri": "http://localhost:3004/wp-login.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php",
 							"method": "GET",
@@ -245,7 +245,7 @@
 							"otherinfo": "The directive(s): form-action, base-uri is/are among the directives that do not fallback to default-src."
 						},
 						{
-							"id": "169",
+							"id": "150",
 							"uri": "http://localhost:3004/wp-login.php?action=lostpassword",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (action)",
 							"method": "GET",
@@ -255,7 +255,7 @@
 							"otherinfo": "The directive(s): form-action, base-uri is/are among the directives that do not fallback to default-src."
 						},
 						{
-							"id": "137",
+							"id": "115",
 							"uri": "http://localhost:3004/wp-login.php?reauth=1&redirect_to=http%3A%2F%2Flocalhost%3A3004%2Fwp-admin%2F",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (reauth,redirect_to)",
 							"method": "GET",
@@ -285,7 +285,7 @@
 					"desc": "<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks. Including (but not limited to) Cross Site Scripting (XSS), and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page \u2014 covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>",
 					"instances":[ 
 						{
-							"id": "178",
+							"id": "175",
 							"uri": "http://localhost:3004/wp-login.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php",
 							"method": "GET",
@@ -295,7 +295,7 @@
 							"otherinfo": "The following directives either allow wildcard sources (or ancestors), are not defined, or are overly broadly defined:\nscript-src, style-src, img-src, connect-src, frame-src, font-src, media-src, object-src, manifest-src, worker-src"
 						},
 						{
-							"id": "170",
+							"id": "151",
 							"uri": "http://localhost:3004/wp-login.php?action=lostpassword",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (action)",
 							"method": "GET",
@@ -305,7 +305,7 @@
 							"otherinfo": "The following directives either allow wildcard sources (or ancestors), are not defined, or are overly broadly defined:\nscript-src, style-src, img-src, connect-src, frame-src, font-src, media-src, object-src, manifest-src, worker-src"
 						},
 						{
-							"id": "138",
+							"id": "116",
 							"uri": "http://localhost:3004/wp-login.php?reauth=1&redirect_to=http%3A%2F%2Flocalhost%3A3004%2Fwp-admin%2F",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (reauth,redirect_to)",
 							"method": "GET",
@@ -335,7 +335,7 @@
 					"desc": "<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks. Including (but not limited to) Cross Site Scripting (XSS), and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page \u2014 covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>",
 					"instances":[ 
 						{
-							"id": "179",
+							"id": "176",
 							"uri": "http://localhost:3004/wp-login.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php",
 							"method": "GET",
@@ -345,7 +345,7 @@
 							"otherinfo": "script-src includes unsafe-inline."
 						},
 						{
-							"id": "171",
+							"id": "152",
 							"uri": "http://localhost:3004/wp-login.php?action=lostpassword",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (action)",
 							"method": "GET",
@@ -355,7 +355,7 @@
 							"otherinfo": "script-src includes unsafe-inline."
 						},
 						{
-							"id": "139",
+							"id": "117",
 							"uri": "http://localhost:3004/wp-login.php?reauth=1&redirect_to=http%3A%2F%2Flocalhost%3A3004%2Fwp-admin%2F",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (reauth,redirect_to)",
 							"method": "GET",
@@ -385,7 +385,7 @@
 					"desc": "<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks. Including (but not limited to) Cross Site Scripting (XSS), and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page \u2014 covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>",
 					"instances":[ 
 						{
-							"id": "180",
+							"id": "177",
 							"uri": "http://localhost:3004/wp-login.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php",
 							"method": "GET",
@@ -395,7 +395,7 @@
 							"otherinfo": "style-src includes unsafe-inline."
 						},
 						{
-							"id": "172",
+							"id": "153",
 							"uri": "http://localhost:3004/wp-login.php?action=lostpassword",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (action)",
 							"method": "GET",
@@ -405,7 +405,7 @@
 							"otherinfo": "style-src includes unsafe-inline."
 						},
 						{
-							"id": "140",
+							"id": "118",
 							"uri": "http://localhost:3004/wp-login.php?reauth=1&redirect_to=http%3A%2F%2Flocalhost%3A3004%2Fwp-admin%2F",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (reauth,redirect_to)",
 							"method": "GET",
@@ -435,7 +435,7 @@
 					"desc": "<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks, including Cross Site Scripting (XSS) and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page \u2014 covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>",
 					"instances":[ 
 						{
-							"id": "19",
+							"id": "24",
 							"uri": "http://localhost:3004",
 							"nodeName": "http:\/\/localhost:3004",
 							"method": "GET",
@@ -445,9 +445,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "69",
-							"uri": "http://localhost:3004/",
-							"nodeName": "http:\/\/localhost:3004\/",
+							"id": "58",
+							"uri": "http://localhost:3004/?cat=1",
+							"nodeName": "http:\/\/localhost:3004\/ (cat)",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -455,7 +455,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "63",
+							"id": "80",
 							"uri": "http://localhost:3004/?page_id=2",
 							"nodeName": "http:\/\/localhost:3004\/ (page_id)",
 							"method": "GET",
@@ -465,7 +465,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "38",
+							"id": "27",
 							"uri": "http://localhost:3004/robots.txt/",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt\/",
 							"method": "GET",
@@ -475,7 +475,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "50",
+							"id": "57",
 							"uri": "http://localhost:3004/sitemap.xml/",
 							"nodeName": "http:\/\/localhost:3004\/sitemap.xml\/",
 							"method": "GET",
@@ -492,7 +492,7 @@
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP</p><p>https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html</p><p>https://www.w3.org/TR/CSP/</p><p>https://w3c.github.io/webappsec-csp/</p><p>https://web.dev/articles/csp</p><p>https://caniuse.com/#feat=contentsecuritypolicy</p><p>https://content-security-policy.com/</p>",
 					"cweid": "693",
 					"wascid": "15",
-					"sourceid": "10"
+					"sourceid": "1"
 				},
 				{
 					"pluginid": "10020",
@@ -505,7 +505,7 @@
 					"desc": "<p>The response does not protect against 'ClickJacking' attacks. It should include either Content-Security-Policy with 'frame-ancestors' directive or X-Frame-Options.</p>",
 					"instances":[ 
 						{
-							"id": "17",
+							"id": "16",
 							"uri": "http://localhost:3004",
 							"nodeName": "http:\/\/localhost:3004",
 							"method": "GET",
@@ -515,9 +515,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "64",
-							"uri": "http://localhost:3004/",
-							"nodeName": "http:\/\/localhost:3004\/",
+							"id": "56",
+							"uri": "http://localhost:3004/?cat=1",
+							"nodeName": "http:\/\/localhost:3004\/ (cat)",
 							"method": "GET",
 							"param": "x-frame-options",
 							"attack": "",
@@ -525,7 +525,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "62",
+							"id": "78",
 							"uri": "http://localhost:3004/?page_id=2",
 							"nodeName": "http:\/\/localhost:3004\/ (page_id)",
 							"method": "GET",
@@ -535,7 +535,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "37",
+							"id": "26",
 							"uri": "http://localhost:3004/robots.txt/",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt\/",
 							"method": "GET",
@@ -545,7 +545,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "49",
+							"id": "55",
 							"uri": "http://localhost:3004/sitemap.xml/",
 							"nodeName": "http:\/\/localhost:3004\/sitemap.xml\/",
 							"method": "GET",
@@ -575,7 +575,7 @@
 					"desc": "<p>A cookie has been set without the HttpOnly flag, which means that the cookie can be accessed by JavaScript. If a malicious script can be run on this page then the cookie will be accessible and can be transmitted to another site. If this is a session cookie then session hijacking may be possible.</p>",
 					"instances":[ 
 						{
-							"id": "125",
+							"id": "159",
 							"uri": "http://localhost:3004/wp-comments-post.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-comments-post.php ()(author,comment,comment_parent,comment_post_ID,email,submit,url,wp-comment-cookies-consent)",
 							"method": "POST",
@@ -585,7 +585,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "126",
+							"id": "160",
 							"uri": "http://localhost:3004/wp-comments-post.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-comments-post.php ()(author,comment,comment_parent,comment_post_ID,email,submit,url,wp-comment-cookies-consent)",
 							"method": "POST",
@@ -595,7 +595,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "127",
+							"id": "161",
 							"uri": "http://localhost:3004/wp-comments-post.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-comments-post.php ()(author,comment,comment_parent,comment_post_ID,email,submit,url,wp-comment-cookies-consent)",
 							"method": "POST",
@@ -612,7 +612,7 @@
 					"reference": "<p>https://community.owasp.org/HttpOnly</p>",
 					"cweid": "1004",
 					"wascid": "13",
-					"sourceid": "91"
+					"sourceid": "119"
 				},
 				{
 					"pluginid": "10054",
@@ -625,7 +625,7 @@
 					"desc": "<p>A cookie has been set without the SameSite attribute, which means that the cookie can be sent as a result of a 'cross-site' request. The SameSite attribute is an effective counter measure to cross-site request forgery, cross-site script inclusion, and timing attacks.</p>",
 					"instances":[ 
 						{
-							"id": "173",
+							"id": "154",
 							"uri": "http://localhost:3004/wp-login.php?action=lostpassword",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (action)",
 							"method": "GET",
@@ -635,7 +635,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "141",
+							"id": "120",
 							"uri": "http://localhost:3004/wp-login.php?reauth=1&redirect_to=http%3A%2F%2Flocalhost%3A3004%2Fwp-admin%2F",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (reauth,redirect_to)",
 							"method": "GET",
@@ -645,7 +645,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "128",
+							"id": "162",
 							"uri": "http://localhost:3004/wp-comments-post.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-comments-post.php ()(author,comment,comment_parent,comment_post_ID,email,submit,url,wp-comment-cookies-consent)",
 							"method": "POST",
@@ -655,7 +655,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "129",
+							"id": "163",
 							"uri": "http://localhost:3004/wp-comments-post.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-comments-post.php ()(author,comment,comment_parent,comment_post_ID,email,submit,url,wp-comment-cookies-consent)",
 							"method": "POST",
@@ -665,7 +665,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "130",
+							"id": "164",
 							"uri": "http://localhost:3004/wp-comments-post.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-comments-post.php ()(author,comment,comment_parent,comment_post_ID,email,submit,url,wp-comment-cookies-consent)",
 							"method": "POST",
@@ -682,7 +682,7 @@
 					"reference": "<p>https://datatracker.ietf.org/doc/html/draft-ietf-httpbis-cookie-same-site</p>",
 					"cweid": "1275",
 					"wascid": "13",
-					"sourceid": "119"
+					"sourceid": "114"
 				},
 				{
 					"pluginid": "90004",
@@ -705,7 +705,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "34",
+							"id": "22",
 							"uri": "http://localhost:3004/robots.txt/",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt\/",
 							"method": "GET",
@@ -715,7 +715,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "47",
+							"id": "46",
 							"uri": "http://localhost:3004/sitemap.xml/",
 							"nodeName": "http:\/\/localhost:3004\/sitemap.xml\/",
 							"method": "GET",
@@ -745,7 +745,7 @@
 					"desc": "<p>Cross-Origin-Opener-Policy header is a response header that allows a site to control if others included documents share the same browsing context. Sharing the same browsing context with untrusted documents might lead to data leak.</p>",
 					"instances":[ 
 						{
-							"id": "10",
+							"id": "9",
 							"uri": "http://localhost:3004",
 							"nodeName": "http:\/\/localhost:3004",
 							"method": "GET",
@@ -755,7 +755,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "35",
+							"id": "23",
 							"uri": "http://localhost:3004/robots.txt/",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt\/",
 							"method": "GET",
@@ -795,7 +795,7 @@
 					"desc": "<p>Cross-Origin-Resource-Policy header is an opt-in header designed to counter side-channels attacks like Spectre. Resource should be specifically set as shareable amongst different origins.</p>",
 					"instances":[ 
 						{
-							"id": "6",
+							"id": "7",
 							"uri": "http://localhost:3004",
 							"nodeName": "http:\/\/localhost:3004",
 							"method": "GET",
@@ -805,7 +805,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "33",
+							"id": "21",
 							"uri": "http://localhost:3004/robots.txt/",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt\/",
 							"method": "GET",
@@ -815,7 +815,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "46",
+							"id": "44",
 							"uri": "http://localhost:3004/sitemap.xml/",
 							"nodeName": "http:\/\/localhost:3004\/sitemap.xml\/",
 							"method": "GET",
@@ -845,7 +845,7 @@
 					"desc": "<p>Permissions Policy Header is an added layer of security that helps to restrict from unauthorized access or usage of browser/client features by web resources. This policy ensures the user privacy by limiting or specifying the features of the browsers can be used by the web resources. Permissions Policy provides a set of standard HTTP headers that allow website owners to limit which features of browsers can be used by the page such as camera, microphone, location, full screen etc.</p>",
 					"instances":[ 
 						{
-							"id": "3",
+							"id": "5",
 							"uri": "http://localhost:3004",
 							"nodeName": "http:\/\/localhost:3004",
 							"method": "GET",
@@ -855,9 +855,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "57",
-							"uri": "http://localhost:3004/",
-							"nodeName": "http:\/\/localhost:3004\/",
+							"id": "54",
+							"uri": "http://localhost:3004/?cat=1",
+							"nodeName": "http:\/\/localhost:3004\/ (cat)",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -865,7 +865,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "59",
+							"id": "67",
 							"uri": "http://localhost:3004/?page_id=2",
 							"nodeName": "http:\/\/localhost:3004\/ (page_id)",
 							"method": "GET",
@@ -875,7 +875,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "32",
+							"id": "20",
 							"uri": "http://localhost:3004/robots.txt/",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt\/",
 							"method": "GET",
@@ -885,7 +885,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "45",
+							"id": "43",
 							"uri": "http://localhost:3004/sitemap.xml/",
 							"nodeName": "http:\/\/localhost:3004\/sitemap.xml\/",
 							"method": "GET",
@@ -915,7 +915,7 @@
 					"desc": "<p>The web/application server is leaking information via one or more \"X-Powered-By\" HTTP response headers. Access to such information may facilitate attackers identifying other frameworks/components your web application is reliant upon and the vulnerabilities such components may be subject to.</p>",
 					"instances":[ 
 						{
-							"id": "28",
+							"id": "38",
 							"uri": "http://localhost:3004",
 							"nodeName": "http:\/\/localhost:3004",
 							"method": "GET",
@@ -925,7 +925,17 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "14",
+							"id": "52",
+							"uri": "http://localhost:3004/?feed=rss2",
+							"nodeName": "http:\/\/localhost:3004\/ (feed)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: PHP/8.3.38",
+							"otherinfo": ""
+						},
+						{
+							"id": "18",
 							"uri": "http://localhost:3004/robots.txt",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt",
 							"method": "GET",
@@ -935,7 +945,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "43",
+							"id": "35",
 							"uri": "http://localhost:3004/robots.txt/",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt\/",
 							"method": "GET",
@@ -945,19 +955,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "16",
+							"id": "14",
 							"uri": "http://localhost:3004/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3004\/sitemap.xml",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "X-Powered-By: PHP/8.3.38",
-							"otherinfo": ""
-						},
-						{
-							"id": "55",
-							"uri": "http://localhost:3004/sitemap.xml/",
-							"nodeName": "http:\/\/localhost:3004\/sitemap.xml\/",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -972,7 +972,7 @@
 					"reference": "<p>https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/08-Fingerprint_Web_Application_Framework/</p><p>https://www.troyhunt.com/shhh-dont-let-your-response-headers/</p>",
 					"cweid": "497",
 					"wascid": "13",
-					"sourceid": "1"
+					"sourceid": "10"
 				},
 				{
 					"pluginid": "10036",
@@ -985,7 +985,7 @@
 					"desc": "<p>The web/application server is leaking version information via the \"Server\" HTTP response header. Access to such information may facilitate attackers identifying other vulnerabilities your web/application server is subject to.</p>",
 					"instances":[ 
 						{
-							"id": "23",
+							"id": "32",
 							"uri": "http://localhost:3004",
 							"nodeName": "http:\/\/localhost:3004",
 							"method": "GET",
@@ -995,7 +995,17 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "9",
+							"id": "50",
+							"uri": "http://localhost:3004/?feed=rss2",
+							"nodeName": "http:\/\/localhost:3004\/ (feed)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Apache/2.4.72 (Debian)",
+							"otherinfo": ""
+						},
+						{
+							"id": "1",
 							"uri": "http://localhost:3004/robots.txt",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt",
 							"method": "GET",
@@ -1005,7 +1015,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "40",
+							"id": "29",
 							"uri": "http://localhost:3004/robots.txt/",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt\/",
 							"method": "GET",
@@ -1015,19 +1025,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "11",
+							"id": "13",
 							"uri": "http://localhost:3004/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3004\/sitemap.xml",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "Apache/2.4.72 (Debian)",
-							"otherinfo": ""
-						},
-						{
-							"id": "52",
-							"uri": "http://localhost:3004/sitemap.xml/",
-							"nodeName": "http:\/\/localhost:3004\/sitemap.xml\/",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -1042,7 +1042,7 @@
 					"reference": "<p>https://httpd.apache.org/docs/current/mod/core.html#servertokens</p><p>https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10)</p><p>https://www.troyhunt.com/shhh-dont-let-your-response-headers/</p>",
 					"cweid": "497",
 					"wascid": "13",
-					"sourceid": "1"
+					"sourceid": "10"
 				},
 				{
 					"pluginid": "10096",
@@ -1055,7 +1055,7 @@
 					"desc": "<p>A timestamp was disclosed by the application/web server. - Unix</p>",
 					"instances":[ 
 						{
-							"id": "25",
+							"id": "33",
 							"uri": "http://localhost:3004",
 							"nodeName": "http:\/\/localhost:3004",
 							"method": "GET",
@@ -1065,9 +1065,9 @@
 							"otherinfo": "1538461538, which evaluates to: 2018-10-02 06:25:38."
 						},
 						{
-							"id": "79",
-							"uri": "http://localhost:3004/",
-							"nodeName": "http:\/\/localhost:3004\/",
+							"id": "68",
+							"uri": "http://localhost:3004/?cat=1",
+							"nodeName": "http:\/\/localhost:3004\/ (cat)",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -1075,7 +1075,7 @@
 							"otherinfo": "1538461538, which evaluates to: 2018-10-02 06:25:38."
 						},
 						{
-							"id": "68",
+							"id": "85",
 							"uri": "http://localhost:3004/?page_id=2",
 							"nodeName": "http:\/\/localhost:3004\/ (page_id)",
 							"method": "GET",
@@ -1085,7 +1085,7 @@
 							"otherinfo": "1538461538, which evaluates to: 2018-10-02 06:25:38."
 						},
 						{
-							"id": "41",
+							"id": "31",
 							"uri": "http://localhost:3004/robots.txt/",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt\/",
 							"method": "GET",
@@ -1095,7 +1095,7 @@
 							"otherinfo": "1538461538, which evaluates to: 2018-10-02 06:25:38."
 						},
 						{
-							"id": "53",
+							"id": "61",
 							"uri": "http://localhost:3004/sitemap.xml/",
 							"nodeName": "http:\/\/localhost:3004\/sitemap.xml\/",
 							"method": "GET",
@@ -1112,7 +1112,7 @@
 					"reference": "<p>https://cwe.mitre.org/data/definitions/200.html</p>",
 					"cweid": "497",
 					"wascid": "13",
-					"sourceid": "1"
+					"sourceid": "10"
 				},
 				{
 					"pluginid": "10021",
@@ -1125,7 +1125,7 @@
 					"desc": "<p>The Anti-MIME-Sniffing header X-Content-Type-Options was not set to 'nosniff'. This allows older versions of Internet Explorer and Chrome to perform MIME-sniffing on the response body, potentially causing the response body to be interpreted and displayed as a content type other than the declared content type. Current (early 2014) and legacy versions of Firefox will use the declared content type (if one is set), rather than performing MIME-sniffing.</p>",
 					"instances":[ 
 						{
-							"id": "27",
+							"id": "36",
 							"uri": "http://localhost:3004",
 							"nodeName": "http:\/\/localhost:3004",
 							"method": "GET",
@@ -1135,19 +1135,9 @@
 							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
 						},
 						{
-							"id": "84",
-							"uri": "http://localhost:3004/",
-							"nodeName": "http:\/\/localhost:3004\/",
-							"method": "GET",
-							"param": "x-content-type-options",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
-						},
-						{
 							"id": "70",
-							"uri": "http://localhost:3004/?page_id=2",
-							"nodeName": "http:\/\/localhost:3004\/ (page_id)",
+							"uri": "http://localhost:3004/?cat=1",
+							"nodeName": "http:\/\/localhost:3004\/ (cat)",
 							"method": "GET",
 							"param": "x-content-type-options",
 							"attack": "",
@@ -1155,7 +1145,17 @@
 							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
 						},
 						{
-							"id": "42",
+							"id": "51",
+							"uri": "http://localhost:3004/?feed=rss2",
+							"nodeName": "http:\/\/localhost:3004\/ (feed)",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						},
+						{
+							"id": "34",
 							"uri": "http://localhost:3004/robots.txt/",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt\/",
 							"method": "GET",
@@ -1165,7 +1165,7 @@
 							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
 						},
 						{
-							"id": "54",
+							"id": "62",
 							"uri": "http://localhost:3004/sitemap.xml/",
 							"nodeName": "http:\/\/localhost:3004\/sitemap.xml\/",
 							"method": "GET",
@@ -1182,7 +1182,7 @@
 					"reference": "<p>https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</p><p>https://community.owasp.org/Security_Headers</p>",
 					"cweid": "693",
 					"wascid": "15",
-					"sourceid": "1"
+					"sourceid": "10"
 				},
 				{
 					"pluginid": "90011",
@@ -1195,7 +1195,7 @@
 					"desc": "<p>This check identifies responses where the HTTP Content-Type header declares a charset different from the charset defined by the body of the HTML or XML. When there's a charset mismatch between the HTTP header and content body Web browsers can be forced into an undesirable content-sniffing mode to determine the content's correct character set.</p><p></p><p>An attacker could manipulate content on the page to be interpreted in an encoding of their choice. For example, if an attacker can control content at the beginning of the page, they could inject script using UTF-7 encoded text and manipulate some browsers into interpreting that text.</p>",
 					"instances":[ 
 						{
-							"id": "105",
+							"id": "108",
 							"uri": "http://localhost:3004/index.php?format=xml&rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Flocalhost%3A3004%2F%3Fpage_id%3D2",
 							"nodeName": "http:\/\/localhost:3004\/index.php (format,rest_route,url)",
 							"method": "GET",
@@ -1212,7 +1212,7 @@
 					"reference": "<p>https://code.google.com/archive/p/browsersec/wikis/Part2.wiki#Character_set_handling_and_detection</p>",
 					"cweid": "436",
 					"wascid": "15",
-					"sourceid": "76"
+					"sourceid": "79"
 				},
 				{
 					"pluginid": "10029",
@@ -1225,44 +1225,44 @@
 					"desc": "<p>This check looks at user-supplied input in query string parameters and POST data to identify where cookie parameters might be controlled. This is called a cookie poisoning attack, and becomes exploitable when an attacker can manipulate the cookie in various ways. In some cases this will not be exploitable, however, allowing URL parameters to set cookie values is generally considered a bug.</p>",
 					"instances":[ 
 						{
-							"id": "131",
+							"id": "165",
 							"uri": "http://localhost:3004/wp-comments-post.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-comments-post.php ()(author,comment,comment_parent,comment_post_ID,email,submit,url,wp-comment-cookies-consent)",
 							"method": "POST",
 							"param": "author",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "An attacker may be able to poison cookie values through POST parameters. To test if this is a more serious issue, you should try resending that request as a GET, with the POST parameter included as a query string parameter. For example: https://nottrusted.com/page?value=maliciousInput.\n\nThis was identified at:\n\nhttp://localhost:3004/wp-comments-post.php\n\nUser-input was found in the following cookie:\ncomment_author_1426d9cdd796a7ce889ede3d94709460=ZAP; expires=Mon, 27 Dec 2027 06:26:13 GMT; Max-Age=31536000; path=/\n\nThe user input was:\nauthor=ZAP"
+							"otherinfo": "An attacker may be able to poison cookie values through POST parameters. To test if this is a more serious issue, you should try resending that request as a GET, with the POST parameter included as a query string parameter. For example: https://nottrusted.com/page?value=maliciousInput.\n\nThis was identified at:\n\nhttp://localhost:3004/wp-comments-post.php\n\nUser-input was found in the following cookie:\ncomment_author_1426d9cdd796a7ce889ede3d94709460=ZAP; expires=Mon, 27 Dec 2027 16:06:35 GMT; Max-Age=31536000; path=/\n\nThe user input was:\nauthor=ZAP"
 						},
 						{
-							"id": "132",
+							"id": "166",
 							"uri": "http://localhost:3004/wp-comments-post.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-comments-post.php ()(author,comment,comment_parent,comment_post_ID,email,submit,url,wp-comment-cookies-consent)",
 							"method": "POST",
 							"param": "email",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "An attacker may be able to poison cookie values through POST parameters. To test if this is a more serious issue, you should try resending that request as a GET, with the POST parameter included as a query string parameter. For example: https://nottrusted.com/page?value=maliciousInput.\n\nThis was identified at:\n\nhttp://localhost:3004/wp-comments-post.php\n\nUser-input was found in the following cookie:\ncomment_author_email_1426d9cdd796a7ce889ede3d94709460=zaproxy@example.com; expires=Mon, 27 Dec 2027 06:26:13 GMT; Max-Age=31536000; path=/\n\nThe user input was:\nemail=zaproxy@example.com"
+							"otherinfo": "An attacker may be able to poison cookie values through POST parameters. To test if this is a more serious issue, you should try resending that request as a GET, with the POST parameter included as a query string parameter. For example: https://nottrusted.com/page?value=maliciousInput.\n\nThis was identified at:\n\nhttp://localhost:3004/wp-comments-post.php\n\nUser-input was found in the following cookie:\ncomment_author_email_1426d9cdd796a7ce889ede3d94709460=zaproxy@example.com; expires=Mon, 27 Dec 2027 16:06:35 GMT; Max-Age=31536000; path=/\n\nThe user input was:\nemail=zaproxy@example.com"
 						},
 						{
-							"id": "133",
+							"id": "167",
 							"uri": "http://localhost:3004/wp-comments-post.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-comments-post.php ()(author,comment,comment_parent,comment_post_ID,email,submit,url,wp-comment-cookies-consent)",
 							"method": "POST",
 							"param": "url",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "An attacker may be able to poison cookie values through POST parameters. To test if this is a more serious issue, you should try resending that request as a GET, with the POST parameter included as a query string parameter. For example: https://nottrusted.com/page?value=maliciousInput.\n\nThis was identified at:\n\nhttp://localhost:3004/wp-comments-post.php\n\nUser-input was found in the following cookie:\ncomment_author_url_1426d9cdd796a7ce889ede3d94709460=https://zap.example.com; expires=Mon, 27 Dec 2027 06:26:13 GMT; Max-Age=31536000; path=/\n\nThe user input was:\nurl=https://zap.example.com"
+							"otherinfo": "An attacker may be able to poison cookie values through POST parameters. To test if this is a more serious issue, you should try resending that request as a GET, with the POST parameter included as a query string parameter. For example: https://nottrusted.com/page?value=maliciousInput.\n\nThis was identified at:\n\nhttp://localhost:3004/wp-comments-post.php\n\nUser-input was found in the following cookie:\ncomment_author_url_1426d9cdd796a7ce889ede3d94709460=https://zap.example.com; expires=Mon, 27 Dec 2027 16:06:35 GMT; Max-Age=31536000; path=/\n\nThe user input was:\nurl=https://zap.example.com"
 						}
 					],
 					"count": "3",
 					"systemic": false,
 					"solution": "<p>Do not allow user input to control cookie names and values. If some query string parameters must be set in cookie values, be sure to filter out semicolon's that can serve as name/value pair delimiters.</p>",
-					"otherinfo": "<p>An attacker may be able to poison cookie values through POST parameters. To test if this is a more serious issue, you should try resending that request as a GET, with the POST parameter included as a query string parameter. For example: https://nottrusted.com/page?value=maliciousInput.</p><p></p><p>This was identified at:</p><p></p><p>http://localhost:3004/wp-comments-post.php</p><p></p><p>User-input was found in the following cookie:</p><p>comment_author_1426d9cdd796a7ce889ede3d94709460=ZAP; expires=Mon, 27 Dec 2027 06:26:13 GMT; Max-Age=31536000; path=/</p><p></p><p>The user input was:</p><p>author=ZAP</p>",
+					"otherinfo": "<p>An attacker may be able to poison cookie values through POST parameters. To test if this is a more serious issue, you should try resending that request as a GET, with the POST parameter included as a query string parameter. For example: https://nottrusted.com/page?value=maliciousInput.</p><p></p><p>This was identified at:</p><p></p><p>http://localhost:3004/wp-comments-post.php</p><p></p><p>User-input was found in the following cookie:</p><p>comment_author_1426d9cdd796a7ce889ede3d94709460=ZAP; expires=Mon, 27 Dec 2027 16:06:35 GMT; Max-Age=31536000; path=/</p><p></p><p>The user input was:</p><p>author=ZAP</p>",
 					"reference": "<p>https://en.wikipedia.org/wiki/HTTP_cookie</p><p>https://cwe.mitre.org/data/definitions/565.html</p>",
 					"cweid": "565",
 					"wascid": "20",
-					"sourceid": "91"
+					"sourceid": "119"
 				},
 				{
 					"pluginid": "10027",
@@ -1275,7 +1275,7 @@
 					"desc": "<p>The response appears to contain suspicious comments which may help an attacker.</p>",
 					"instances":[ 
 						{
-							"id": "184",
+							"id": "185",
 							"uri": "http://localhost:3004/wp-includes/js/wp-tooltip.js?ver=7.2",
 							"nodeName": "http:\/\/localhost:3004\/wp-includes\/js\/wp-tooltip.js (ver)",
 							"method": "GET",
@@ -1285,7 +1285,7 @@
 							"otherinfo": "The following pattern was used: \\bADMIN\\b and was detected in likely comment: \"/**\n * @output wp-admin/js/wp-tooltip.js\n */\", see evidence field for the suspicious comment/snippet."
 						},
 						{
-							"id": "183",
+							"id": "180",
 							"uri": "http://localhost:3004/wp-login.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php",
 							"method": "GET",
@@ -1295,7 +1295,7 @@
 							"otherinfo": "The following pattern was used: \\bUSER\\b and was detected in likely comment: \"//# sourceURL=user-profile-js-extra\", see evidence field for the suspicious comment/snippet."
 						},
 						{
-							"id": "143",
+							"id": "123",
 							"uri": "http://localhost:3004/wp-login.php?reauth=1&redirect_to=http%3A%2F%2Flocalhost%3A3004%2Fwp-admin%2F",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (reauth,redirect_to)",
 							"method": "GET",
@@ -1305,7 +1305,7 @@
 							"otherinfo": "The following pattern was used: \\bUSER\\b and was detected in likely comment: \"//# sourceURL=user-profile-js-extra\", see evidence field for the suspicious comment/snippet."
 						},
 						{
-							"id": "191",
+							"id": "189",
 							"uri": "http://localhost:3004/wp-login.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php ()(log,pwd,redirect_to,rememberme,testcookie,wp-submit)",
 							"method": "POST",
@@ -1322,7 +1322,7 @@
 					"reference": "",
 					"cweid": "615",
 					"wascid": "13",
-					"sourceid": "194"
+					"sourceid": "190"
 				},
 				{
 					"pluginid": "10109",
@@ -1335,7 +1335,7 @@
 					"desc": "<p>The application appears to be a modern web application. If you need to explore it automatically then the Client Spider may well be more effective than the standard one.</p>",
 					"instances":[ 
 						{
-							"id": "21",
+							"id": "30",
 							"uri": "http://localhost:3004",
 							"nodeName": "http:\/\/localhost:3004",
 							"method": "GET",
@@ -1345,17 +1345,17 @@
 							"otherinfo": "Links have been found with a target of '_self' - this is often used by modern frameworks to force a full page reload."
 						},
 						{
-							"id": "77",
-							"uri": "http://localhost:3004/",
-							"nodeName": "http:\/\/localhost:3004\/",
+							"id": "64",
+							"uri": "http://localhost:3004/?cat=1",
+							"nodeName": "http:\/\/localhost:3004\/ (cat)",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "<a href=\"http://localhost:3004\" target=\"_self\" rel=\"home\" aria-current=\"page\">Bench</a>",
+							"evidence": "<a href=\"http://localhost:3004\" target=\"_self\" rel=\"home\">Bench</a>",
 							"otherinfo": "Links have been found with a target of '_self' - this is often used by modern frameworks to force a full page reload."
 						},
 						{
-							"id": "66",
+							"id": "83",
 							"uri": "http://localhost:3004/?page_id=2",
 							"nodeName": "http:\/\/localhost:3004\/ (page_id)",
 							"method": "GET",
@@ -1365,7 +1365,7 @@
 							"otherinfo": "Links have been found with a target of '_self' - this is often used by modern frameworks to force a full page reload."
 						},
 						{
-							"id": "39",
+							"id": "28",
 							"uri": "http://localhost:3004/robots.txt/",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt\/",
 							"method": "GET",
@@ -1375,7 +1375,7 @@
 							"otherinfo": "Links have been found with a target of '_self' - this is often used by modern frameworks to force a full page reload."
 						},
 						{
-							"id": "51",
+							"id": "59",
 							"uri": "http://localhost:3004/sitemap.xml/",
 							"nodeName": "http:\/\/localhost:3004\/sitemap.xml\/",
 							"method": "GET",
@@ -1392,7 +1392,7 @@
 					"reference": "",
 					"cweid": "-1",
 					"wascid": "-1",
-					"sourceid": "1"
+					"sourceid": "10"
 				},
 				{
 					"pluginid": "10112",
@@ -1405,7 +1405,7 @@
 					"desc": "<p>The given response has been identified as containing a session management token. The 'Other Info' field contains a set of header tokens that can be used in the Header Based Session Management Method. If the request is in a context which has a Session Management Method set to \"Auto-Detect\" then this rule will change the session management to use the tokens identified.</p>",
 					"instances":[ 
 						{
-							"id": "176",
+							"id": "173",
 							"uri": "http://localhost:3004/wp-login.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php",
 							"method": "GET",
@@ -1415,7 +1415,7 @@
 							"otherinfo": "cookie:wordpress_test_cookie"
 						},
 						{
-							"id": "167",
+							"id": "149",
 							"uri": "http://localhost:3004/wp-login.php?action=lostpassword",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (action)",
 							"method": "GET",
@@ -1425,7 +1425,7 @@
 							"otherinfo": "cookie:wordpress_test_cookie"
 						},
 						{
-							"id": "136",
+							"id": "113",
 							"uri": "http://localhost:3004/wp-login.php?reauth=1&redirect_to=http%3A%2F%2Flocalhost%3A3004%2Fwp-admin%2F",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (reauth,redirect_to)",
 							"method": "GET",
@@ -1435,7 +1435,7 @@
 							"otherinfo": "cookie:wordpress_test_cookie"
 						},
 						{
-							"id": "124",
+							"id": "158",
 							"uri": "http://localhost:3004/wp-comments-post.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-comments-post.php ()(author,comment,comment_parent,comment_post_ID,email,submit,url,wp-comment-cookies-consent)",
 							"method": "POST",
@@ -1445,7 +1445,7 @@
 							"otherinfo": "cookie:comment_author_url_1426d9cdd796a7ce889ede3d94709460\ncookie:comment_author_email_1426d9cdd796a7ce889ede3d94709460"
 						},
 						{
-							"id": "188",
+							"id": "186",
 							"uri": "http://localhost:3004/wp-login.php",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php ()(log,pwd,redirect_to,rememberme,testcookie,wp-submit)",
 							"method": "POST",
@@ -1455,7 +1455,7 @@
 							"otherinfo": "cookie:wordpress_test_cookie"
 						},
 						{
-							"id": "185",
+							"id": "182",
 							"uri": "http://localhost:3004/wp-login.php?action=lostpassword",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (action)(redirect_to,user_login,wp-submit)",
 							"method": "POST",
@@ -1495,6 +1495,16 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
+							"id": "41",
+							"uri": "http://localhost:3004/index.php?rest_route=/",
+							"nodeName": "http:\/\/localhost:3004\/index.php (rest_route)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
+						},
+						{
 							"id": "0",
 							"uri": "http://localhost:3004/robots.txt",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt",
@@ -1505,7 +1515,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "31",
+							"id": "19",
 							"uri": "http://localhost:3004/robots.txt/",
 							"nodeName": "http:\/\/localhost:3004\/robots.txt\/",
 							"method": "GET",
@@ -1515,7 +1525,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "7",
+							"id": "6",
 							"uri": "http://localhost:3004/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3004\/sitemap.xml",
 							"method": "GET",
@@ -1525,14 +1535,14 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						}
 					],
-					"count": "4",
+					"count": "5",
 					"systemic": true,
 					"solution": "<p>Validate that the response does not contain sensitive, personal or user-specific information. If it does, consider the use of the following HTTP response headers, to limit, or prevent the content being stored and retrieved from the cache by another user:</p><p>Cache-Control: no-cache, no-store, must-revalidate, private</p><p>Pragma: no-cache</p><p>Expires: 0</p><p>This configuration directs both HTTP 1.0 and HTTP 1.1 compliant caching servers to not store the response, and to not retrieve the response (without validation) from the cache, in response to a similar request.</p>",
 					"otherinfo": "<p>In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234.</p>",
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
 					"cweid": "524",
 					"wascid": "13",
-					"sourceid": "10"
+					"sourceid": "1"
 				},
 				{
 					"pluginid": "10031",
@@ -1545,17 +1555,7 @@
 					"desc": "<p>This check looks at user-supplied input in query string parameters and POST data to identify where certain HTML attribute values might be controlled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.</p>",
 					"instances":[ 
 						{
-							"id": "119",
-							"uri": "http://localhost:3004/?amp;embed=true&page_id=2",
-							"nodeName": "http:\/\/localhost:3004\/ (amp;embed,page_id)",
-							"method": "GET",
-							"param": "amp;embed",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttp://localhost:3004/?amp;embed=true&page_id=2\n\nappears to include user input in:\na(n) [svg] tag [aria-hidden] attribute\n\nThe user input found was:\namp;embed=true\n\nThe user-controlled value was:\ntrue"
-						},
-						{
-							"id": "145",
+							"id": "124",
 							"uri": "http://localhost:3004/wp-login.php?reauth=1&redirect_to=http%3A%2F%2Flocalhost%3A3004%2Fwp-admin%2F",
 							"nodeName": "http:\/\/localhost:3004\/wp-login.php (reauth,redirect_to)",
 							"method": "GET",
@@ -1565,14 +1565,14 @@
 							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttp://localhost:3004/wp-login.php?reauth=1&redirect_to=http%3A%2F%2Flocalhost%3A3004%2Fwp-admin%2F\n\nappears to include user input in:\na(n) [link] tag [href] attribute\n\nThe user input found was:\nredirect_to=http://localhost:3004/wp-admin/\n\nThe user-controlled value was:\nhttp://localhost:3004/wp-admin/css/forms.min.css?ver=7.2"
 						}
 					],
-					"count": "2",
+					"count": "1",
 					"systemic": false,
 					"solution": "<p>Validate all input and sanitize output it before writing to any HTML attributes.</p>",
-					"otherinfo": "<p>User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:</p><p></p><p>http://localhost:3004/?amp;embed=true&page_id=2</p><p></p><p>appears to include user input in:</p><p>a(n) [svg] tag [aria-hidden] attribute</p><p></p><p>The user input found was:</p><p>amp;embed=true</p><p></p><p>The user-controlled value was:</p><p>true</p>",
+					"otherinfo": "<p>User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:</p><p></p><p>http://localhost:3004/wp-login.php?reauth=1&redirect_to=http%3A%2F%2Flocalhost%3A3004%2Fwp-admin%2F</p><p></p><p>appears to include user input in:</p><p>a(n) [link] tag [href] attribute</p><p></p><p>The user input found was:</p><p>redirect_to=http://localhost:3004/wp-admin/</p><p></p><p>The user-controlled value was:</p><p>http://localhost:3004/wp-admin/css/forms.min.css?ver=7.2</p>",
 					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html</p>",
 					"cweid": "20",
 					"wascid": "20",
-					"sourceid": "89"
+					"sourceid": "91"
 				}
 			]
 		}

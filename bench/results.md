@@ -2,19 +2,19 @@
 
 | App | Scan | Minutes | Seeded bug | Gate | High | Medium | Low | Info |
 |---|---|---|---|---|---|---|---|---|
-| ghost-active | full | 8.0 | caught | blocked | 1 | 6 | 8 | 9 |
+| ghost-active | full | 8.7 | caught | passed (1 advisory) | 0 | 6 | 8 | 9 |
 | ghost | baseline | 0.8 | - | passed | 0 | 4 | 7 | 6 |
-| gitea-active | full | 112.7 | - | scan error | 0 | 0 | 0 | 0 |
-| gitea | baseline | 0.9 | - | passed | 0 | 4 | 4 | 6 |
-| grafana-active | full | 15.2 | caught | blocked | 1 | 3 | 6 | 6 |
-| grafana | baseline | 1.1 | - | passed | 0 | 1 | 6 | 3 |
-| juice-shop | full | 43.8 | caught | blocked | 3 | 7 | 8 | 10 |
+| gitea-active | full | 46.1 | - | scan error | 0 | 0 | 0 | 0 |
+| gitea | baseline | 1.0 | - | passed | 0 | 4 | 4 | 6 |
+| grafana-active | full | 14.5 | caught | passed (1 advisory) | 0 | 3 | 6 | 6 |
+| grafana | baseline | 1.0 | - | passed | 0 | 1 | 6 | 3 |
+| juice-shop | full | 47.7 | caught | blocked | 3 | 7 | 8 | 9 |
 | keycloak | baseline | 0.8 | - | passed | 0 | 4 | 4 | 4 |
 | wordpress | baseline | 0.7 | - | blocked | 1 | 7 | 10 | 7 |
 
 ## ghost-active
 
-- high: Source Code Disclosure - File Inclusion (5)
+- high: Source Code Disclosure - File Inclusion (5) [advisory]
 - medium: Bypassing 403 (3)
 - medium: CORS Misconfiguration (5)
 - medium: Content Security Policy (CSP) Header Not Set (5)
@@ -52,17 +52,17 @@
 - medium: CSP: style-src unsafe-inline (4)
 - low: Cross-Origin-Embedder-Policy Header Missing or Invalid (3)
 - low: Cross-Origin-Opener-Policy Header Missing or Invalid (3)
-- low: Cross-Origin-Resource-Policy Header Missing or Invalid (4)
+- low: Cross-Origin-Resource-Policy Header Missing or Invalid (3)
 - low: Permissions Policy Header Not Set (5)
 
 ## grafana-active
 
-- high: Source Code Disclosure - File Inclusion (8)
-- medium: Bypassing 403 (5)
+- high: Source Code Disclosure - File Inclusion (3) [advisory]
+- medium: Bypassing 403 (4)
 - medium: Content Security Policy (CSP) Header Not Set (5)
-- medium: Integer Overflow Error (6)
-- low: Cross-Origin-Embedder-Policy Header Missing or Invalid (3)
-- low: Cross-Origin-Opener-Policy Header Missing or Invalid (3)
+- medium: Integer Overflow Error (4)
+- low: Cross-Origin-Embedder-Policy Header Missing or Invalid (2)
+- low: Cross-Origin-Opener-Policy Header Missing or Invalid (2)
 - low: Cross-Origin-Resource-Policy Header Missing or Invalid (5)
 - low: Permissions Policy Header Not Set (5)
 - low: Timestamp Disclosure - Unix (4)
