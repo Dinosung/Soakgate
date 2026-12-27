@@ -2,6 +2,10 @@
 
 **AI writes the code faster than anyone can review it. Use the time a release already sits in staging to check it properly.**
 
+![Soak Gate run summary: blocked on SQL injection and redirect findings; medium and low findings reported but not blocking](docs/img/gate-summary.png)
+
+*The gate's output on the [Juice Shop benchmark run](https://github.com/Dinosung/soakgate/blob/bench/bench/reports/juice-shop.json) (raw ZAP report): SQL injection and an open redirect (flagged by two ZAP rules) block the release; medium and low findings are reported and don't. Shortened to the first non-blocking rows.*
+
 Soak Gate is a release pattern plus a small GitHub Action. Every release candidate soaks in staging for a minimum window. During that window three tracks run in parallel, and the candidate is promoted only when all three pass:
 
 ```mermaid
@@ -29,19 +33,19 @@ We ran Soak Gate against throwaway instances of popular open-source apps, starte
 
 | App | Scan | Minutes | Gate | High | Medium | Low |
 |---|---|---|---|---|---|---|
-| OWASP Juice Shop (deliberately vulnerable control) | full, active, AJAX spider | 58.1 | **blocked** | 3 | 5 | 8 |
-| Gitea | baseline, passive | 1.4 | passed | 0 | 4 | 4 |
-| Grafana | baseline, passive | 1.3 | passed | 0 | 1 | 6 |
+| OWASP Juice Shop (deliberately vulnerable control) | full, active, AJAX spider | 44.4 | **blocked** | 3 | 7 | 8 |
+| Gitea | baseline, passive | 1.0 | passed | 0 | 4 | 4 |
+| Grafana | baseline, passive | 1.0 | passed | 0 | 1 | 6 |
 | Keycloak | baseline, passive | 0.8 | passed | 0 | 4 | 4 |
-| Ghost | baseline, passive | 0.9 | passed | 0 | 4 | 7 |
-| WordPress | baseline, passive | 0.9 | **blocked** | 1 | 7 | 10 |
+| Ghost | baseline, passive | 0.8 | passed | 0 | 4 | 7 |
+| WordPress | baseline, passive | 0.8 | **blocked** | 1 | 7 | 10 |
 
-- **It catches real issues.** The active scan of Juice Shop found SQL injection and an open redirect, and the gate blocked.
+- **It catches real issues.** The active scan of Juice Shop found SQL injection and an open redirect (flagged by two ZAP rules), and the gate blocked.
 - **It doesn't block on noise.** On Gitea, Grafana, Keycloak and Ghost the passive scan found no highs. The mediums were mostly missing or weak security headers (CSP, clickjacking, cross-origin policies), plus missing anti-CSRF tokens on Gitea and missing Subresource Integrity on Ghost. They are reported in the summary but never block.
 - **The WordPress block is the accept-or-fix workflow in action.** ZAP flagged the PHP version the official image advertises (it also sends `X-Powered-By`). Hide it (`expose_php = Off`) or accept the finding with an owner and an expiry.
 - **Limits:** scans were unauthenticated, so the passive runs cover public pages only. Ghost and Keycloak ran in development mode. Results reflect each image's latest version on the run date.
 
-Reproduce it with the workflow on the [`bench` branch](https://github.com/Dinosung/soakgate/tree/bench); raw results are in [`bench/results.md`](https://github.com/Dinosung/soakgate/blob/bench/bench/results.md).
+Reproduce it with the workflow on the [`bench` branch](https://github.com/Dinosung/soakgate/tree/bench); the summary is in [`bench/results.md`](https://github.com/Dinosung/soakgate/blob/bench/bench/results.md) and each app's raw ZAP report in [`bench/reports/`](https://github.com/Dinosung/soakgate/tree/bench/bench/reports). Scan times and counts vary a little between runs.
 
 ## Defaults
 
@@ -50,6 +54,7 @@ Reproduce it with the workflow on the [`bench` branch](https://github.com/Dinosu
 | Minimum soak | 2 hours | Long enough for a full active scan of a typical app; tune per service. |
 | Blocks promotion | unaccepted **high** findings | Blocking on everything means people route around the gate. |
 | Below threshold | reported in the run summary, never blocks | Triage on your normal cadence. |
+| Known-noisy rules | reported as advisory, never block on their own | Measured, not guessed: ZAP's "Source Code Disclosure - File Inclusion" falsely blocked Grafana and Ghost in the benchmark. `block-noisy-rules: true` restores blocking. |
 | Accepting a finding | PR to `.soakgate/accepted.toml` with owner, reason, expiry, and ideally a URL prefix | Risk acceptance is reviewed, scoped, and expires on its own. Without a URL it covers that rule everywhere. |
 | Releases in flight | one at a time; newer merges batch behind it | A busy repo still ships: the soak doesn't restart on every merge. |
 | Emergency fix | skip the timer with approval, never the scan | See [hotfix lane](docs/pattern.md#hotfix-lane). |
@@ -58,7 +63,7 @@ Reproduce it with the workflow on the [`bench` branch](https://github.com/Dinosu
 
 Nobody adds a gate that might block their deploys in week one, so start by watching:
 
-1. **Try it (a few minutes).** Copy [examples/try-it.yml](examples/try-it.yml) into `.github/workflows/`, open Actions, click "Try Soak Gate", and paste a staging URL you own. It runs a passive scan (no attack traffic) and reports findings without blocking anything.
+1. **Try it (a few minutes).** Copy [examples/try-it.yml](examples/try-it.yml) into `.github/workflows/`, open Actions, click "Try Soak Gate", and paste a staging URL you own. It runs a passive scan (no attack traffic) and reports findings without blocking anything. No staging site? Leave the URL blank: demo mode scans a throwaway OWASP Juice Shop inside the runner.
 2. **Report on every release.** Add the step below to your pipeline with `scan: baseline` and `report-only: true`. For a week or two, see what it *would* have blocked, then fix or accept those.
 3. **Gate.** Remove `report-only`. Unaccepted high-risk findings now block promotion.
 4. **Full soak.** Switch to `scan: full` and add the soak timer and parallel tracks below. Feed in other scanners through [SARIF](#bring-your-own-scanner-sarif) whenever you like.
@@ -72,14 +77,14 @@ Nobody adds a gate that might block their deploys in week one, so start by watch
 The security track is one step:
 
 ```yaml
-- uses: Dinosung/soakgate@9bfafb254605a9b108261b53dfc10bd9730763d7
+- uses: Dinosung/soakgate@152572c20dbb7934964ee39e1b3c703b5c1d709d
   with:
     target: https://staging.example.com
     scan: full        # or baseline for a passive scan in minutes
     fail-on: high     # low | medium | high
 ```
 
-It runs an [OWASP ZAP](https://www.zaproxy.org/) scan against the deployed candidate, uploads the HTML and JSON reports as an artifact, writes a findings table to the run summary, and fails the job if any unaccepted finding on the target's host is at or above `fail-on`. Findings ZAP saw on third-party hosts, such as CDNs, are listed as ignored.
+It runs an [OWASP ZAP](https://www.zaproxy.org/) scan against the deployed candidate, uploads the HTML and JSON reports as an artifact, writes a findings table to the run summary (with the request, parameter, payload and evidence for each blocking finding, so a person can confirm it in minutes), and fails the job if any unaccepted finding on the target's host is at or above `fail-on`. Findings ZAP saw on third-party hosts, such as CDNs, are listed as ignored.
 
 | Input | Default | |
 |---|---|---|
@@ -87,6 +92,7 @@ It runs an [OWASP ZAP](https://www.zaproxy.org/) scan against the deployed candi
 | `scan` | `full` | `baseline` is passive; `full` sends real attack traffic to `target`; `none` skips ZAP and gates only on `sarif`. |
 | `sarif` | | SARIF 2.1.0 files from earlier steps, whitespace- or newline-separated; globs allowed. See below. |
 | `fail-on` | `high` | Lowest risk that blocks. |
+| `block-noisy-rules` | `false` | `true` lets known-noisy ZAP rules block too. |
 | `report-only` | `false` | `true` reports what would block without failing the job. Gate errors (a missing report, a failed scan) still fail it. |
 | `accepted` | `.soakgate/accepted.toml` | Accepted-findings file. |
 | `zap-args` | | Extra ZAP options, whitespace-separated, e.g. `-c rules.tsv -n app.context` (paths relative to the workspace). |
@@ -104,7 +110,7 @@ Any scanner that writes [SARIF 2.1.0](https://docs.oasis-open.org/sarif/sarif/v2
 ```yaml
 - name: Dependency scan
   run: docker run --rm -v "$PWD:/src" aquasec/trivy fs --format sarif --output /src/trivy.sarif /src
-- uses: Dinosung/soakgate@9bfafb254605a9b108261b53dfc10bd9730763d7
+- uses: Dinosung/soakgate@152572c20dbb7934964ee39e1b3c703b5c1d709d
   with:
     target: https://staging.example.com
     scan: full          # or none to gate on SARIF alone

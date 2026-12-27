@@ -20,6 +20,9 @@ inputs:
   report-only:
     description: "true to report what would block without failing the job. Gate errors still fail it."
     default: "false"
+  block-noisy-rules:
+    description: "true to let known-noisy ZAP rules (see README) block. By default they are reported as advisory."
+    default: "false"
   accepted:
     description: Path to the accepted-findings TOML file.
     default: .soakgate/accepted.toml
@@ -88,9 +91,11 @@ runs:
         SCAN: ${{ inputs.scan }}
         SARIF: ${{ inputs.sarif }}
         REPORT_ONLY: ${{ inputs.report-only }}
+        BLOCK_NOISY: ${{ inputs.block-noisy-rules }}
       run: |
         args=()
         [ "$REPORT_ONLY" != true ] || args+=(--report-only)
+        [ "$BLOCK_NOISY" != true ] || args+=(--block-noisy)
         [ "$SCAN" = none ] || args+=(soakgate-out/report.json --target "$TARGET")
         set -f  # gate.py expands globs itself, so a pattern that matches nothing fails the gate
         for f in $SARIF; do args+=(--sarif "$f"); done
