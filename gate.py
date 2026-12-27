@@ -14,6 +14,10 @@ RISKS = ["info", "low", "medium", "high"]
 REQUIRED = ("id", "reason", "owner", "expires")
 KEYS = set(REQUIRED) | {"url", "tool", "path", "fingerprint"}
 LEVELS = {"error": 2, "warning": 2, "note": 1, "none": 0}  # level alone caps at medium
+# ZAP rules that misfire on ordinary apps, so they are advisory unless --block-noisy is set.
+# 43 Source Code Disclosure - File Inclusion: flags any parameter whose response merely differs;
+# in the benchmark it falsely blocked Grafana and Ghost and even flagged the planted test page.
+NOISY_ZAP_RULES = {"43"}
 
 
 class GateError(Exception):
@@ -188,6 +192,7 @@ def main(argv=None, today=None):
     p.add_argument("--sarif", action="append", default=[], help="SARIF 2.1.0 file or glob; repeatable")
     p.add_argument("--fail-on", choices=RISKS[1:], default="high")
     p.add_argument("--report-only", action="store_true", help="report what would block, but exit 0 (errors still exit 2)")
+    p.add_argument("--block-noisy", action="store_true", help="let known-noisy ZAP rules block too")
     p.add_argument("--accepted", help="accepted-findings TOML file")
     p.add_argument("--target", help="only count ZAP findings on this URL's host (ZAP also reports third-party hosts it saw)")
     args = p.parse_args(argv)
@@ -230,6 +235,8 @@ def main(argv=None, today=None):
             continue
         if any(matches(f, e) for e in accepted):
             f["status"] = "accepted"
+        elif f["tool"] == "ZAP" and f["ids"] & NOISY_ZAP_RULES and not args.block_noisy:
+            f["status"] = "advisory (noisy rule)"
         (blocking if f["risk"] >= threshold and not f["status"] else other).append(f)
 
     text = summarize(blocking, other, suppressed, expired, args.fail_on, args.report_only)

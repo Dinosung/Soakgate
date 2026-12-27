@@ -54,6 +54,7 @@ Reproduce it with the workflow on the [`bench` branch](https://github.com/Dinosu
 | Minimum soak | 2 hours | Long enough for a full active scan of a typical app; tune per service. |
 | Blocks promotion | unaccepted **high** findings | Blocking on everything means people route around the gate. |
 | Below threshold | reported in the run summary, never blocks | Triage on your normal cadence. |
+| Known-noisy rules | reported as advisory, never block on their own | ZAP's "Source Code Disclosure - File Inclusion" falsely blocked Grafana and Ghost in the active-scan benchmark runs. The trade-off: a real hit from that rule won't block either. `block-noisy-rules: true` restores blocking. |
 | Accepting a finding | PR to `.soakgate/accepted.toml` with owner, reason, expiry, and ideally a URL prefix | Risk acceptance is reviewed, scoped, and expires on its own. Without a URL it covers that rule everywhere. |
 | Releases in flight | one at a time; newer merges batch behind it | A busy repo still ships: the soak doesn't restart on every merge. |
 | Emergency fix | skip the timer with approval, never the scan | See [hotfix lane](docs/pattern.md#hotfix-lane). |
@@ -91,6 +92,7 @@ It runs an [OWASP ZAP](https://www.zaproxy.org/) scan against the deployed candi
 | `scan` | `full` | `baseline` is passive; `full` sends real attack traffic to `target`; `none` skips ZAP and gates only on `sarif`. |
 | `sarif` | | SARIF 2.1.0 files from earlier steps, whitespace- or newline-separated; globs allowed. See below. |
 | `fail-on` | `high` | Lowest risk that blocks. |
+| `block-noisy-rules` | `false` | `true` lets known-noisy ZAP rules block too. |
 | `report-only` | `false` | `true` reports what would block without failing the job. Gate errors (a missing report, a failed scan) still fail it. |
 | `accepted` | `.soakgate/accepted.toml` | Accepted-findings file. |
 | `zap-args` | | Extra ZAP options, whitespace-separated, e.g. `-c rules.tsv -n app.context` (paths relative to the workspace). |

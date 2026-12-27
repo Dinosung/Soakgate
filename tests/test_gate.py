@@ -273,6 +273,19 @@ class SarifTest(unittest.TestCase):
         self.assertNotIn("<b>", text)
         self.assertNotIn("\n\n[l]", text)
 
+    def test_noisy_rules_are_advisory_unless_opted_in(self):
+        path = os.path.join(self.d, "noisy.json")
+        with open(REPORT) as f:
+            report = json.load(f)
+        report["site"][0]["alerts"] = [dict(report["site"][0]["alerts"][0], pluginid="43", alertRef="43",
+                                            name="Source Code Disclosure - File Inclusion")]
+        with open(path, "w") as f:
+            json.dump(report, f)
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(gate.main([path], today=TODAY), 0)
+        self.assertIn("advisory (noisy rule)", out.getvalue())
+        self.assertEqual(gate_run([path, "--block-noisy"]), 1)
+
     def test_standard_library_only(self):
         import ast
         with open(gate.__file__) as f:
