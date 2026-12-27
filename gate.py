@@ -3,6 +3,7 @@
 import argparse
 import datetime
 import glob
+import html
 import json
 import os
 import sys
@@ -28,6 +29,7 @@ def load_findings(path):
         report = json.load(f)
     for site in report.get("site", []):
         for a in site.get("alerts", []):
+            first = (a.get("instances") or [{}])[0]
             yield {
                 "tool": "ZAP",
                 "ids": {a.get("alertRef"), a.get("pluginid")} - {None},
@@ -38,6 +40,8 @@ def load_findings(path):
                 "site": site.get("@name", ""),
                 "where": site.get("@name", ""),
                 "status": "",
+                "repro": [("Request", f"{first.get('method', '')} {first.get('uri', '')}".strip()), ("Parameter", first.get("param")),
+                          ("Attack", first.get("attack")), ("Evidence", first.get("evidence"))],
             }
 
 
@@ -108,6 +112,7 @@ def load_sarif(path):
                 "where": f"{uri}:{line}" if uri and line else uri,
                 # Only the kinds SARIF defines as non-failing are exempt; anything else, typos included, can block.
                 "status": "suppressed" if suppressed else kind if kind in ("review", "open", "informational") else "",
+                "repro": [("Location", f"{uri}:{line}" if uri and line else uri), ("Message", message)],
             }
 
 
@@ -149,6 +154,11 @@ def matches(finding, e):
     return not (e.get("path") and not (paths and all(p.startswith(e["path"]) for p in paths)))
 
 
+def clean(value, limit=300):
+    value = " ".join(str(value).split()).replace("`", "'")
+    return value if len(value) <= limit else value[:limit] + "…"
+
+
 def summarize(blocking, other, suppressed, expired, fail_on, report_only=False):
     verdict = ("would block (report-only)" if report_only else "BLOCKED") if blocking else "passed"
     lines = [f"## Soak Gate: {verdict}", ""]
@@ -158,10 +168,17 @@ def summarize(blocking, other, suppressed, expired, fail_on, report_only=False):
                         (f"Suppressed in source, no owner or expiry ({len(suppressed)})", suppressed)):
         if rows:
             lines += [f"### {title}", "", "| Risk | Tool | Finding | ID | Status | Instances | Where |", "|---|---|---|---|---|---|---|"]
-            lines += ["| " + " | ".join(str(c).replace("|", "\\|") for c in (
+            lines += ["| " + " | ".join(html.escape(clean(c)).replace("|", "\\|") for c in (
                 RISKS[r["risk"]], r["tool"], r["name"], ", ".join(sorted(r["ids"])), r["status"], r["count"], r["where"])) + " |"
                 for r in sorted(rows, key=lambda r: -r["risk"])]
             lines.append("")
+        if rows and rows is blocking:
+            lines += ["#### How to reproduce", ""]
+            for r in rows:
+                label = clean(f"{r['tool']}: {r['name']} ({', '.join(sorted(r['ids']))})", 160)
+                # Scan results are attacker-influenced: escape HTML outside code spans; inside them, clean() is enough.
+                lines += [f"<details><summary>{html.escape(label)}</summary>", ""]
+                lines += [f"- **{k}:** `{c}`" for k, v in r.get("repro", []) if v and (c := clean(v))] + ["", "</details>", ""]
     return "\n".join(lines)
 
 

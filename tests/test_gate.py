@@ -251,6 +251,28 @@ class SarifTest(unittest.TestCase):
             self.assertEqual(f.read(), "blocking=1\n")
         self.assertEqual(gate_run(["--sarif", os.path.join(self.d, "none.sarif"), "--report-only"]), 2)
 
+    def test_blocking_findings_show_how_to_reproduce(self):
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            gate.main([REPORT, "--sarif", TRIVY], today=TODAY)
+        text = out.getvalue()
+        self.assertIn("#### How to reproduce", text)
+        self.assertIn("**Request:** `GET https://staging.example.com/search?q=1`", text)
+        self.assertIn("**Parameter:** `q`", text)
+        self.assertIn("**Location:** `requirements.txt:3`", text)
+        self.assertIn("Package: example-lib Installed Version: 1.0.0", text)
+        self.assertNotIn("CSP", text.split("#### How to reproduce")[1].split("### Non-blocking")[0])  # only blocking findings
+
+    def test_scan_text_cannot_inject_markup(self):
+        evil = "a</summary></details><img src=x>\n\n[l](http://e) | x"
+        p = sarif(self.d, [result("R", properties={"security-severity": "9.0"})], [{"id": "R\n\n<b>", "name": evil}])
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            gate.main(["--sarif", p], today=TODAY)
+        text = out.getvalue()
+        self.assertNotIn("<img", text)
+        self.assertNotIn("</summary></details>", text)
+        self.assertNotIn("<b>", text)
+        self.assertNotIn("\n\n[l]", text)
+
     def test_standard_library_only(self):
         import ast
         with open(gate.__file__) as f:
