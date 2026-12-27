@@ -1,0 +1,2333 @@
+{
+	"@programName": "ZAP",
+	"@version": "2.17.1",
+	"@generated": "Sun, 27 Dec 2026 06:33:37",
+	"created": "2026-12-27T06:33:37.323568040Z",
+	"insights":[
+		{
+			"level": "Low",
+			"reason": "Warning",
+			"site": "",
+			"key": "insight.log.warn",
+			"description": "ZAP warnings logged - see the zap.log file for details",
+			"statistic": "8"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "47"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.code.3xx",
+			"description": "Percentage of responses with status code 3xx",
+			"statistic": "10"
+		},
+		{
+			"level": "Info",
+			"reason": "Exceeded Low",
+			"site": "http://localhost:3008",
+			"key": "insight.code.4xx",
+			"description": "Percentage of responses with status code 4xx",
+			"statistic": "41"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.code.5xx",
+			"description": "Percentage of responses with status code 5xx",
+			"statistic": "1"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.ctype.application/javascript",
+			"description": "Percentage of endpoints with content type application/javascript",
+			"statistic": "8"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.ctype.application/json",
+			"description": "Percentage of endpoints with content type application/json",
+			"statistic": "11"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.ctype.application/rss+xml",
+			"description": "Percentage of endpoints with content type application/rss+xml",
+			"statistic": "1"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.ctype.font/woff2",
+			"description": "Percentage of endpoints with content type font/woff2",
+			"statistic": "1"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.ctype.image/png",
+			"description": "Percentage of endpoints with content type image/png",
+			"statistic": "1"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.ctype.image/x-icon",
+			"description": "Percentage of endpoints with content type image/x-icon",
+			"statistic": "2"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.ctype.text/css",
+			"description": "Percentage of endpoints with content type text/css",
+			"statistic": "5"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.ctype.text/html",
+			"description": "Percentage of endpoints with content type text/html",
+			"statistic": "44"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.ctype.text/markdown",
+			"description": "Percentage of endpoints with content type text/markdown",
+			"statistic": "2"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.ctype.text/plain",
+			"description": "Percentage of endpoints with content type text/plain",
+			"statistic": "5"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.ctype.text/xml",
+			"description": "Percentage of endpoints with content type text/xml",
+			"statistic": "7"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.ctype.video/mp4",
+			"description": "Percentage of endpoints with content type video/mp4",
+			"statistic": "1"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.method.GET",
+			"description": "Percentage of endpoints with method GET",
+			"statistic": "98"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.method.POST",
+			"description": "Percentage of endpoints with method POST",
+			"statistic": "1"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.endpoint.total",
+			"description": "Count of total endpoints",
+			"statistic": "69"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "http://localhost:3008",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "2"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://cdn.jsdelivr.net",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "92"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://cdn.jsdelivr.net",
+			"key": "insight.code.3xx",
+			"description": "Percentage of responses with status code 3xx",
+			"statistic": "7"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://cdn.jsdelivr.net",
+			"key": "insight.endpoint.ctype.application/javascript",
+			"description": "Percentage of endpoints with content type application/javascript",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://cdn.jsdelivr.net",
+			"key": "insight.endpoint.method.GET",
+			"description": "Percentage of endpoints with method GET",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://cdn.jsdelivr.net",
+			"key": "insight.endpoint.total",
+			"description": "Count of total endpoints",
+			"statistic": "3"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://cdn.jsdelivr.net",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "1"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://static.ghost.org",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://static.ghost.org",
+			"key": "insight.endpoint.ctype.image/jpeg",
+			"description": "Percentage of endpoints with content type image/jpeg",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://static.ghost.org",
+			"key": "insight.endpoint.method.GET",
+			"description": "Percentage of endpoints with method GET",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://static.ghost.org",
+			"key": "insight.endpoint.total",
+			"description": "Count of total endpoints",
+			"statistic": "2"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://static.ghost.org",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "5"
+		}
+	],
+	"site":[ 
+		{
+			"@name": "https://static.ghost.org",
+			"@host": "static.ghost.org",
+			"@port": "443",
+			"@ssl": "true",
+			"alerts": [ 
+				{
+					"pluginid": "10098",
+					"alertRef": "10098",
+					"alert": "Cross-Domain Misconfiguration",
+					"name": "Cross-Domain Misconfiguration",
+					"riskcode": "2",
+					"confidence": "2",
+					"riskdesc": "Medium (Medium)",
+					"desc": "<p>Web browser data loading may be possible, due to a Cross Origin Resource Sharing (CORS) misconfiguration on the web server.</p>",
+					"instances":[ 
+						{
+							"id": "133",
+							"uri": "https://static.ghost.org/v4.0.0/images/feature-image.jpg",
+							"nodeName": "https:\/\/static.ghost.org\/v4.0.0\/images\/feature-image.jpg",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "access-control-allow-origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "139",
+							"uri": "https://static.ghost.org/v5.0.0/images/publication-cover.jpg",
+							"nodeName": "https:\/\/static.ghost.org\/v5.0.0\/images\/publication-cover.jpg",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "access-control-allow-origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						}
+					],
+					"count": "2",
+					"systemic": false,
+					"solution": "<p>Ensure that sensitive data is not available in an unauthenticated manner (using IP address white-listing, for instance).</p><p>Configure the \"Access-Control-Allow-Origin\" HTTP header to a more restrictive set of domains, or remove all CORS headers entirely, to allow the web browser to enforce the Same Origin Policy (SOP) in a more restrictive manner.</p>",
+					"otherinfo": "<p>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</p>",
+					"reference": "<p>https://vulncat.fortify.com/en/detail?category=HTML5&subcategory=Overly%20Permissive%20CORS%20Policy</p>",
+					"cweid": "264",
+					"wascid": "14",
+					"sourceid": "133"
+				},
+				{
+					"pluginid": "10035",
+					"alertRef": "10035-1",
+					"alert": "Strict-Transport-Security Header Not Set",
+					"name": "Strict-Transport-Security Header Not Set",
+					"riskcode": "1",
+					"confidence": "3",
+					"riskdesc": "Low (High)",
+					"desc": "<p>HTTP Strict Transport Security (HSTS) is a web security policy mechanism whereby a web server declares that complying user agents (such as a web browser) are to interact with it using only secure HTTPS connections (i.e. HTTP layered over TLS/SSL). HSTS is an IETF standards track protocol and is specified in RFC 6797.</p>",
+					"instances":[ 
+						{
+							"id": "135",
+							"uri": "https://static.ghost.org/v4.0.0/images/feature-image.jpg",
+							"nodeName": "https:\/\/static.ghost.org\/v4.0.0\/images\/feature-image.jpg",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "142",
+							"uri": "https://static.ghost.org/v5.0.0/images/publication-cover.jpg",
+							"nodeName": "https:\/\/static.ghost.org\/v5.0.0\/images\/publication-cover.jpg",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "2",
+					"systemic": false,
+					"solution": "<p>Ensure that your web server, application server, load balancer, etc. is configured to enforce Strict-Transport-Security.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Strict_Transport_Security_Cheat_Sheet.html</p><p>https://community.owasp.org/Security_Headers</p><p>https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security</p><p>https://caniuse.com/stricttransportsecurity</p><p>https://datatracker.ietf.org/doc/html/rfc6797</p>",
+					"cweid": "319",
+					"wascid": "15",
+					"sourceid": "133"
+				},
+				{
+					"pluginid": "10050",
+					"alertRef": "10050-2",
+					"alert": "Retrieved from Cache",
+					"name": "Retrieved from Cache",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informational (Medium)",
+					"desc": "<p>The content was retrieved from a shared cache. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where caching servers such as \"proxy\" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>",
+					"instances":[ 
+						{
+							"id": "134",
+							"uri": "https://static.ghost.org/v4.0.0/images/feature-image.jpg",
+							"nodeName": "https:\/\/static.ghost.org\/v4.0.0\/images\/feature-image.jpg",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Age: 299",
+							"otherinfo": "The presence of the 'Age' header indicates that a HTTP/1.1 compliant caching server is in use."
+						},
+						{
+							"id": "149",
+							"uri": "https://static.ghost.org/v4.0.0/images/feature-image.jpg",
+							"nodeName": "https:\/\/static.ghost.org\/v4.0.0\/images\/feature-image.jpg",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Age: 303",
+							"otherinfo": "The presence of the 'Age' header indicates that a HTTP/1.1 compliant caching server is in use."
+						},
+						{
+							"id": "140",
+							"uri": "https://static.ghost.org/v5.0.0/images/publication-cover.jpg",
+							"nodeName": "https:\/\/static.ghost.org\/v5.0.0\/images\/publication-cover.jpg",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Age: 237",
+							"otherinfo": "The presence of the 'Age' header indicates that a HTTP/1.1 compliant caching server is in use."
+						},
+						{
+							"id": "152",
+							"uri": "https://static.ghost.org/v5.0.0/images/publication-cover.jpg",
+							"nodeName": "https:\/\/static.ghost.org\/v5.0.0\/images\/publication-cover.jpg",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Age: 241",
+							"otherinfo": "The presence of the 'Age' header indicates that a HTTP/1.1 compliant caching server is in use."
+						}
+					],
+					"count": "4",
+					"systemic": false,
+					"solution": "<p>Validate that the response does not contain sensitive, personal or user-specific information. If it does, consider the use of the following HTTP response headers, to limit, or prevent the content being stored and retrieved from the cache by another user:</p><p>Cache-Control: no-cache, no-store, must-revalidate, private</p><p>Pragma: no-cache</p><p>Expires: 0</p><p>This configuration directs both HTTP 1.0 and HTTP 1.1 compliant caching servers to not store the response, and to not retrieve the response (without validation) from the cache, in response to a similar request.</p>",
+					"otherinfo": "<p>The presence of the 'Age' header indicates that a HTTP/1.1 compliant caching server is in use.</p>",
+					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.rfc-editor.org/rfc/rfc9110.html</p>",
+					"cweid": "525",
+					"wascid": "-1",
+					"sourceid": "133"
+				}
+			]
+		},
+		{
+			"@name": "https://cdn.jsdelivr.net",
+			"@host": "cdn.jsdelivr.net",
+			"@port": "443",
+			"@ssl": "true",
+			"alerts": [ 
+				{
+					"pluginid": "10098",
+					"alertRef": "10098",
+					"alert": "Cross-Domain Misconfiguration",
+					"name": "Cross-Domain Misconfiguration",
+					"riskcode": "2",
+					"confidence": "2",
+					"riskdesc": "Medium (Medium)",
+					"desc": "<p>Web browser data loading may be possible, due to a Cross Origin Resource Sharing (CORS) misconfiguration on the web server.</p>",
+					"instances":[ 
+						{
+							"id": "138",
+							"uri": "https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js",
+							"nodeName": "https:\/\/cdn.jsdelivr.net\/ghost\/portal@~2.72\/umd\/portal.min.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "132",
+							"uri": "https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js",
+							"nodeName": "https:\/\/cdn.jsdelivr.net\/ghost\/sodo-search@~1.9\/umd\/sodo-search.min.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						}
+					],
+					"count": "2",
+					"systemic": false,
+					"solution": "<p>Ensure that sensitive data is not available in an unauthenticated manner (using IP address white-listing, for instance).</p><p>Configure the \"Access-Control-Allow-Origin\" HTTP header to a more restrictive set of domains, or remove all CORS headers entirely, to allow the web browser to enforce the Same Origin Policy (SOP) in a more restrictive manner.</p>",
+					"otherinfo": "<p>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</p>",
+					"reference": "<p>https://vulncat.fortify.com/en/detail?category=HTML5&subcategory=Overly%20Permissive%20CORS%20Policy</p>",
+					"cweid": "264",
+					"wascid": "14",
+					"sourceid": "130"
+				},
+				{
+					"pluginid": "10035",
+					"alertRef": "10035-1",
+					"alert": "Strict-Transport-Security Header Not Set",
+					"name": "Strict-Transport-Security Header Not Set",
+					"riskcode": "1",
+					"confidence": "3",
+					"riskdesc": "Low (High)",
+					"desc": "<p>HTTP Strict Transport Security (HSTS) is a web security policy mechanism whereby a web server declares that complying user agents (such as a web browser) are to interact with it using only secure HTTPS connections (i.e. HTTP layered over TLS/SSL). HSTS is an IETF standards track protocol and is specified in RFC 6797.</p>",
+					"instances":[ 
+						{
+							"id": "160",
+							"uri": "https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js",
+							"nodeName": "https:\/\/cdn.jsdelivr.net\/ghost\/portal@~2.72\/umd\/portal.min.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "158",
+							"uri": "https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js",
+							"nodeName": "https:\/\/cdn.jsdelivr.net\/ghost\/sodo-search@~1.9\/umd\/sodo-search.min.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "2",
+					"systemic": false,
+					"solution": "<p>Ensure that your web server, application server, load balancer, etc. is configured to enforce Strict-Transport-Security.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Strict_Transport_Security_Cheat_Sheet.html</p><p>https://community.owasp.org/Security_Headers</p><p>https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security</p><p>https://caniuse.com/stricttransportsecurity</p><p>https://datatracker.ietf.org/doc/html/rfc6797</p>",
+					"cweid": "319",
+					"wascid": "15",
+					"sourceid": "174"
+				},
+				{
+					"pluginid": "10050",
+					"alertRef": "10050-1",
+					"alert": "Retrieved from Cache",
+					"name": "Retrieved from Cache",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informational (Medium)",
+					"desc": "<p>The content was retrieved from a shared cache. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where caching servers such as \"proxy\" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>",
+					"instances":[ 
+						{
+							"id": "145",
+							"uri": "https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js",
+							"nodeName": "https:\/\/cdn.jsdelivr.net\/ghost\/portal@~2.72\/umd\/portal.min.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "HIT",
+							"otherinfo": ""
+						},
+						{
+							"id": "136",
+							"uri": "https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js",
+							"nodeName": "https:\/\/cdn.jsdelivr.net\/ghost\/sodo-search@~1.9\/umd\/sodo-search.min.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "HIT",
+							"otherinfo": ""
+						}
+					],
+					"count": "2",
+					"systemic": false,
+					"solution": "<p>Validate that the response does not contain sensitive, personal or user-specific information. If it does, consider the use of the following HTTP response headers, to limit, or prevent the content being stored and retrieved from the cache by another user:</p><p>Cache-Control: no-cache, no-store, must-revalidate, private</p><p>Pragma: no-cache</p><p>Expires: 0</p><p>This configuration directs both HTTP 1.0 and HTTP 1.1 compliant caching servers to not store the response, and to not retrieve the response (without validation) from the cache, in response to a similar request.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.rfc-editor.org/rfc/rfc9110.html</p>",
+					"cweid": "525",
+					"wascid": "-1",
+					"sourceid": "130"
+				}
+			]
+		},
+		{
+			"@name": "http://localhost:3008",
+			"@host": "localhost",
+			"@port": "3008",
+			"@ssl": "false",
+			"alerts": [ 
+				{
+					"pluginid": "40018",
+					"alertRef": "40018",
+					"alert": "SQL Injection",
+					"name": "SQL Injection",
+					"riskcode": "3",
+					"confidence": "2",
+					"riskdesc": "High (Medium)",
+					"desc": "<p>SQL injection may be possible.</p>",
+					"instances":[ 
+						{
+							"id": "221",
+							"uri": "http://localhost:3008/soak-canary?id=3-2",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary (id)",
+							"method": "GET",
+							"param": "id",
+							"attack": "3-2",
+							"evidence": "",
+							"otherinfo": "The original page results were successfully replicated using the expression [3-2] as the parameter value\nThe parameter value being modified was stripped from the HTML output for the purposes of the comparison."
+						}
+					],
+					"count": "1",
+					"systemic": false,
+					"solution": "<p>Do not trust client side input, even if there is client side validation in place.</p><p>In general, type check all data on the server side.</p><p>If the application uses JDBC, use PreparedStatement or CallableStatement, with parameters passed by '?'</p><p>If the application uses ASP, use ADO Command Objects with strong type checking and parameterized queries.</p><p>If database Stored Procedures can be used, use them.</p><p>Do *not* concatenate strings into queries in the stored procedure, or use 'exec', 'exec immediate', or equivalent functionality!</p><p>Do not create dynamic SQL queries using simple string concatenation.</p><p>Escape all data received from the client.</p><p>Apply an 'allow list' of allowed characters, or a 'deny list' of disallowed characters in user input.</p><p>Apply the principle of least privilege by using the least privileged database user possible.</p><p>In particular, avoid using the 'sa' or 'db-owner' database users. This does not eliminate SQL injection, but minimizes its impact.</p><p>Grant the minimum database access that is necessary for the application.</p>",
+					"otherinfo": "<p>The original page results were successfully replicated using the expression [3-2] as the parameter value</p><p>The parameter value being modified was stripped from the HTML output for the purposes of the comparison.</p>",
+					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html</p>",
+					"cweid": "89",
+					"wascid": "19",
+					"sourceid": "4102"
+				},
+				{
+					"pluginid": "43",
+					"alertRef": "43",
+					"alert": "Source Code Disclosure - File Inclusion",
+					"name": "Source Code Disclosure - File Inclusion",
+					"riskcode": "3",
+					"confidence": "2",
+					"riskdesc": "High (Medium)",
+					"desc": "<p>The Path Traversal attack technique allows an attacker access to files, directories, and commands that potentially reside outside the web document root directory. An attacker may manipulate a URL in such a way that the web site will execute or reveal the contents of arbitrary files anywhere on the web server. Any device that exposes an HTTP-based interface is potentially vulnerable to Path Traversal.</p><p></p><p>Most web sites restrict user access to a specific portion of the file-system, typically called the \"web document root\" or \"CGI root\" directory. These directories contain the files intended for user access and the executable necessary to drive web application functionality. To access files or execute commands anywhere on the file-system, Path Traversal attacks will utilize the ability of special-characters sequences.</p><p></p><p>The most basic Path Traversal attack uses the \"../\" special-character sequence to alter the resource location requested in the URL. Although most popular web servers will prevent this technique from escaping the web document root, alternate encodings of the \"../\" sequence may help bypass the security filters. These method variations include valid and invalid Unicode-encoding (\"..%u2216\" or \"..%c0%af\") of the forward slash character, backslash characters (\"..\\\") on Windows-based servers, URL encoded characters \"%2e%2e%2f\"), and double URL encoding (\"..%255c\") of the backslash character.</p><p></p><p>Even if the web server properly restricts Path Traversal attempts in the URL path, a web application itself may still be vulnerable due to improper handling of user-supplied input. This is a common problem of web applications that use template mechanisms or load static text from files. In variations of the attack, the original URL parameter value is substituted with the file name of one of the web application's dynamic scripts. Consequently, the results can reveal source code because the file is interpreted as text instead of an executable script. These techniques often employ additional special characters such as the dot (\".\") to reveal the listing of the current working directory, or \"%00\" NULL characters in order to bypass rudimentary file extension checks.</p>",
+					"instances":[ 
+						{
+							"id": "617",
+							"uri": "http://localhost:3008/ghost/api/content/newsletters/?limit=100&key=0202465894a0348951e7bebaba",
+							"nodeName": "http:\/\/localhost:3008\/ghost\/api\/content\/newsletters\/ (key,limit)",
+							"method": "GET",
+							"param": "key",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The output for the source code filename [] differs sufficiently from that of the random parameter [ozpnerhmclufyxbcbzmhupmlqxtkqpgypabruq], at [55%], compared to a threshold of [75%]"
+						},
+						{
+							"id": "616",
+							"uri": "http://localhost:3008/ghost/api/content/settings/?key=0202465894a0348951e7bebaba",
+							"nodeName": "http:\/\/localhost:3008\/ghost\/api\/content\/settings\/ (key)",
+							"method": "GET",
+							"param": "key",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The output for the source code filename [] differs sufficiently from that of the random parameter [ozpnerhmclufyxbcbzmhupmlqxtkqpgypabruq], at [55%], compared to a threshold of [75%]"
+						},
+						{
+							"id": "618",
+							"uri": "http://localhost:3008/ghost/api/content/tiers/?limit=100&include=monthly_price%2Cyearly_price%2Cbenefits%2Crequirements&key=0202465894a0348951e7bebaba",
+							"nodeName": "http:\/\/localhost:3008\/ghost\/api\/content\/tiers\/ (include,key,limit)",
+							"method": "GET",
+							"param": "key",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The output for the source code filename [] differs sufficiently from that of the random parameter [ozpnerhmclufyxbcbzmhupmlqxtkqpgypabruq], at [56%], compared to a threshold of [75%]"
+						},
+						{
+							"id": "615",
+							"uri": "http://localhost:3008/members/api/comments/counts/?ids=6b30af49f12c2600016bdfb8",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/comments\/counts\/ (ids)",
+							"method": "GET",
+							"param": "ids",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The output for the source code filename [] differs sufficiently from that of the random parameter [ozpnerhmclufyxbcbzmhupmlqxtkqpgypabruq], at [0%], compared to a threshold of [75%]"
+						},
+						{
+							"id": "619",
+							"uri": "http://localhost:3008/soak-canary?id=1",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary (id)",
+							"method": "GET",
+							"param": "id",
+							"attack": "soak-canary",
+							"evidence": "",
+							"otherinfo": "The output for the source code filename [soak-canary] differs sufficiently from that of the random parameter [ozpnerhmclufyxbcbzmhupmlqxtkqpgypabruq], at [74%], compared to a threshold of [75%]"
+						}
+					],
+					"count": "5",
+					"systemic": false,
+					"solution": "<p>Assume all input is malicious. Use an \"accept known good\" input validation strategy, i.e., use an allow list of acceptable inputs that strictly conform to specifications. Reject any input that does not strictly conform to specifications, or transform it into something that does. Do not rely exclusively on looking for malicious or malformed inputs (i.e., do not rely on a deny list). However, deny lists can be useful for detecting potential attacks or determining which inputs are so malformed that they should be rejected outright.</p><p></p><p>When performing input validation, consider all potentially relevant properties, including length, type of input, the full range of acceptable values, missing or extra inputs, syntax, consistency across related fields, and conformance to business rules. As an example of business rule logic, \"boat\" may be syntactically valid because it only contains alphanumeric characters, but it is not valid if you are expecting colors such as \"red\" or \"blue.\"</p><p></p><p>For filenames, use stringent allow lists that limit the character set to be used. If feasible, only allow a single \".\" character in the filename to avoid weaknesses, and exclude directory separators such as \"/\". Use an allow list of allowable file extensions.</p><p></p><p>Warning: if you attempt to cleanse your data, then do so that the end result is not in the form that can be dangerous. A sanitizing mechanism can remove characters such as '.' and ';' which may be required for some exploits. An attacker can try to fool the sanitizing mechanism into \"cleaning\" data into a dangerous form. Suppose the attacker injects a '.' inside a filename (e.g. \"sensi.tiveFile\") and the sanitizing mechanism removes the character resulting in the valid filename, \"sensitiveFile\". If the input data are now assumed to be safe, then the file may be compromised. </p><p></p><p>Inputs should be decoded and canonicalized to the application's current internal representation before being validated. Make sure that your application does not decode the same input twice. Such errors could be used to bypass allow list schemes by introducing dangerous inputs after they have been checked.</p><p></p><p>Use a built-in path canonicalization function (such as realpath() in C) that produces the canonical version of the pathname, which effectively removes \"..\" sequences and symbolic links.</p><p></p><p>Run your code using the lowest privileges that are required to accomplish the necessary tasks. If possible, create isolated accounts with limited privileges that are only used for a single task. That way, a successful attack will not immediately give the attacker access to the rest of the software or its environment. For example, database applications rarely need to run as the database administrator, especially in day-to-day operations.</p><p></p><p>When the set of acceptable objects, such as filenames or URLs, is limited or known, create a mapping from a set of fixed input values (such as numeric IDs) to the actual filenames or URLs, and reject all other inputs.</p><p></p><p>Run your code in a \"jail\" or similar sandbox environment that enforces strict boundaries between the process and the operating system. This may effectively restrict which files can be accessed in a particular directory or which commands can be executed by your software.</p><p></p><p>OS-level examples include the Unix chroot jail, AppArmor, and SELinux. In general, managed code may provide some protection. For example, java.io.FilePermission in the Java SecurityManager allows you to specify restrictions on file operations.</p><p></p><p>This may not be a feasible solution, and it only limits the impact to the operating system; the rest of your application may still be subject to compromise.</p><p></p>",
+					"otherinfo": "<p>The output for the source code filename [] differs sufficiently from that of the random parameter [ozpnerhmclufyxbcbzmhupmlqxtkqpgypabruq], at [55%], compared to a threshold of [75%]</p>",
+					"reference": "<p>https://community.owasp.org/attacks/Path_Traversal</p><p>https://cwe.mitre.org/data/definitions/22.html</p>",
+					"cweid": "541",
+					"wascid": "33",
+					"sourceid": "18121"
+				},
+				{
+					"pluginid": "10095",
+					"alertRef": "10095",
+					"alert": "Backup File Disclosure",
+					"name": "Backup File Disclosure",
+					"riskcode": "2",
+					"confidence": "2",
+					"riskdesc": "Medium (Medium)",
+					"desc": "<p>A backup of the file was disclosed by the web server.</p>",
+					"instances":[ 
+						{
+							"id": "631",
+							"uri": "http://localhost:3008/soak-canary%20-%20Copy",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary - Copy",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canary%20-%20Copy",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary%20-%20Copy]"
+						},
+						{
+							"id": "632",
+							"uri": "http://localhost:3008/soak-canary%20-%20Copy%20(2)",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary - Copy (2)",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canary%20-%20Copy%20(2)",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary%20-%20Copy%20(2)]"
+						},
+						{
+							"id": "633",
+							"uri": "http://localhost:3008/soak-canary%20-%20Copy%20(3)",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary - Copy (3)",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canary%20-%20Copy%20(3)",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary%20-%20Copy%20(3)]"
+						},
+						{
+							"id": "622",
+							"uri": "http://localhost:3008/soak-canary.bac",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary.bac",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canary.bac",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary.bac]"
+						},
+						{
+							"id": "621",
+							"uri": "http://localhost:3008/soak-canary.backup",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary.backup",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canary.backup",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary.backup]"
+						},
+						{
+							"id": "620",
+							"uri": "http://localhost:3008/soak-canary.bak",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary.bak",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canary.bak",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary.bak]"
+						},
+						{
+							"id": "625",
+							"uri": "http://localhost:3008/soak-canary.jar",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary.jar",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canary.jar",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary.jar]"
+						},
+						{
+							"id": "626",
+							"uri": "http://localhost:3008/soak-canary.log",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary.log",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canary.log",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary.log]"
+						},
+						{
+							"id": "629",
+							"uri": "http://localhost:3008/soak-canary.old",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary.old",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canary.old",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary.old]"
+						},
+						{
+							"id": "627",
+							"uri": "http://localhost:3008/soak-canary.swp",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary.swp",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canary.swp",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary.swp]"
+						},
+						{
+							"id": "624",
+							"uri": "http://localhost:3008/soak-canary.tar",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary.tar",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canary.tar",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary.tar]"
+						},
+						{
+							"id": "623",
+							"uri": "http://localhost:3008/soak-canary.zip",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary.zip",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canary.zip",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary.zip]"
+						},
+						{
+							"id": "630",
+							"uri": "http://localhost:3008/soak-canary.~bk",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary.~bk",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canary.~bk",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary.~bk]"
+						},
+						{
+							"id": "634",
+							"uri": "http://localhost:3008/soak-canarybackup",
+							"nodeName": "http:\/\/localhost:3008\/soak-canarybackup",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canarybackup",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canarybackup]"
+						},
+						{
+							"id": "628",
+							"uri": "http://localhost:3008/soak-canary~",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary~",
+							"method": "GET",
+							"param": "",
+							"attack": "http://localhost:3008/soak-canary~",
+							"evidence": "",
+							"otherinfo": "A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary~]"
+						}
+					],
+					"count": "15",
+					"systemic": false,
+					"solution": "<p>Do not edit files in-situ on the web server, and ensure that un-necessary files (including hidden files) are removed from the web server.</p>",
+					"otherinfo": "<p>A backup of [http://localhost:3008/soak-canary?id=1] is available at [http://localhost:3008/soak-canary%20-%20Copy]</p>",
+					"reference": "<p>https://cwe.mitre.org/data/definitions/530.html</p><p>https://wstg.owasp.org/v4.1/4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/04-Review_Old_Backup_and_Unreferenced_Files_for_Sensitive_Information/</p>",
+					"cweid": "530",
+					"wascid": "34",
+					"sourceid": "22063"
+				},
+				{
+					"pluginid": "40038",
+					"alertRef": "40038",
+					"alert": "Bypassing 403",
+					"name": "Bypassing 403",
+					"riskcode": "2",
+					"confidence": "2",
+					"riskdesc": "Medium (Medium)",
+					"desc": "<p>Bypassing 403 endpoints may be possible, the scan rule sent a payload that caused the response to be accessible (status code 200).</p>",
+					"instances":[ 
+						{
+							"id": "635",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "",
+							"attack": "x-original-url: /ghost/api/content/newsletters",
+							"evidence": "",
+							"otherinfo": "http://localhost:3008/ghost/api/content/newsletters"
+						},
+						{
+							"id": "637",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "",
+							"attack": "x-original-url: /ghost/api/content/settings",
+							"evidence": "",
+							"otherinfo": "http://localhost:3008/ghost/api/content/settings"
+						},
+						{
+							"id": "636",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "",
+							"attack": "x-original-url: /ghost/api/content/tiers",
+							"evidence": "",
+							"otherinfo": "http://localhost:3008/ghost/api/content/tiers"
+						}
+					],
+					"count": "3",
+					"systemic": false,
+					"solution": "",
+					"otherinfo": "<p>http://localhost:3008/ghost/api/content/newsletters</p>",
+					"reference": "<p>https://www.acunetix.com/blog/articles/a-fresh-look-on-reverse-proxy-related-attacks/</p><p>https://i.blackhat.com/us-18/Wed-August-8/us-18-Orange-Tsai-Breaking-Parser-Logic-Take-Your-Path-Normalization-Off-And-Pop-0days-Out-2.pdf</p><p>https://seclists.org/fulldisclosure/2011/Oct/273</p>",
+					"cweid": "348",
+					"wascid": "0",
+					"sourceid": "23276"
+				},
+				{
+					"pluginid": "40040",
+					"alertRef": "40040-2",
+					"alert": "CORS Misconfiguration",
+					"name": "CORS Misconfiguration",
+					"riskcode": "2",
+					"confidence": "3",
+					"riskdesc": "Medium (High)",
+					"desc": "<p>This CORS misconfiguration could allow an attacker to perform AJAX queries to the vulnerable website from a malicious page loaded by the victim's user agent.</p><p>In order to perform authenticated AJAX queries, the server must specify the header \"Access-Control-Allow-Credentials: true\" and the \"Access-Control-Allow-Origin\" header must be set to null or the malicious page's domain. Even if this misconfiguration doesn't allow authenticated AJAX requests, unauthenticated sensitive content can still be accessed (e.g intranet websites).</p><p>A malicious page can belong to a malicious website but also a trusted website with flaws (e.g XSS, support of HTTP without TLS allowing code injection through MITM, etc).</p>",
+					"instances":[ 
+						{
+							"id": "642",
+							"uri": "http://localhost:3008/members/api/comments/counts/",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/comments\/counts\/",
+							"method": "GET",
+							"param": "",
+							"attack": "origin: http://JzwZxg4E.com",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "643",
+							"uri": "http://localhost:3008/members/api/comments/counts/?ids=6b30af49f12c2600016bdfb8",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/comments\/counts\/ (ids)",
+							"method": "GET",
+							"param": "",
+							"attack": "origin: http://JzwZxg4E.com",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "640",
+							"uri": "http://localhost:3008/members/api/comments/post/6b30af49f12c2600016bdfb8/?limit=20&page=1&order=count__net_score+desc%2C+created_at+desc",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/comments\/post\/6b30af49f12c2600016bdfb8\/ (limit,order,page)",
+							"method": "GET",
+							"param": "",
+							"attack": "origin: http://JzwZxg4E.com",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "639",
+							"uri": "http://localhost:3008/members/api/integrity-token/",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/integrity-token\/",
+							"method": "GET",
+							"param": "",
+							"attack": "origin: http://JzwZxg4E.com",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "638",
+							"uri": "http://localhost:3008/members/api/member/",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/member\/",
+							"method": "GET",
+							"param": "",
+							"attack": "origin: http://JzwZxg4E.com",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>If a web resource contains sensitive information, the origin should be properly specified in the Access-Control-Allow-Origin header. Only trusted websites needing this resource should be specified in this header, with the most secured protocol supported.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS</p><p>https://portswigger.net/web-security/cors</p>",
+					"cweid": "942",
+					"wascid": "14",
+					"sourceid": "23368"
+				},
+				{
+					"pluginid": "10038",
+					"alertRef": "10038-1",
+					"alert": "Content Security Policy (CSP) Header Not Set",
+					"name": "Content Security Policy (CSP) Header Not Set",
+					"riskcode": "2",
+					"confidence": "3",
+					"riskdesc": "Medium (High)",
+					"desc": "<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks, including Cross Site Scripting (XSS) and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page \u2014 covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>",
+					"instances":[ 
+						{
+							"id": "38",
+							"uri": "http://localhost:3008",
+							"nodeName": "http:\/\/localhost:3008",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "1",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "63",
+							"uri": "http://localhost:3008/.ghost/analytics/api/",
+							"nodeName": "http:\/\/localhost:3008\/.ghost\/analytics\/api\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "62",
+							"uri": "http://localhost:3008/email/",
+							"nodeName": "http:\/\/localhost:3008\/email\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "31",
+							"uri": "http://localhost:3008/ghost/",
+							"nodeName": "http:\/\/localhost:3008\/ghost\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>Ensure that your web server, application server, load balancer, etc. is configured to set the Content-Security-Policy header.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP</p><p>https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html</p><p>https://www.w3.org/TR/CSP/</p><p>https://w3c.github.io/webappsec-csp/</p><p>https://web.dev/articles/csp</p><p>https://caniuse.com/#feat=contentsecuritypolicy</p><p>https://content-security-policy.com/</p>",
+					"cweid": "693",
+					"wascid": "15",
+					"sourceid": "27"
+				},
+				{
+					"pluginid": "10098",
+					"alertRef": "10098",
+					"alert": "Cross-Domain Misconfiguration",
+					"name": "Cross-Domain Misconfiguration",
+					"riskcode": "2",
+					"confidence": "2",
+					"riskdesc": "Medium (Medium)",
+					"desc": "<p>Web browser data loading may be possible, due to a Cross Origin Resource Sharing (CORS) misconfiguration on the web server.</p>",
+					"instances":[ 
+						{
+							"id": "144",
+							"uri": "http://localhost:3008/ghost/api/content/newsletters/?limit=100&key=0202465894a0348951e7bebaba",
+							"nodeName": "http:\/\/localhost:3008\/ghost\/api\/content\/newsletters\/ (key,limit)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "141",
+							"uri": "http://localhost:3008/ghost/api/content/settings/?key=0202465894a0348951e7bebaba",
+							"nodeName": "http:\/\/localhost:3008\/ghost\/api\/content\/settings\/ (key)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "143",
+							"uri": "http://localhost:3008/ghost/api/content/tiers/?limit=100&include=monthly_price%2Cyearly_price%2Cbenefits%2Crequirements&key=0202465894a0348951e7bebaba",
+							"nodeName": "http:\/\/localhost:3008\/ghost\/api\/content\/tiers\/ (include,key,limit)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "14",
+							"uri": "http://localhost:3008/members/api/comments/counts/",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/comments\/counts\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						},
+						{
+							"id": "137",
+							"uri": "http://localhost:3008/members/api/member/",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/member\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Access-Control-Allow-Origin: *",
+							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
+						}
+					],
+					"count": "5",
+					"systemic": false,
+					"solution": "<p>Ensure that sensitive data is not available in an unauthenticated manner (using IP address white-listing, for instance).</p><p>Configure the \"Access-Control-Allow-Origin\" HTTP header to a more restrictive set of domains, or remove all CORS headers entirely, to allow the web browser to enforce the Same Origin Policy (SOP) in a more restrictive manner.</p>",
+					"otherinfo": "<p>The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.</p>",
+					"reference": "<p>https://vulncat.fortify.com/en/detail?category=HTML5&subcategory=Overly%20Permissive%20CORS%20Policy</p>",
+					"cweid": "264",
+					"wascid": "14",
+					"sourceid": "149"
+				},
+				{
+					"pluginid": "10020",
+					"alertRef": "10020-1",
+					"alert": "Missing Anti-clickjacking Header",
+					"name": "Missing Anti-clickjacking Header",
+					"riskcode": "2",
+					"confidence": "2",
+					"riskdesc": "Medium (Medium)",
+					"desc": "<p>The response does not protect against 'ClickJacking' attacks. It should include either Content-Security-Policy with 'frame-ancestors' directive or X-Frame-Options.</p>",
+					"instances":[ 
+						{
+							"id": "30",
+							"uri": "http://localhost:3008",
+							"nodeName": "http:\/\/localhost:3008",
+							"method": "GET",
+							"param": "x-frame-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "0",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "x-frame-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "90",
+							"uri": "http://localhost:3008/about/",
+							"nodeName": "http:\/\/localhost:3008\/about\/",
+							"method": "GET",
+							"param": "x-frame-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "96",
+							"uri": "http://localhost:3008/coming-soon/",
+							"nodeName": "http:\/\/localhost:3008\/coming-soon\/",
+							"method": "GET",
+							"param": "x-frame-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "76",
+							"uri": "http://localhost:3008/soak-canary?id=1",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary (id)",
+							"method": "GET",
+							"param": "x-frame-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>Modern Web browsers support the Content-Security-Policy and X-Frame-Options HTTP headers. Ensure one of them is set on all web pages returned by your site/app.</p><p>If you expect the page to be framed only by pages on your server (e.g. it's part of a FRAMESET) then you'll want to use SAMEORIGIN, otherwise if you never expect the page to be framed, you should use DENY. Alternatively consider implementing Content Security Policy's \"frame-ancestors\" directive.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options</p>",
+					"cweid": "1021",
+					"wascid": "15",
+					"sourceid": "27"
+				},
+				{
+					"pluginid": "90003",
+					"alertRef": "90003",
+					"alert": "Sub Resource Integrity Attribute Missing",
+					"name": "Sub Resource Integrity Attribute Missing",
+					"riskcode": "2",
+					"confidence": "3",
+					"riskdesc": "Medium (High)",
+					"desc": "<p>The integrity attribute is missing on a script or link tag served by an external server. The integrity tag prevents an attacker who have gained access to this server from injecting a malicious content.</p>",
+					"instances":[ 
+						{
+							"id": "48",
+							"uri": "http://localhost:3008",
+							"nodeName": "http:\/\/localhost:3008",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "<script defer src=\"https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js\" data-i18n=\"true\" data-ghost=\"http://localhost:3008/\" data-key=\"0202465894a0348951e7bebaba\" data-api=\"http://localhost:3008/ghost/api/content/\" data-locale=\"en\" crossorigin=\"anonymous\"></script>",
+							"otherinfo": ""
+						},
+						{
+							"id": "49",
+							"uri": "http://localhost:3008",
+							"nodeName": "http:\/\/localhost:3008",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "<script defer src=\"https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js\" data-key=\"0202465894a0348951e7bebaba\" data-styles=\"https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css\" data-sodo-search=\"http://localhost:3008/\" data-locale=\"en\" crossorigin=\"anonymous\"></script>",
+							"otherinfo": ""
+						},
+						{
+							"id": "5",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "<script defer src=\"https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js\" data-i18n=\"true\" data-ghost=\"http://localhost:3008/\" data-key=\"0202465894a0348951e7bebaba\" data-api=\"http://localhost:3008/ghost/api/content/\" data-locale=\"en\" crossorigin=\"anonymous\"></script>",
+							"otherinfo": ""
+						},
+						{
+							"id": "6",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "<script defer src=\"https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js\" data-key=\"0202465894a0348951e7bebaba\" data-styles=\"https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css\" data-sodo-search=\"http://localhost:3008/\" data-locale=\"en\" crossorigin=\"anonymous\"></script>",
+							"otherinfo": ""
+						},
+						{
+							"id": "98",
+							"uri": "http://localhost:3008/about/",
+							"nodeName": "http:\/\/localhost:3008\/about\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "<script defer src=\"https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js\" data-i18n=\"true\" data-ghost=\"http://localhost:3008/\" data-key=\"0202465894a0348951e7bebaba\" data-api=\"http://localhost:3008/ghost/api/content/\" data-locale=\"en\" crossorigin=\"anonymous\"></script>",
+							"otherinfo": ""
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>Provide a valid integrity attribute to the tag.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Subresource_Integrity</p>",
+					"cweid": "345",
+					"wascid": "15",
+					"sourceid": "27"
+				},
+				{
+					"pluginid": "90022",
+					"alertRef": "90022",
+					"alert": "Application Error Disclosure",
+					"name": "Application Error Disclosure",
+					"riskcode": "1",
+					"confidence": "2",
+					"riskdesc": "Low (Medium)",
+					"desc": "<p>This page contains an error/warning message that may disclose sensitive information like the location of the file that produced the unhandled exception. This information can be used to launch further attacks against the web application. The alert could be a false positive if the error message is found inside a documentation page.</p>",
+					"instances":[ 
+						{
+							"id": "167",
+							"uri": "http://localhost:3008/members/api/send-magic-link/",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/send-magic-link\/ ()({email,labels:[],autoRedirect,urlHistory:[{path,time,referrerSource,referrerMedium,utmSource,utmMedium,utmCampaign,utmTerm,utmContent,referrerUrl}..],integrityToken})",
+							"method": "POST",
+							"param": "",
+							"attack": "",
+							"evidence": "HTTP/1.1 500 Internal Server Error",
+							"otherinfo": ""
+						}
+					],
+					"count": "1",
+					"systemic": false,
+					"solution": "<p>Review the source code of this page. Implement custom error pages. Consider implementing a mechanism to provide a unique error reference/identifier to the client (browser) while logging the details on the server side and not exposing them to the user.</p>",
+					"otherinfo": "",
+					"reference": "",
+					"cweid": "550",
+					"wascid": "13",
+					"sourceid": "192"
+				},
+				{
+					"pluginid": "10017",
+					"alertRef": "10017",
+					"alert": "Cross-Domain JavaScript Source File Inclusion",
+					"name": "Cross-Domain JavaScript Source File Inclusion",
+					"riskcode": "1",
+					"confidence": "2",
+					"riskdesc": "Low (Medium)",
+					"desc": "<p>The page includes one or more script files from a third-party domain.</p>",
+					"instances":[ 
+						{
+							"id": "40",
+							"uri": "http://localhost:3008",
+							"nodeName": "http:\/\/localhost:3008",
+							"method": "GET",
+							"param": "https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js",
+							"attack": "",
+							"evidence": "<script defer src=\"https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js\" data-i18n=\"true\" data-ghost=\"http://localhost:3008/\" data-key=\"0202465894a0348951e7bebaba\" data-api=\"http://localhost:3008/ghost/api/content/\" data-locale=\"en\" crossorigin=\"anonymous\"></script>",
+							"otherinfo": ""
+						},
+						{
+							"id": "41",
+							"uri": "http://localhost:3008",
+							"nodeName": "http:\/\/localhost:3008",
+							"method": "GET",
+							"param": "https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js",
+							"attack": "",
+							"evidence": "<script defer src=\"https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js\" data-key=\"0202465894a0348951e7bebaba\" data-styles=\"https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css\" data-sodo-search=\"http://localhost:3008/\" data-locale=\"en\" crossorigin=\"anonymous\"></script>",
+							"otherinfo": ""
+						},
+						{
+							"id": "2",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js",
+							"attack": "",
+							"evidence": "<script defer src=\"https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js\" data-i18n=\"true\" data-ghost=\"http://localhost:3008/\" data-key=\"0202465894a0348951e7bebaba\" data-api=\"http://localhost:3008/ghost/api/content/\" data-locale=\"en\" crossorigin=\"anonymous\"></script>",
+							"otherinfo": ""
+						},
+						{
+							"id": "3",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js",
+							"attack": "",
+							"evidence": "<script defer src=\"https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/sodo-search.min.js\" data-key=\"0202465894a0348951e7bebaba\" data-styles=\"https://cdn.jsdelivr.net/ghost/sodo-search@~1.9/umd/main.css\" data-sodo-search=\"http://localhost:3008/\" data-locale=\"en\" crossorigin=\"anonymous\"></script>",
+							"otherinfo": ""
+						},
+						{
+							"id": "94",
+							"uri": "http://localhost:3008/about/",
+							"nodeName": "http:\/\/localhost:3008\/about\/",
+							"method": "GET",
+							"param": "https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js",
+							"attack": "",
+							"evidence": "<script defer src=\"https://cdn.jsdelivr.net/ghost/portal@~2.72/umd/portal.min.js\" data-i18n=\"true\" data-ghost=\"http://localhost:3008/\" data-key=\"0202465894a0348951e7bebaba\" data-api=\"http://localhost:3008/ghost/api/content/\" data-locale=\"en\" crossorigin=\"anonymous\"></script>",
+							"otherinfo": ""
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>Ensure JavaScript source files are loaded from only trusted sources, and the sources can't be controlled by end users of the application.</p>",
+					"otherinfo": "",
+					"reference": "",
+					"cweid": "829",
+					"wascid": "15",
+					"sourceid": "27"
+				},
+				{
+					"pluginid": "90004",
+					"alertRef": "90004-2",
+					"alert": "Cross-Origin-Embedder-Policy Header Missing or Invalid",
+					"name": "Cross-Origin-Embedder-Policy Header Missing or Invalid",
+					"riskcode": "1",
+					"confidence": "2",
+					"riskdesc": "Low (Medium)",
+					"desc": "<p>Cross-Origin-Embedder-Policy header is a response header that prevents a document from loading any cross-origin resources that don't explicitly grant the document permission (using CORP or CORS).</p>",
+					"instances":[ 
+						{
+							"id": "60",
+							"uri": "http://localhost:3008",
+							"nodeName": "http:\/\/localhost:3008",
+							"method": "GET",
+							"param": "Cross-Origin-Embedder-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "12",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "Cross-Origin-Embedder-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "37",
+							"uri": "http://localhost:3008/ghost/",
+							"nodeName": "http:\/\/localhost:3008\/ghost\/",
+							"method": "GET",
+							"param": "Cross-Origin-Embedder-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "3",
+					"systemic": false,
+					"solution": "<p>Ensure that the application/web server sets the Cross-Origin-Embedder-Policy header appropriately, and that it sets the Cross-Origin-Embedder-Policy header to 'require-corp' for documents.</p><p>If possible, ensure that the end user uses a standards-compliant and modern web browser that supports the Cross-Origin-Embedder-Policy header (https://caniuse.com/mdn-http_headers_cross-origin-embedder-policy).</p>",
+					"otherinfo": "",
+					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy</p>",
+					"cweid": "693",
+					"wascid": "14",
+					"sourceid": "27"
+				},
+				{
+					"pluginid": "90004",
+					"alertRef": "90004-3",
+					"alert": "Cross-Origin-Opener-Policy Header Missing or Invalid",
+					"name": "Cross-Origin-Opener-Policy Header Missing or Invalid",
+					"riskcode": "1",
+					"confidence": "2",
+					"riskdesc": "Low (Medium)",
+					"desc": "<p>Cross-Origin-Opener-Policy header is a response header that allows a site to control if others included documents share the same browsing context. Sharing the same browsing context with untrusted documents might lead to data leak.</p>",
+					"instances":[ 
+						{
+							"id": "61",
+							"uri": "http://localhost:3008",
+							"nodeName": "http:\/\/localhost:3008",
+							"method": "GET",
+							"param": "Cross-Origin-Opener-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "13",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "Cross-Origin-Opener-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "39",
+							"uri": "http://localhost:3008/ghost/",
+							"nodeName": "http:\/\/localhost:3008\/ghost\/",
+							"method": "GET",
+							"param": "Cross-Origin-Opener-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "3",
+					"systemic": false,
+					"solution": "<p>Ensure that the application/web server sets the Cross-Origin-Opener-Policy header appropriately, and that it sets the Cross-Origin-Opener-Policy header to 'same-origin' for documents.</p><p>'same-origin-allow-popups' is considered as less secured and should be avoided.</p><p>If possible, ensure that the end user uses a standards-compliant and modern web browser that supports the Cross-Origin-Opener-Policy header (https://caniuse.com/mdn-http_headers_cross-origin-opener-policy).</p>",
+					"otherinfo": "",
+					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Opener-Policy</p>",
+					"cweid": "693",
+					"wascid": "14",
+					"sourceid": "27"
+				},
+				{
+					"pluginid": "90004",
+					"alertRef": "90004-1",
+					"alert": "Cross-Origin-Resource-Policy Header Missing or Invalid",
+					"name": "Cross-Origin-Resource-Policy Header Missing or Invalid",
+					"riskcode": "1",
+					"confidence": "2",
+					"riskdesc": "Low (Medium)",
+					"desc": "<p>Cross-Origin-Resource-Policy header is an opt-in header designed to counter side-channels attacks like Spectre. Resource should be specifically set as shareable amongst different origins.</p>",
+					"instances":[ 
+						{
+							"id": "59",
+							"uri": "http://localhost:3008",
+							"nodeName": "http:\/\/localhost:3008",
+							"method": "GET",
+							"param": "Cross-Origin-Resource-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "11",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "Cross-Origin-Resource-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "36",
+							"uri": "http://localhost:3008/ghost/",
+							"nodeName": "http:\/\/localhost:3008\/ghost\/",
+							"method": "GET",
+							"param": "Cross-Origin-Resource-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "21",
+							"uri": "http://localhost:3008/robots.txt",
+							"nodeName": "http:\/\/localhost:3008\/robots.txt",
+							"method": "GET",
+							"param": "Cross-Origin-Resource-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "26",
+							"uri": "http://localhost:3008/sitemap.xml",
+							"nodeName": "http:\/\/localhost:3008\/sitemap.xml",
+							"method": "GET",
+							"param": "Cross-Origin-Resource-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "5",
+					"systemic": false,
+					"solution": "<p>Ensure that the application/web server sets the Cross-Origin-Resource-Policy header appropriately, and that it sets the Cross-Origin-Resource-Policy header to 'same-origin' for all web pages.</p><p>'same-site' is considered as less secured and should be avoided.</p><p>If resources must be shared, set the header to 'cross-origin'.</p><p>If possible, ensure that the end user uses a standards-compliant and modern web browser that supports the Cross-Origin-Resource-Policy header (https://caniuse.com/mdn-http_headers_cross-origin-resource-policy).</p>",
+					"otherinfo": "",
+					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy</p>",
+					"cweid": "693",
+					"wascid": "14",
+					"sourceid": "27"
+				},
+				{
+					"pluginid": "10063",
+					"alertRef": "10063-1",
+					"alert": "Permissions Policy Header Not Set",
+					"name": "Permissions Policy Header Not Set",
+					"riskcode": "1",
+					"confidence": "2",
+					"riskdesc": "Low (Medium)",
+					"desc": "<p>Permissions Policy Header is an added layer of security that helps to restrict from unauthorized access or usage of browser/client features by web resources. This policy ensures the user privacy by limiting or specifying the features of the browsers can be used by the web resources. Permissions Policy provides a set of standard HTTP headers that allow website owners to limit which features of browsers can be used by the page such as camera, microphone, location, full screen etc.</p>",
+					"instances":[ 
+						{
+							"id": "58",
+							"uri": "http://localhost:3008",
+							"nodeName": "http:\/\/localhost:3008",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "10",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "75",
+							"uri": "http://localhost:3008/.ghost/analytics/api/",
+							"nodeName": "http:\/\/localhost:3008\/.ghost\/analytics\/api\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "73",
+							"uri": "http://localhost:3008/email/",
+							"nodeName": "http:\/\/localhost:3008\/email\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "35",
+							"uri": "http://localhost:3008/ghost/",
+							"nodeName": "http:\/\/localhost:3008\/ghost\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>Ensure that your web server, application server, load balancer, etc. is configured to set the Permissions-Policy header.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy</p><p>https://developer.chrome.com/blog/feature-policy/</p><p>https://scotthelme.co.uk/a-new-security-header-feature-policy/</p><p>https://w3c.github.io/webappsec-feature-policy/</p><p>https://www.smashingmagazine.com/2018/12/feature-policy/</p>",
+					"cweid": "693",
+					"wascid": "15",
+					"sourceid": "27"
+				},
+				{
+					"pluginid": "10037",
+					"alertRef": "10037",
+					"alert": "Server Leaks Information via \"X-Powered-By\" HTTP Response Header Field(s)",
+					"name": "Server Leaks Information via \"X-Powered-By\" HTTP Response Header Field(s)",
+					"riskcode": "1",
+					"confidence": "2",
+					"riskdesc": "Low (Medium)",
+					"desc": "<p>The web/application server is leaking information via one or more \"X-Powered-By\" HTTP response headers. Access to such information may facilitate attackers identifying other frameworks/components your web application is reliant upon and the vulnerabilities such components may be subject to.</p>",
+					"instances":[ 
+						{
+							"id": "8",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: Express",
+							"otherinfo": ""
+						},
+						{
+							"id": "33",
+							"uri": "http://localhost:3008/ghost/",
+							"nodeName": "http:\/\/localhost:3008\/ghost\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: Express",
+							"otherinfo": ""
+						},
+						{
+							"id": "20",
+							"uri": "http://localhost:3008/members/api/comments/counts/",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/comments\/counts\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: Express",
+							"otherinfo": ""
+						},
+						{
+							"id": "17",
+							"uri": "http://localhost:3008/robots.txt",
+							"nodeName": "http:\/\/localhost:3008\/robots.txt",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: Express",
+							"otherinfo": ""
+						},
+						{
+							"id": "24",
+							"uri": "http://localhost:3008/sitemap.xml",
+							"nodeName": "http:\/\/localhost:3008\/sitemap.xml",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "X-Powered-By: Express",
+							"otherinfo": ""
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>Ensure that your web server, application server, load balancer, etc. is configured to suppress \"X-Powered-By\" headers.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://wstg.owasp.org/v4.2/4-Web_Application_Security_Testing/01-Information_Gathering/08-Fingerprint_Web_Application_Framework/</p><p>https://www.troyhunt.com/shhh-dont-let-your-response-headers/</p>",
+					"cweid": "497",
+					"wascid": "13",
+					"sourceid": "1"
+				},
+				{
+					"pluginid": "10021",
+					"alertRef": "10021",
+					"alert": "X-Content-Type-Options Header Missing",
+					"name": "X-Content-Type-Options Header Missing",
+					"riskcode": "1",
+					"confidence": "2",
+					"riskdesc": "Low (Medium)",
+					"desc": "<p>The Anti-MIME-Sniffing header X-Content-Type-Options was not set to 'nosniff'. This allows older versions of Internet Explorer and Chrome to perform MIME-sniffing on the response body, potentially causing the response body to be interpreted and displayed as a content type other than the declared content type. Current (early 2014) and legacy versions of Firefox will use the declared content type (if one is set), rather than performing MIME-sniffing.</p>",
+					"instances":[ 
+						{
+							"id": "7",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						},
+						{
+							"id": "32",
+							"uri": "http://localhost:3008/ghost/",
+							"nodeName": "http:\/\/localhost:3008\/ghost\/",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						},
+						{
+							"id": "18",
+							"uri": "http://localhost:3008/members/api/comments/counts/",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/comments\/counts\/",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						},
+						{
+							"id": "16",
+							"uri": "http://localhost:3008/robots.txt",
+							"nodeName": "http:\/\/localhost:3008\/robots.txt",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						},
+						{
+							"id": "22",
+							"uri": "http://localhost:3008/sitemap.xml",
+							"nodeName": "http:\/\/localhost:3008\/sitemap.xml",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>Ensure that the application/web server sets the Content-Type header appropriately, and that it sets the X-Content-Type-Options header to 'nosniff' for all web pages.</p><p>If possible, ensure that the end user uses a standards-compliant and modern web browser that does not perform MIME-sniffing at all, or that can be directed by the web application/web server to not perform MIME-sniffing.</p>",
+					"otherinfo": "<p>This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.</p><p>At \"High\" threshold this scan rule will not alert on client or server error responses.</p>",
+					"reference": "<p>https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</p><p>https://community.owasp.org/Security_Headers</p>",
+					"cweid": "693",
+					"wascid": "15",
+					"sourceid": "1"
+				},
+				{
+					"pluginid": "40040",
+					"alertRef": "40040-1",
+					"alert": "CORS Header",
+					"name": "CORS Header",
+					"riskcode": "0",
+					"confidence": "3",
+					"riskdesc": "Informational (High)",
+					"desc": "<p>Cross-Origin Resource Sharing (CORS) is an HTTP-header based mechanism that allows a server to indicate any other origins (domain, scheme, or port) than its own from which a browser should permit loading of resources. It relaxes the Same-Origin Policy (SOP).</p>",
+					"instances":[ 
+						{
+							"id": "650",
+							"uri": "http://localhost:3008/email/",
+							"nodeName": "http:\/\/localhost:3008\/email\/",
+							"method": "GET",
+							"param": "",
+							"attack": "origin: http://localhost:3008",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "646",
+							"uri": "http://localhost:3008/r/",
+							"nodeName": "http:\/\/localhost:3008\/r\/",
+							"method": "GET",
+							"param": "",
+							"attack": "origin: http://localhost:3008",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "641",
+							"uri": "http://localhost:3008/rss/",
+							"nodeName": "http:\/\/localhost:3008\/rss\/",
+							"method": "GET",
+							"param": "",
+							"attack": "origin: http://localhost:3008",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "648",
+							"uri": "http://localhost:3008/tag/news/",
+							"nodeName": "http:\/\/localhost:3008\/tag\/news\/",
+							"method": "GET",
+							"param": "",
+							"attack": "origin: http://localhost:3008",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "647",
+							"uri": "http://localhost:3008/tag/news/?email=zaproxy%40example.com",
+							"nodeName": "http:\/\/localhost:3008\/tag\/news\/ (email)",
+							"method": "GET",
+							"param": "",
+							"attack": "origin: http://localhost:3008",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "<p>If a web resource contains sensitive information, the origin should be properly specified in the Access-Control-Allow-Origin header. Only trusted websites needing this resource should be specified in this header, with the most secured protocol supported.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS</p><p>https://portswigger.net/web-security/cors</p>",
+					"cweid": "942",
+					"wascid": "14",
+					"sourceid": "23438"
+				},
+				{
+					"pluginid": "10019",
+					"alertRef": "10019-1",
+					"alert": "Content-Type Header Missing",
+					"name": "Content-Type Header Missing",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informational (Medium)",
+					"desc": "<p>The Content-Type header was either missing or empty.</p>",
+					"instances":[ 
+						{
+							"id": "168",
+							"uri": "http://localhost:3008/members/api/integrity-token/",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/integrity-token\/",
+							"method": "GET",
+							"param": "content-type",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "1",
+					"systemic": false,
+					"solution": "<p>Ensure each page is setting the specific and appropriate content-type value for the content being delivered.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</p>",
+					"cweid": "345",
+					"wascid": "12",
+					"sourceid": "190"
+				},
+				{
+					"pluginid": "120000",
+					"alertRef": "120000-2",
+					"alert": "Information Disclosure - Information in Browser sessionStorage",
+					"name": "Information Disclosure - Information in Browser sessionStorage",
+					"riskcode": "0",
+					"confidence": "3",
+					"riskdesc": "Informational (High)",
+					"desc": "<p>Information was stored in browser sessionStorage.</p><p>This is not unusual or necessarily unsafe - this informational alert has been raised to help you get a better understanding of what this app is doing. For more details see the Client tabs - this information was set directly in the browser and will therefore not necessarily appear in this form in any HTTP(S) messages.</p>",
+					"instances":[ 
+						{
+							"id": "131",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "ghost-history",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The following data (key=value) was set: ghost-history=[{\"path\":\"/\",\"time\":1798352777335,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null}]\nNote that this alert will only be raised once for each URL + key."
+						},
+						{
+							"id": "156",
+							"uri": "http://localhost:3008/about/",
+							"nodeName": "http:\/\/localhost:3008\/about\/",
+							"method": "GET",
+							"param": "ghost-history",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The following data (key=value) was set: ghost-history=[{\"path\":\"/\",\"time\":1798352782894,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/about/\",\"time\":1798352785930,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":\"http://localhost:3008/\"}]\nNote that this alert will only be raised once for each URL + key."
+						},
+						{
+							"id": "201",
+							"uri": "http://localhost:3008/author/ghost-user/",
+							"nodeName": "http:\/\/localhost:3008\/author\/ghost-user\/",
+							"method": "GET",
+							"param": "ghost-history",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The following data (key=value) was set: ghost-history=[{\"path\":\"/\",\"time\":1798352777335,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/about/\",\"time\":1798352790795,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/\",\"time\":1798352796583,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/coming-soon/\",\"time\":1798352806714,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/about/\",\"time\":1798352809794,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":\"http://localhost:3008/coming-soon/\"},{\"path\":\"/\",\"time\":1798352815918,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/coming-soon/\",\"time\":1798352819261,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/\",\"time\":1798352822630,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/about/\",\"time\":1798352823416,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/\",\"time\":1798352826469,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/coming-soon/\",\"time\":1798352832491,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/author/ghost-user/\",\"time\":1798352835277,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null}]\nNote that this alert will only be raised once for each URL + key."
+						},
+						{
+							"id": "218",
+							"uri": "http://localhost:3008/author/ghost-user/?email=zaproxy%40example.com#/portal/signin",
+							"nodeName": "http:\/\/localhost:3008\/author\/ghost-user\/ (email)",
+							"method": "GET",
+							"param": "ghost-history",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The following data (key=value) was set: ghost-history=[{\"path\":\"/\",\"time\":1798352815918,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/coming-soon/\",\"time\":1798352819261,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/\",\"time\":1798352822630,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/about/\",\"time\":1798352823416,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/\",\"time\":1798352826469,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/coming-soon/\",\"time\":1798352832491,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/author/ghost-user/\",\"time\":1798352835277,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/coming-soon/\",\"time\":1798352838011,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":\"http://localhost:3008/author/ghost-user/\"},{\"path\":\"/tag/news/\",\"time\":1798352848849,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/author/ghost-user/\",\"time\":1798352852014,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/coming-soon/\",\"time\":1798352857938,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/tag/news/\",\"time\":1798352864130,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/author/ghost-user/\",\"time\":1798352871918,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/tag/news/\",\"time\":1798352874704,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/author/ghost-user/\",\"time\":1798352880721,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":\"http://localhost:3008/author/ghost-user/\"}]\nNote that this alert will only be raised once for each URL + key."
+						},
+						{
+							"id": "180",
+							"uri": "http://localhost:3008/coming-soon/",
+							"nodeName": "http:\/\/localhost:3008\/coming-soon\/",
+							"method": "GET",
+							"param": "ghost-history",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The following data (key=value) was set: ghost-history=[{\"path\":\"/\",\"time\":1798352777335,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/about/\",\"time\":1798352790795,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/\",\"time\":1798352796583,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/coming-soon/\",\"time\":1798352806714,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null}]\nNote that this alert will only be raised once for each URL + key."
+						},
+						{
+							"id": "200",
+							"uri": "http://localhost:3008/tag/news/",
+							"nodeName": "http:\/\/localhost:3008\/tag\/news\/",
+							"method": "GET",
+							"param": "ghost-history",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The following data (key=value) was set: ghost-history=[{\"path\":\"/\",\"time\":1798352782894,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/about/\",\"time\":1798352785930,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":\"http://localhost:3008/\"},{\"path\":\"/\",\"time\":1798352788814,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":\"http://localhost:3008/about/\"},{\"path\":\"/about/\",\"time\":1798352789930,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":\"http://localhost:3008/\"},{\"path\":\"/\",\"time\":1798352809358,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/about/\",\"time\":1798352812271,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/\",\"time\":1798352815205,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/coming-soon/\",\"time\":1798352818730,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/about/\",\"time\":1798352825138,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/coming-soon/\",\"time\":1798352829928,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null},{\"path\":\"/tag/news/\",\"time\":1798352832979,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null}]\nNote that this alert will only be raised once for each URL + key."
+						}
+					],
+					"count": "6",
+					"systemic": false,
+					"solution": "<p>This is an informational alert and no action is necessary. </p>",
+					"otherinfo": "<p>The following data (key=value) was set: ghost-history=[{\"path\":\"/\",\"time\":1798352777335,\"referrerSource\":null,\"referrerMedium\":null,\"utmSource\":null,\"utmMedium\":null,\"utmCampaign\":null,\"utmTerm\":null,\"utmContent\":null,\"referrerUrl\":null}]</p><p>Note that this alert will only be raised once for each URL + key.</p>",
+					"reference": "",
+					"cweid": "359",
+					"wascid": "13",
+					"sourceid": "117"
+				},
+				{
+					"pluginid": "10024",
+					"alertRef": "10024",
+					"alert": "Information Disclosure - Sensitive Information in URL",
+					"name": "Information Disclosure - Sensitive Information in URL",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informational (Medium)",
+					"desc": "<p>The request appeared to contain sensitive information leaked in the URL. This can violate PCI and most organizational compliance policies. You can configure the list of strings for this check to add or remove values specific to your environment.</p>",
+					"instances":[ 
+						{
+							"id": "113",
+							"uri": "http://localhost:3008/?email=zaproxy%40example.com",
+							"nodeName": "http:\/\/localhost:3008\/ (email)",
+							"method": "GET",
+							"param": "email",
+							"attack": "",
+							"evidence": "zaproxy@example.com",
+							"otherinfo": "The URL contains email address(es)."
+						},
+						{
+							"id": "124",
+							"uri": "http://localhost:3008/about/?email=zaproxy%40example.com",
+							"nodeName": "http:\/\/localhost:3008\/about\/ (email)",
+							"method": "GET",
+							"param": "email",
+							"attack": "",
+							"evidence": "zaproxy@example.com",
+							"otherinfo": "The URL contains email address(es)."
+						},
+						{
+							"id": "129",
+							"uri": "http://localhost:3008/author/ghost-user/?email=zaproxy%40example.com",
+							"nodeName": "http:\/\/localhost:3008\/author\/ghost-user\/ (email)",
+							"method": "GET",
+							"param": "email",
+							"attack": "",
+							"evidence": "zaproxy@example.com",
+							"otherinfo": "The URL contains email address(es)."
+						},
+						{
+							"id": "125",
+							"uri": "http://localhost:3008/coming-soon/?email=zaproxy%40example.com",
+							"nodeName": "http:\/\/localhost:3008\/coming-soon\/ (email)",
+							"method": "GET",
+							"param": "email",
+							"attack": "",
+							"evidence": "zaproxy@example.com",
+							"otherinfo": "The URL contains email address(es)."
+						},
+						{
+							"id": "123",
+							"uri": "http://localhost:3008/tag/news/?email=zaproxy%40example.com",
+							"nodeName": "http:\/\/localhost:3008\/tag\/news\/ (email)",
+							"method": "GET",
+							"param": "email",
+							"attack": "",
+							"evidence": "zaproxy@example.com",
+							"otherinfo": "The URL contains email address(es)."
+						}
+					],
+					"count": "5",
+					"systemic": false,
+					"solution": "<p>Do not pass sensitive information in URIs.</p>",
+					"otherinfo": "<p>The URL contains email address(es).</p>",
+					"reference": "",
+					"cweid": "598",
+					"wascid": "13",
+					"sourceid": "102"
+				},
+				{
+					"pluginid": "10027",
+					"alertRef": "10027",
+					"alert": "Information Disclosure - Suspicious Comments",
+					"name": "Information Disclosure - Suspicious Comments",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informational (Medium)",
+					"desc": "<p>The response appears to contain suspicious comments which may help an attacker.</p>",
+					"instances":[ 
+						{
+							"id": "47",
+							"uri": "http://localhost:3008",
+							"nodeName": "http:\/\/localhost:3008",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "rast has been taken from\n        https://gom",
+							"otherinfo": "The following pattern was used: \\bFROM\\b and was detected in likely comment: \"/* The script for calculating the color contrast has been taken from\n        https://gomakethings.com/dynamically-changing-the-t\", see evidence field for the suspicious comment/snippet."
+						},
+						{
+							"id": "4",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "rast has been taken from\n        https://gom",
+							"otherinfo": "The following pattern was used: \\bFROM\\b and was detected in likely comment: \"/* The script for calculating the color contrast has been taken from\n        https://gomakethings.com/dynamically-changing-the-t\", see evidence field for the suspicious comment/snippet."
+						},
+						{
+							"id": "115",
+							"uri": "http://localhost:3008/?email=zaproxy%40example.com",
+							"nodeName": "http:\/\/localhost:3008\/ (email)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "rast has been taken from\n        https://gom",
+							"otherinfo": "The following pattern was used: \\bFROM\\b and was detected in likely comment: \"/* The script for calculating the color contrast has been taken from\n        https://gomakethings.com/dynamically-changing-the-t\", see evidence field for the suspicious comment/snippet."
+						},
+						{
+							"id": "97",
+							"uri": "http://localhost:3008/about/",
+							"nodeName": "http:\/\/localhost:3008\/about\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "rast has been taken from\n        https://gom",
+							"otherinfo": "The following pattern was used: \\bFROM\\b and was detected in likely comment: \"/* The script for calculating the color contrast has been taken from\n        https://gomakethings.com/dynamically-changing-the-t\", see evidence field for the suspicious comment/snippet."
+						},
+						{
+							"id": "127",
+							"uri": "http://localhost:3008/about/?email=zaproxy%40example.com",
+							"nodeName": "http:\/\/localhost:3008\/about\/ (email)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "rast has been taken from\n        https://gom",
+							"otherinfo": "The following pattern was used: \\bFROM\\b and was detected in likely comment: \"/* The script for calculating the color contrast has been taken from\n        https://gomakethings.com/dynamically-changing-the-t\", see evidence field for the suspicious comment/snippet."
+						},
+						{
+							"id": "119",
+							"uri": "http://localhost:3008/author/ghost-user/",
+							"nodeName": "http:\/\/localhost:3008\/author\/ghost-user\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "rast has been taken from\n        https://gom",
+							"otherinfo": "The following pattern was used: \\bFROM\\b and was detected in likely comment: \"/* The script for calculating the color contrast has been taken from\n        https://gomakethings.com/dynamically-changing-the-t\", see evidence field for the suspicious comment/snippet."
+						},
+						{
+							"id": "130",
+							"uri": "http://localhost:3008/author/ghost-user/?email=zaproxy%40example.com",
+							"nodeName": "http:\/\/localhost:3008\/author\/ghost-user\/ (email)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "rast has been taken from\n        https://gom",
+							"otherinfo": "The following pattern was used: \\bFROM\\b and was detected in likely comment: \"/* The script for calculating the color contrast has been taken from\n        https://gomakethings.com/dynamically-changing-the-t\", see evidence field for the suspicious comment/snippet."
+						},
+						{
+							"id": "104",
+							"uri": "http://localhost:3008/coming-soon/",
+							"nodeName": "http:\/\/localhost:3008\/coming-soon\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "rast has been taken from\n        https://gom",
+							"otherinfo": "The following pattern was used: \\bFROM\\b and was detected in likely comment: \"/* The script for calculating the color contrast has been taken from\n        https://gomakethings.com/dynamically-changing-the-t\", see evidence field for the suspicious comment/snippet."
+						},
+						{
+							"id": "128",
+							"uri": "http://localhost:3008/coming-soon/?email=zaproxy%40example.com",
+							"nodeName": "http:\/\/localhost:3008\/coming-soon\/ (email)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "rast has been taken from\n        https://gom",
+							"otherinfo": "The following pattern was used: \\bFROM\\b and was detected in likely comment: \"/* The script for calculating the color contrast has been taken from\n        https://gomakethings.com/dynamically-changing-the-t\", see evidence field for the suspicious comment/snippet."
+						},
+						{
+							"id": "116",
+							"uri": "http://localhost:3008/tag/news/",
+							"nodeName": "http:\/\/localhost:3008\/tag\/news\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "rast has been taken from\n        https://gom",
+							"otherinfo": "The following pattern was used: \\bFROM\\b and was detected in likely comment: \"/* The script for calculating the color contrast has been taken from\n        https://gomakethings.com/dynamically-changing-the-t\", see evidence field for the suspicious comment/snippet."
+						},
+						{
+							"id": "126",
+							"uri": "http://localhost:3008/tag/news/?email=zaproxy%40example.com",
+							"nodeName": "http:\/\/localhost:3008\/tag\/news\/ (email)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "rast has been taken from\n        https://gom",
+							"otherinfo": "The following pattern was used: \\bFROM\\b and was detected in likely comment: \"/* The script for calculating the color contrast has been taken from\n        https://gomakethings.com/dynamically-changing-the-t\", see evidence field for the suspicious comment/snippet."
+						}
+					],
+					"count": "11",
+					"systemic": false,
+					"solution": "<p>Remove all comments that return information that may help an attacker and fix any underlying problems they refer to.</p>",
+					"otherinfo": "<p>The following pattern was used: \\bFROM\\b and was detected in likely comment: \"/* The script for calculating the color contrast has been taken from</p><p>        https://gomakethings.com/dynamically-changing-the-t\", see evidence field for the suspicious comment/snippet.</p>",
+					"reference": "",
+					"cweid": "615",
+					"wascid": "13",
+					"sourceid": "27"
+				},
+				{
+					"pluginid": "10049",
+					"alertRef": "10049-1",
+					"alert": "Non-Storable Content",
+					"name": "Non-Storable Content",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informational (Medium)",
+					"desc": "<p>The response contents are not storable by caching components such as proxy servers. If the response does not contain sensitive, personal or user-specific information, it may benefit from being stored and cached, to improve performance.</p>",
+					"instances":[ 
+						{
+							"id": "74",
+							"uri": "http://localhost:3008/.ghost/analytics/api/",
+							"nodeName": "http:\/\/localhost:3008\/.ghost\/analytics\/api\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "no-store",
+							"otherinfo": ""
+						},
+						{
+							"id": "68",
+							"uri": "http://localhost:3008/email/",
+							"nodeName": "http:\/\/localhost:3008\/email\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "no-store",
+							"otherinfo": ""
+						},
+						{
+							"id": "34",
+							"uri": "http://localhost:3008/ghost/",
+							"nodeName": "http:\/\/localhost:3008\/ghost\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "no-store",
+							"otherinfo": ""
+						},
+						{
+							"id": "81",
+							"uri": "http://localhost:3008/webmentions/receive/",
+							"nodeName": "http:\/\/localhost:3008\/webmentions\/receive\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "no-store",
+							"otherinfo": ""
+						}
+					],
+					"count": "4",
+					"systemic": false,
+					"solution": "<p>The content may be marked as storable by ensuring that the following conditions are satisfied:</p><p>The request method must be understood by the cache and defined as being cacheable (\"GET\", \"HEAD\", and \"POST\" are currently defined as cacheable)</p><p>The response status code must be understood by the cache (one of the 1XX, 2XX, 3XX, 4XX, or 5XX response classes are generally understood)</p><p>The \"no-store\" cache directive must not appear in the request or response header fields</p><p>For caching by \"shared\" caches such as \"proxy\" caches, the \"private\" response directive must not appear in the response</p><p>For caching by \"shared\" caches such as \"proxy\" caches, the \"Authorization\" header field must not appear in the request, unless the response explicitly allows it (using one of the \"must-revalidate\", \"public\", or \"s-maxage\" Cache-Control response directives)</p><p>In addition to the conditions above, at least one of the following conditions must also be satisfied by the response:</p><p>It must contain an \"Expires\" header field</p><p>It must contain a \"max-age\" response directive</p><p>For \"shared\" caches such as \"proxy\" caches, it must contain a \"s-maxage\" response directive</p><p>It must contain a \"Cache Control Extension\" that allows it to be cached</p><p>It must have a status code that is defined as cacheable by default (200, 203, 204, 206, 300, 301, 404, 405, 410, 414, 501).</p>",
+					"otherinfo": "",
+					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
+					"cweid": "524",
+					"wascid": "13",
+					"sourceid": "53"
+				},
+				{
+					"pluginid": "10049",
+					"alertRef": "10049-3",
+					"alert": "Storable and Cacheable Content",
+					"name": "Storable and Cacheable Content",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informational (Medium)",
+					"desc": "<p>The response contents are storable by caching components such as proxy servers, and may be retrieved directly from the cache, rather than from the origin server by the caching servers, in response to similar requests from other users. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where \"shared\" caching servers such as \"proxy\" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>",
+					"instances":[ 
+						{
+							"id": "19",
+							"uri": "http://localhost:3008/robots.txt",
+							"nodeName": "http:\/\/localhost:3008\/robots.txt",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "max-age=3600",
+							"otherinfo": ""
+						},
+						{
+							"id": "72",
+							"uri": "http://localhost:3008/sitemap-pages.xml",
+							"nodeName": "http:\/\/localhost:3008\/sitemap-pages.xml",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "max-age=3600",
+							"otherinfo": ""
+						},
+						{
+							"id": "67",
+							"uri": "http://localhost:3008/sitemap-posts.xml",
+							"nodeName": "http:\/\/localhost:3008\/sitemap-posts.xml",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "max-age=3600",
+							"otherinfo": ""
+						},
+						{
+							"id": "25",
+							"uri": "http://localhost:3008/sitemap.xml",
+							"nodeName": "http:\/\/localhost:3008\/sitemap.xml",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "max-age=3600",
+							"otherinfo": ""
+						},
+						{
+							"id": "82",
+							"uri": "http://localhost:3008/soak-canary?id=1",
+							"nodeName": "http:\/\/localhost:3008\/soak-canary (id)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
+						}
+					],
+					"count": "5",
+					"systemic": false,
+					"solution": "<p>Validate that the response does not contain sensitive, personal or user-specific information. If it does, consider the use of the following HTTP response headers, to limit, or prevent the content being stored and retrieved from the cache by another user:</p><p>Cache-Control: no-cache, no-store, must-revalidate, private</p><p>Pragma: no-cache</p><p>Expires: 0</p><p>This configuration directs both HTTP 1.0 and HTTP 1.1 compliant caching servers to not store the response, and to not retrieve the response (without validation) from the cache, in response to a similar request.</p>",
+					"otherinfo": "",
+					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
+					"cweid": "524",
+					"wascid": "13",
+					"sourceid": "8"
+				},
+				{
+					"pluginid": "10049",
+					"alertRef": "10049-2",
+					"alert": "Storable but Non-Cacheable Content",
+					"name": "Storable but Non-Cacheable Content",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informational (Medium)",
+					"desc": "<p>The response contents are storable by caching components such as proxy servers, but will not be retrieved directly from the cache, without validating the request upstream, in response to similar requests from other users.</p>",
+					"instances":[ 
+						{
+							"id": "57",
+							"uri": "http://localhost:3008",
+							"nodeName": "http:\/\/localhost:3008",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "max-age=0",
+							"otherinfo": ""
+						},
+						{
+							"id": "9",
+							"uri": "http://localhost:3008/",
+							"nodeName": "http:\/\/localhost:3008\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "max-age=0",
+							"otherinfo": ""
+						},
+						{
+							"id": "23",
+							"uri": "http://localhost:3008/members/api/comments/counts/",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/comments\/counts\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "max-age=0",
+							"otherinfo": ""
+						}
+					],
+					"count": "3",
+					"systemic": false,
+					"solution": "",
+					"otherinfo": "",
+					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
+					"cweid": "524",
+					"wascid": "13",
+					"sourceid": "27"
+				},
+				{
+					"pluginid": "10104",
+					"alertRef": "10104",
+					"alert": "User Agent Fuzzer",
+					"name": "User Agent Fuzzer",
+					"riskcode": "0",
+					"confidence": "2",
+					"riskdesc": "Informational (Medium)",
+					"desc": "<p>Check for differences in response based on fuzzed User Agent (eg. mobile sites, access as a Search Engine Crawler). Compares the response statuscode and the hashcode of the response body with the original response.</p>",
+					"instances":[ 
+						{
+							"id": "226",
+							"uri": "http://localhost:3008/members/api/integrity-token/",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/integrity-token\/",
+							"method": "GET",
+							"param": "Header User-Agent",
+							"attack": "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "224",
+							"uri": "http://localhost:3008/members/api/integrity-token/",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/integrity-token\/",
+							"method": "GET",
+							"param": "Header User-Agent",
+							"attack": "Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "223",
+							"uri": "http://localhost:3008/members/api/integrity-token/",
+							"nodeName": "http:\/\/localhost:3008\/members\/api\/integrity-token\/",
+							"method": "GET",
+							"param": "Header User-Agent",
+							"attack": "Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "225",
+							"uri": "http://localhost:3008/webmentions/receive/",
+							"nodeName": "http:\/\/localhost:3008\/webmentions\/receive\/",
+							"method": "GET",
+							"param": "Header User-Agent",
+							"attack": "Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "222",
+							"uri": "http://localhost:3008/webmentions/receive/",
+							"nodeName": "http:\/\/localhost:3008\/webmentions\/receive\/",
+							"method": "GET",
+							"param": "Header User-Agent",
+							"attack": "Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)",
+							"evidence": "",
+							"otherinfo": ""
+						}
+					],
+					"count": "5",
+					"systemic": true,
+					"solution": "",
+					"otherinfo": "",
+					"reference": "<p>https://owasp.org/projects/web-security-testing-guide</p>",
+					"cweid": "0",
+					"wascid": "0",
+					"sourceid": "16515"
+				}
+			]
+		}
+	],
+	"sequences":[
+	]
+
+}

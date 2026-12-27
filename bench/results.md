@@ -1,15 +1,34 @@
 # Soak Gate benchmark
 
-| App | Scan | Minutes | Gate | High | Medium | Low | Info |
-|---|---|---|---|---|---|---|---|
-| ghost | baseline | 0.8 | passed | 0 | 4 | 7 | 6 |
-| gitea-active | full | 22.9 | passed | 0 | 7 | 5 | 11 |
-| gitea | baseline | 1.1 | passed | 0 | 4 | 4 | 6 |
-| grafana-active | full | 3.2 | passed | 0 | 1 | 6 | 5 |
-| grafana | baseline | 1.0 | passed | 0 | 1 | 6 | 3 |
-| juice-shop | full | 39.6 | blocked | 3 | 7 | 8 | 9 |
-| keycloak | baseline | 0.8 | passed | 0 | 4 | 4 | 4 |
-| wordpress | baseline | 0.8 | blocked | 1 | 7 | 10 | 7 |
+| App | Scan | Minutes | Seeded bug | Gate | High | Medium | Low | Info |
+|---|---|---|---|---|---|---|---|---|
+| ghost-active | full | 8.0 | caught | blocked | 1 | 6 | 8 | 9 |
+| ghost | baseline | 0.8 | - | passed | 0 | 4 | 7 | 6 |
+| gitea-active | full | 112.7 | - | scan error | 0 | 0 | 0 | 0 |
+| gitea | baseline | 0.9 | - | passed | 0 | 4 | 4 | 6 |
+| grafana-active | full | 15.2 | caught | blocked | 1 | 3 | 6 | 6 |
+| grafana | baseline | 1.1 | - | passed | 0 | 1 | 6 | 3 |
+| juice-shop | full | 43.8 | caught | blocked | 3 | 7 | 8 | 10 |
+| keycloak | baseline | 0.8 | - | passed | 0 | 4 | 4 | 4 |
+| wordpress | baseline | 0.7 | - | blocked | 1 | 7 | 10 | 7 |
+
+## ghost-active
+
+- high: Source Code Disclosure - File Inclusion (5)
+- medium: Bypassing 403 (3)
+- medium: CORS Misconfiguration (5)
+- medium: Content Security Policy (CSP) Header Not Set (5)
+- medium: Cross-Domain Misconfiguration (5)
+- medium: Missing Anti-clickjacking Header (5)
+- medium: Sub Resource Integrity Attribute Missing (5)
+- low: Application Error Disclosure (1)
+- low: Cross-Domain JavaScript Source File Inclusion (5)
+- low: Cross-Origin-Embedder-Policy Header Missing or Invalid (3)
+- low: Cross-Origin-Opener-Policy Header Missing or Invalid (3)
+- low: Cross-Origin-Resource-Policy Header Missing or Invalid (5)
+- low: Permissions Policy Header Not Set (5)
+- low: Server Leaks Information via "X-Powered-By" HTTP Response Header Field(s) (5)
+- low: X-Content-Type-Options Header Missing (5)
 
 ## ghost
 
@@ -23,22 +42,7 @@
 - low: Cross-Origin-Resource-Policy Header Missing or Invalid (5)
 - low: Permissions Policy Header Not Set (5)
 - low: Server Leaks Information via "X-Powered-By" HTTP Response Header Field(s) (5)
-- low: X-Content-Type-Options Header Missing (4)
-
-## gitea-active
-
-- medium: Absence of Anti-CSRF Tokens (5)
-- medium: Anti-CSRF Tokens Check (5)
-- medium: CORS Misconfiguration (5)
-- medium: CSP: Failure to Define Directive with No Fallback (4)
-- medium: CSP: Wildcard Directive (4)
-- medium: CSP: style-src unsafe-inline (4)
-- medium: Relative Path Confusion (2)
-- low: Cross-Origin-Embedder-Policy Header Missing or Invalid (3)
-- low: Cross-Origin-Opener-Policy Header Missing or Invalid (3)
-- low: Cross-Origin-Resource-Policy Header Missing or Invalid (4)
-- low: Permissions Policy Header Not Set (5)
-- low: Timestamp Disclosure - Unix (5)
+- low: X-Content-Type-Options Header Missing (5)
 
 ## gitea
 
@@ -48,17 +52,20 @@
 - medium: CSP: style-src unsafe-inline (4)
 - low: Cross-Origin-Embedder-Policy Header Missing or Invalid (3)
 - low: Cross-Origin-Opener-Policy Header Missing or Invalid (3)
-- low: Cross-Origin-Resource-Policy Header Missing or Invalid (3)
+- low: Cross-Origin-Resource-Policy Header Missing or Invalid (4)
 - low: Permissions Policy Header Not Set (5)
 
 ## grafana-active
 
-- medium: Content Security Policy (CSP) Header Not Set (2)
-- low: Cross-Origin-Embedder-Policy Header Missing or Invalid (1)
-- low: Cross-Origin-Opener-Policy Header Missing or Invalid (1)
+- high: Source Code Disclosure - File Inclusion (8)
+- medium: Bypassing 403 (5)
+- medium: Content Security Policy (CSP) Header Not Set (5)
+- medium: Integer Overflow Error (6)
+- low: Cross-Origin-Embedder-Policy Header Missing or Invalid (3)
+- low: Cross-Origin-Opener-Policy Header Missing or Invalid (3)
 - low: Cross-Origin-Resource-Policy Header Missing or Invalid (5)
 - low: Permissions Policy Header Not Set (5)
-- low: Timestamp Disclosure - Unix (2)
+- low: Timestamp Disclosure - Unix (4)
 - low: X-Content-Type-Options Header Missing (5)
 
 ## grafana
@@ -75,19 +82,19 @@
 
 - high: External Redirect (1)
 - high: Off-site Redirect (1)
-- high: SQL Injection (2)
+- high: SQL Injection (3)
 - medium: Backup File Disclosure (31)
 - medium: Bypassing 403 (6)
 - medium: CORS Misconfiguration (5)
 - medium: Content Security Policy (CSP) Header Not Set (5)
 - medium: Cross-Domain Misconfiguration (5)
-- medium: Missing Anti-clickjacking Header (3)
+- medium: Missing Anti-clickjacking Header (5)
 - medium: Session ID in URL Rewrite (5)
 - low: Application Error Disclosure (1)
 - low: Cross-Origin-Embedder-Policy Header Missing or Invalid (5)
 - low: Cross-Origin-Opener-Policy Header Missing or Invalid (5)
 - low: Dangerous JS Functions (3)
-- low: Permissions Policy Header Not Set (3)
+- low: Permissions Policy Header Not Set (5)
 - low: Private IP Disclosure (2)
 - low: Timestamp Disclosure - Unix (4)
 - low: X-Content-Type-Options Header Missing (5)

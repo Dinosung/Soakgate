@@ -1,8 +1,8 @@
 {
 	"@programName": "ZAP",
 	"@version": "2.17.1",
-	"@generated": "Sun, 27 Dec 2026 04:57:41",
-	"created": "2026-12-27T04:57:41.964085646Z",
+	"@generated": "Sun, 27 Dec 2026 06:26:01",
+	"created": "2026-12-27T06:26:01.427315993Z",
 	"insights":[
 		{
 			"level": "Low",
@@ -18,7 +18,7 @@
 			"site": "",
 			"key": "insight.log.warn",
 			"description": "ZAP warnings logged - see the zap.log file for details",
-			"statistic": "10"
+			"statistic": "6"
 		},
 		{
 			"level": "Info",
@@ -151,7 +151,7 @@
 					"desc": "<p>No Anti-CSRF tokens were found in a HTML submission form.</p><p>A cross-site request forgery is an attack that involves forcing a victim to send an HTTP request to a target destination without their knowledge or intent in order to perform an action as the victim. The underlying cause is application functionality using predictable URL/form actions in a repeatable way. The nature of the attack is that CSRF exploits the trust that a web site has for a user. By contrast, cross-site scripting (XSS) exploits the trust that a user has for a web site. Like XSS, CSRF attacks are not necessarily cross-site, but they can be. Cross-site request forgery is also known as CSRF, XSRF, one-click attack, session riding, confused deputy, and sea surf.</p><p></p><p>CSRF attacks are effective in a number of situations, including:</p><p>    * The victim has an active session on the target site.</p><p>    * The victim is authenticated via HTTP auth on the target site.</p><p>    * The victim is on the same local network as the target site.</p><p></p><p>CSRF has primarily been used to perform an action against a target site using the victim's privileges, but recent techniques have been discovered to disclose information by gaining access to the response. The risk of information disclosure is dramatically increased when the target site is vulnerable to XSS, because XSS can be used as a platform for CSRF, allowing the attack to operate within the bounds of the same-origin policy.</p>",
 					"instances":[ 
 						{
-							"id": "9",
+							"id": "11",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
@@ -161,7 +161,7 @@
 							"otherinfo": "No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] was found in the following HTML form: [Form 2: \"\" ]."
 						},
 						{
-							"id": "8",
+							"id": "10",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
@@ -171,7 +171,7 @@
 							"otherinfo": "No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] was found in the following HTML form: [Form 1: \"\" ]."
 						},
 						{
-							"id": "31",
+							"id": "25",
 							"uri": "http://localhost:3001/",
 							"nodeName": "http:\/\/localhost:3001\/",
 							"method": "GET",
@@ -181,7 +181,7 @@
 							"otherinfo": "No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] was found in the following HTML form: [Form 2: \"\" ]."
 						},
 						{
-							"id": "29",
+							"id": "21",
 							"uri": "http://localhost:3001/",
 							"nodeName": "http:\/\/localhost:3001\/",
 							"method": "GET",
@@ -191,7 +191,7 @@
 							"otherinfo": "No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken] was found in the following HTML form: [Form 1: \"\" ]."
 						},
 						{
-							"id": "32",
+							"id": "26",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up",
 							"method": "GET",
@@ -208,7 +208,7 @@
 					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html</p><p>https://cwe.mitre.org/data/definitions/352.html</p>",
 					"cweid": "352",
 					"wascid": "9",
-					"sourceid": "8"
+					"sourceid": "1"
 				},
 				{
 					"pluginid": "10055",
@@ -221,43 +221,43 @@
 					"desc": "<p>The Content Security Policy fails to define one of the directives that has no fallback. Missing/excluding them is the same as allowing anything.</p>",
 					"instances":[ 
 						{
-							"id": "2",
+							"id": "4",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "default-src * data: blob:;script-src * 'nonce-ab49611515203d1901edfa9f6e797cba';style-src * 'unsafe-inline';",
+							"evidence": "default-src * data: blob:;script-src * 'nonce-7645dcd07a27db9938497a63df066f92';style-src * 'unsafe-inline';",
 							"otherinfo": "The directive(s): frame-ancestors, form-action, base-uri is/are among the directives that do not fallback to default-src."
 						},
 						{
-							"id": "5",
+							"id": "3",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "default-src * data: blob:;script-src * 'nonce-d5faf0a73126d43bda7e738681c7c795';style-src * 'unsafe-inline';",
+							"evidence": "default-src * data: blob:;script-src * 'nonce-aa65189a6ff15bebd41562f86284c52e';style-src * 'unsafe-inline';",
 							"otherinfo": "The directive(s): frame-ancestors, form-action, base-uri is/are among the directives that do not fallback to default-src."
 						},
 						{
-							"id": "24",
+							"id": "18",
 							"uri": "http://localhost:3001/",
 							"nodeName": "http:\/\/localhost:3001\/",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "default-src * data: blob:;script-src * 'nonce-e8e1388ed317b910d281e30475bf2a4f';style-src * 'unsafe-inline';",
+							"evidence": "default-src * data: blob:;script-src * 'nonce-9f6fedbdc6c8a7d7bde591efd474c37c';style-src * 'unsafe-inline';",
 							"otherinfo": "The directive(s): frame-ancestors, form-action, base-uri is/are among the directives that do not fallback to default-src."
 						},
 						{
-							"id": "27",
+							"id": "22",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "default-src * data: blob:;script-src * 'nonce-e88e9f42d444316dc4831ac267c8b86b';style-src * 'unsafe-inline';",
+							"evidence": "default-src * data: blob:;script-src * 'nonce-d26f10c3d0da930bf581dc7dd50e76fd';style-src * 'unsafe-inline';",
 							"otherinfo": "The directive(s): frame-ancestors, form-action, base-uri is/are among the directives that do not fallback to default-src."
 						}
 					],
@@ -268,7 +268,7 @@
 					"reference": "<p>https://www.w3.org/TR/CSP/</p><p>https://caniuse.com/#search=content+security+policy</p><p>https://content-security-policy.com/</p><p>https://github.com/HtmlUnit/htmlunit-csp</p><p>https://web.dev/articles/csp#resource-options</p>",
 					"cweid": "693",
 					"wascid": "15",
-					"sourceid": "8"
+					"sourceid": "7"
 				},
 				{
 					"pluginid": "10055",
@@ -281,43 +281,43 @@
 					"desc": "<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks. Including (but not limited to) Cross Site Scripting (XSS), and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page \u2014 covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>",
 					"instances":[ 
 						{
-							"id": "3",
+							"id": "5",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "default-src * data: blob:;script-src * 'nonce-ab49611515203d1901edfa9f6e797cba';style-src * 'unsafe-inline';",
+							"evidence": "default-src * data: blob:;script-src * 'nonce-7645dcd07a27db9938497a63df066f92';style-src * 'unsafe-inline';",
 							"otherinfo": "The following directives either allow wildcard sources (or ancestors), are not defined, or are overly broadly defined:\nscript-src, style-src, img-src, connect-src, frame-src, font-src, media-src, object-src, manifest-src, worker-src"
 						},
 						{
-							"id": "6",
+							"id": "7",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "default-src * data: blob:;script-src * 'nonce-d5faf0a73126d43bda7e738681c7c795';style-src * 'unsafe-inline';",
+							"evidence": "default-src * data: blob:;script-src * 'nonce-aa65189a6ff15bebd41562f86284c52e';style-src * 'unsafe-inline';",
 							"otherinfo": "The following directives either allow wildcard sources (or ancestors), are not defined, or are overly broadly defined:\nscript-src, style-src, img-src, connect-src, frame-src, font-src, media-src, object-src, manifest-src, worker-src"
 						},
 						{
-							"id": "25",
+							"id": "19",
 							"uri": "http://localhost:3001/",
 							"nodeName": "http:\/\/localhost:3001\/",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "default-src * data: blob:;script-src * 'nonce-e8e1388ed317b910d281e30475bf2a4f';style-src * 'unsafe-inline';",
+							"evidence": "default-src * data: blob:;script-src * 'nonce-9f6fedbdc6c8a7d7bde591efd474c37c';style-src * 'unsafe-inline';",
 							"otherinfo": "The following directives either allow wildcard sources (or ancestors), are not defined, or are overly broadly defined:\nscript-src, style-src, img-src, connect-src, frame-src, font-src, media-src, object-src, manifest-src, worker-src"
 						},
 						{
-							"id": "28",
+							"id": "23",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "default-src * data: blob:;script-src * 'nonce-e88e9f42d444316dc4831ac267c8b86b';style-src * 'unsafe-inline';",
+							"evidence": "default-src * data: blob:;script-src * 'nonce-d26f10c3d0da930bf581dc7dd50e76fd';style-src * 'unsafe-inline';",
 							"otherinfo": "The following directives either allow wildcard sources (or ancestors), are not defined, or are overly broadly defined:\nscript-src, style-src, img-src, connect-src, frame-src, font-src, media-src, object-src, manifest-src, worker-src"
 						}
 					],
@@ -328,7 +328,7 @@
 					"reference": "<p>https://www.w3.org/TR/CSP/</p><p>https://caniuse.com/#search=content+security+policy</p><p>https://content-security-policy.com/</p><p>https://github.com/HtmlUnit/htmlunit-csp</p><p>https://web.dev/articles/csp#resource-options</p>",
 					"cweid": "693",
 					"wascid": "15",
-					"sourceid": "8"
+					"sourceid": "7"
 				},
 				{
 					"pluginid": "10055",
@@ -341,43 +341,43 @@
 					"desc": "<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks. Including (but not limited to) Cross Site Scripting (XSS), and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page \u2014 covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>",
 					"instances":[ 
 						{
-							"id": "4",
+							"id": "6",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "default-src * data: blob:;script-src * 'nonce-ab49611515203d1901edfa9f6e797cba';style-src * 'unsafe-inline';",
+							"evidence": "default-src * data: blob:;script-src * 'nonce-7645dcd07a27db9938497a63df066f92';style-src * 'unsafe-inline';",
 							"otherinfo": "style-src includes unsafe-inline."
 						},
 						{
-							"id": "7",
+							"id": "8",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "default-src * data: blob:;script-src * 'nonce-d5faf0a73126d43bda7e738681c7c795';style-src * 'unsafe-inline';",
+							"evidence": "default-src * data: blob:;script-src * 'nonce-aa65189a6ff15bebd41562f86284c52e';style-src * 'unsafe-inline';",
 							"otherinfo": "style-src includes unsafe-inline."
 						},
 						{
-							"id": "26",
+							"id": "20",
 							"uri": "http://localhost:3001/",
 							"nodeName": "http:\/\/localhost:3001\/",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "default-src * data: blob:;script-src * 'nonce-e8e1388ed317b910d281e30475bf2a4f';style-src * 'unsafe-inline';",
+							"evidence": "default-src * data: blob:;script-src * 'nonce-9f6fedbdc6c8a7d7bde591efd474c37c';style-src * 'unsafe-inline';",
 							"otherinfo": "style-src includes unsafe-inline."
 						},
 						{
-							"id": "30",
+							"id": "24",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up",
 							"method": "GET",
 							"param": "",
 							"attack": "",
-							"evidence": "default-src * data: blob:;script-src * 'nonce-e88e9f42d444316dc4831ac267c8b86b';style-src * 'unsafe-inline';",
+							"evidence": "default-src * data: blob:;script-src * 'nonce-d26f10c3d0da930bf581dc7dd50e76fd';style-src * 'unsafe-inline';",
 							"otherinfo": "style-src includes unsafe-inline."
 						}
 					],
@@ -388,7 +388,7 @@
 					"reference": "<p>https://www.w3.org/TR/CSP/</p><p>https://caniuse.com/#search=content+security+policy</p><p>https://content-security-policy.com/</p><p>https://github.com/HtmlUnit/htmlunit-csp</p><p>https://web.dev/articles/csp#resource-options</p>",
 					"cweid": "693",
 					"wascid": "15",
-					"sourceid": "8"
+					"sourceid": "7"
 				},
 				{
 					"pluginid": "90004",
@@ -401,7 +401,7 @@
 					"desc": "<p>Cross-Origin-Embedder-Policy header is a response header that prevents a document from loading any cross-origin resources that don't explicitly grant the document permission (using CORP or CORS).</p>",
 					"instances":[ 
 						{
-							"id": "20",
+							"id": "48",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
@@ -411,7 +411,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "45",
+							"id": "39",
 							"uri": "http://localhost:3001/",
 							"nodeName": "http:\/\/localhost:3001\/",
 							"method": "GET",
@@ -421,7 +421,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "40",
+							"id": "35",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up",
 							"method": "GET",
@@ -438,7 +438,7 @@
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy</p>",
 					"cweid": "693",
 					"wascid": "14",
-					"sourceid": "1"
+					"sourceid": "7"
 				},
 				{
 					"pluginid": "90004",
@@ -451,7 +451,7 @@
 					"desc": "<p>Cross-Origin-Opener-Policy header is a response header that allows a site to control if others included documents share the same browsing context. Sharing the same browsing context with untrusted documents might lead to data leak.</p>",
 					"instances":[ 
 						{
-							"id": "23",
+							"id": "49",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
@@ -461,7 +461,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "46",
+							"id": "40",
 							"uri": "http://localhost:3001/",
 							"nodeName": "http:\/\/localhost:3001\/",
 							"method": "GET",
@@ -471,7 +471,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "41",
+							"id": "36",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up",
 							"method": "GET",
@@ -488,7 +488,7 @@
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Opener-Policy</p>",
 					"cweid": "693",
 					"wascid": "14",
-					"sourceid": "8"
+					"sourceid": "1"
 				},
 				{
 					"pluginid": "90004",
@@ -501,7 +501,7 @@
 					"desc": "<p>Cross-Origin-Resource-Policy header is an opt-in header designed to counter side-channels attacks like Spectre. Resource should be specifically set as shareable amongst different origins.</p>",
 					"instances":[ 
 						{
-							"id": "18",
+							"id": "45",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
@@ -511,7 +511,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "44",
+							"id": "38",
 							"uri": "http://localhost:3001/",
 							"nodeName": "http:\/\/localhost:3001\/",
 							"method": "GET",
@@ -521,7 +521,17 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "39",
+							"id": "17",
+							"uri": "http://localhost:3001/sitemap.xml",
+							"nodeName": "http:\/\/localhost:3001\/sitemap.xml",
+							"method": "GET",
+							"param": "Cross-Origin-Resource-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "34",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up",
 							"method": "GET",
@@ -531,7 +541,7 @@
 							"otherinfo": ""
 						}
 					],
-					"count": "3",
+					"count": "4",
 					"systemic": false,
 					"solution": "<p>Ensure that the application/web server sets the Cross-Origin-Resource-Policy header appropriately, and that it sets the Cross-Origin-Resource-Policy header to 'same-origin' for all web pages.</p><p>'same-site' is considered as less secured and should be avoided.</p><p>If resources must be shared, set the header to 'cross-origin'.</p><p>If possible, ensure that the end user uses a standards-compliant and modern web browser that supports the Cross-Origin-Resource-Policy header (https://caniuse.com/mdn-http_headers_cross-origin-resource-policy).</p>",
 					"otherinfo": "",
@@ -551,7 +561,7 @@
 					"desc": "<p>Permissions Policy Header is an added layer of security that helps to restrict from unauthorized access or usage of browser/client features by web resources. This policy ensures the user privacy by limiting or specifying the features of the browsers can be used by the web resources. Permissions Policy provides a set of standard HTTP headers that allow website owners to limit which features of browsers can be used by the page such as camera, microphone, location, full screen etc.</p>",
 					"instances":[ 
 						{
-							"id": "17",
+							"id": "42",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
@@ -561,7 +571,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "43",
+							"id": "37",
 							"uri": "http://localhost:3001/",
 							"nodeName": "http:\/\/localhost:3001\/",
 							"method": "GET",
@@ -571,7 +581,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "54",
+							"id": "59",
 							"uri": "http://localhost:3001/api/swagger",
 							"nodeName": "http:\/\/localhost:3001\/api\/swagger",
 							"method": "GET",
@@ -581,9 +591,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "52",
-							"uri": "http://localhost:3001/explore/repos",
-							"nodeName": "http:\/\/localhost:3001\/explore\/repos",
+							"id": "56",
+							"uri": "http://localhost:3001/user/login",
+							"nodeName": "http:\/\/localhost:3001\/user\/login",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -591,7 +601,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "38",
+							"id": "33",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up",
 							"method": "GET",
@@ -608,7 +618,7 @@
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy</p><p>https://developer.chrome.com/blog/feature-policy/</p><p>https://scotthelme.co.uk/a-new-security-header-feature-policy/</p><p>https://w3c.github.io/webappsec-feature-policy/</p><p>https://www.smashingmagazine.com/2018/12/feature-policy/</p>",
 					"cweid": "693",
 					"wascid": "15",
-					"sourceid": "8"
+					"sourceid": "7"
 				},
 				{
 					"pluginid": "10111",
@@ -621,7 +631,7 @@
 					"desc": "<p>The given request has been identified as an authentication request. The 'Other Info' field contains a set of key=value lines which identify any relevant fields. If the request is in a context which has an Authentication Method set to \"Auto-Detect\" then this rule will change the authentication to match the request identified.</p>",
 					"instances":[ 
 						{
-							"id": "80",
+							"id": "82",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up ()(email,password,retype,user_name)",
 							"method": "POST",
@@ -631,7 +641,7 @@
 							"otherinfo": "userParam=email\nuserValue=zaproxy@example.com\npasswordParam=password\nreferer=http://localhost:3001/user/sign_up"
 						},
 						{
-							"id": "81",
+							"id": "76",
 							"uri": "http://localhost:3001/user/login",
 							"nodeName": "http:\/\/localhost:3001\/user\/login ()(password,remember,user_name)",
 							"method": "POST",
@@ -648,7 +658,7 @@
 					"reference": "<p>https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/</p>",
 					"cweid": "-1",
 					"wascid": "-1",
-					"sourceid": "83"
+					"sourceid": "80"
 				},
 				{
 					"pluginid": "10109",
@@ -661,7 +671,7 @@
 					"desc": "<p>The application appears to be a modern web application. If you need to explore it automatically then the Client Spider may well be more effective than the standard one.</p>",
 					"instances":[ 
 						{
-							"id": "12",
+							"id": "13",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
@@ -671,7 +681,7 @@
 							"otherinfo": "Links have been found that do not have traditional href attributes, which is an indication that this is a modern web application."
 						},
 						{
-							"id": "35",
+							"id": "29",
 							"uri": "http://localhost:3001/",
 							"nodeName": "http:\/\/localhost:3001\/",
 							"method": "GET",
@@ -681,7 +691,7 @@
 							"otherinfo": "Links have been found that do not have traditional href attributes, which is an indication that this is a modern web application."
 						},
 						{
-							"id": "50",
+							"id": "57",
 							"uri": "http://localhost:3001/explore/repos",
 							"nodeName": "http:\/\/localhost:3001\/explore\/repos",
 							"method": "GET",
@@ -691,7 +701,7 @@
 							"otherinfo": "Links have been found that do not have traditional href attributes, which is an indication that this is a modern web application."
 						},
 						{
-							"id": "59",
+							"id": "54",
 							"uri": "http://localhost:3001/user/login",
 							"nodeName": "http:\/\/localhost:3001\/user\/login",
 							"method": "GET",
@@ -701,7 +711,7 @@
 							"otherinfo": "Links have been found that do not have traditional href attributes, which is an indication that this is a modern web application."
 						},
 						{
-							"id": "36",
+							"id": "30",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up",
 							"method": "GET",
@@ -718,7 +728,7 @@
 					"reference": "",
 					"cweid": "-1",
 					"wascid": "-1",
-					"sourceid": "8"
+					"sourceid": "7"
 				},
 				{
 					"pluginid": "10049",
@@ -731,7 +741,7 @@
 					"desc": "<p>The response contents are not storable by caching components such as proxy servers. If the response does not contain sensitive, personal or user-specific information, it may benefit from being stored and cached, to improve performance.</p>",
 					"instances":[ 
 						{
-							"id": "14",
+							"id": "41",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
@@ -741,7 +751,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "42",
+							"id": "31",
 							"uri": "http://localhost:3001/",
 							"nodeName": "http:\/\/localhost:3001\/",
 							"method": "GET",
@@ -751,9 +761,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "53",
-							"uri": "http://localhost:3001/api/swagger",
-							"nodeName": "http:\/\/localhost:3001\/api\/swagger",
+							"id": "16",
+							"uri": "http://localhost:3001/sitemap.xml",
+							"nodeName": "http:\/\/localhost:3001\/sitemap.xml",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -761,9 +771,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "51",
-							"uri": "http://localhost:3001/explore/repos",
-							"nodeName": "http:\/\/localhost:3001\/explore\/repos",
+							"id": "55",
+							"uri": "http://localhost:3001/user/login",
+							"nodeName": "http:\/\/localhost:3001\/user\/login",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -771,7 +781,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "37",
+							"id": "32",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up",
 							"method": "GET",
@@ -788,7 +798,7 @@
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
 					"cweid": "524",
 					"wascid": "13",
-					"sourceid": "1"
+					"sourceid": "7"
 				},
 				{
 					"pluginid": "10112",
@@ -801,17 +811,7 @@
 					"desc": "<p>The given response has been identified as containing a session management token. The 'Other Info' field contains a set of header tokens that can be used in the Header Based Session Management Method. If the request is in a context which has a Session Management Method set to \"Auto-Detect\" then this rule will change the session management to use the tokens identified.</p>",
 					"instances":[ 
 						{
-							"id": "0",
-							"uri": "http://localhost:3001",
-							"nodeName": "http:\/\/localhost:3001",
-							"method": "GET",
-							"param": "i_like_gitea",
-							"attack": "",
-							"evidence": "i_like_gitea",
-							"otherinfo": "cookie:i_like_gitea"
-						},
-						{
-							"id": "67",
+							"id": "1",
 							"uri": "http://localhost:3001",
 							"nodeName": "http:\/\/localhost:3001",
 							"method": "GET",
@@ -821,14 +821,14 @@
 							"otherinfo": "cookie:i_like_gitea"
 						}
 					],
-					"count": "2",
+					"count": "1",
 					"systemic": false,
 					"solution": "<p>This is an informational alert rather than a vulnerability and so there is nothing to fix.</p>",
 					"otherinfo": "<p>cookie:i_like_gitea</p>",
 					"reference": "<p>https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/</p>",
 					"cweid": "-1",
 					"wascid": "-1",
-					"sourceid": "1"
+					"sourceid": "7"
 				},
 				{
 					"pluginid": "10049",
@@ -841,7 +841,17 @@
 					"desc": "<p>The response contents are storable by caching components such as proxy servers, and may be retrieved directly from the cache, rather than from the origin server by the caching servers, in response to similar requests from other users. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where \"shared\" caching servers such as \"proxy\" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>",
 					"instances":[ 
 						{
-							"id": "64",
+							"id": "66",
+							"uri": "http://localhost:3001/assets/css/index.BWYrpZXx.css",
+							"nodeName": "http:\/\/localhost:3001\/assets\/css\/index.BWYrpZXx.css",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "max-age=21600",
+							"otherinfo": ""
+						},
+						{
+							"id": "67",
 							"uri": "http://localhost:3001/assets/css/theme-gitea-auto.N566Q0Ze.css",
 							"nodeName": "http:\/\/localhost:3001\/assets\/css\/theme-gitea-auto.N566Q0Ze.css",
 							"method": "GET",
@@ -851,27 +861,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "63",
-							"uri": "http://localhost:3001/assets/img/favicon.png",
-							"nodeName": "http:\/\/localhost:3001\/assets\/img\/favicon.png",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "max-age=21600",
-							"otherinfo": ""
-						},
-						{
 							"id": "62",
-							"uri": "http://localhost:3001/assets/img/favicon.svg",
-							"nodeName": "http:\/\/localhost:3001\/assets\/img\/favicon.svg",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "max-age=21600",
-							"otherinfo": ""
-						},
-						{
-							"id": "58",
 							"uri": "http://localhost:3001/assets/site-manifest.json",
 							"nodeName": "http:\/\/localhost:3001\/assets\/site-manifest.json",
 							"method": "GET",
@@ -881,7 +871,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "49",
+							"id": "15",
 							"uri": "http://localhost:3001/robots.txt",
 							"nodeName": "http:\/\/localhost:3001\/robots.txt",
 							"method": "GET",
@@ -891,14 +881,14 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						}
 					],
-					"count": "5",
+					"count": "4",
 					"systemic": false,
 					"solution": "<p>Validate that the response does not contain sensitive, personal or user-specific information. If it does, consider the use of the following HTTP response headers, to limit, or prevent the content being stored and retrieved from the cache by another user:</p><p>Cache-Control: no-cache, no-store, must-revalidate, private</p><p>Pragma: no-cache</p><p>Expires: 0</p><p>This configuration directs both HTTP 1.0 and HTTP 1.1 compliant caching servers to not store the response, and to not retrieve the response (without validation) from the cache, in response to a similar request.</p>",
 					"otherinfo": "",
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
 					"cweid": "524",
 					"wascid": "13",
-					"sourceid": "44"
+					"sourceid": "46"
 				},
 				{
 					"pluginid": "10031",
@@ -911,27 +901,7 @@
 					"desc": "<p>This check looks at user-supplied input in query string parameters and POST data to identify where certain HTML attribute values might be controlled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.</p>",
 					"instances":[ 
 						{
-							"id": "77",
-							"uri": "http://localhost:3001/explore/repos?archived=1&fork=1&mirror=1&only_show_relevant=false&private=1&q&sort=newest&template=1",
-							"nodeName": "http:\/\/localhost:3001\/explore\/repos (archived,fork,mirror,only_show_relevant,private,q,sort,template)",
-							"method": "GET",
-							"param": "only_show_relevant",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttp://localhost:3001/explore/repos?archived=1&fork=1&mirror=1&only_show_relevant=false&private=1&q&sort=newest&template=1\n\nappears to include user input in:\na(n) [input] tag [value] attribute\n\nThe user input found was:\nonly_show_relevant=false\n\nThe user-controlled value was:\nfalse"
-						},
-						{
-							"id": "79",
-							"uri": "http://localhost:3001/explore/repos?archived=1&fork=1&mirror=1&only_show_relevant=false&private=1&q&sort=newest&template=1",
-							"nodeName": "http:\/\/localhost:3001\/explore\/repos (archived,fork,mirror,only_show_relevant,private,q,sort,template)",
-							"method": "GET",
-							"param": "sort",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttp://localhost:3001/explore/repos?archived=1&fork=1&mirror=1&only_show_relevant=false&private=1&q&sort=newest&template=1\n\nappears to include user input in:\na(n) [input] tag [value] attribute\n\nThe user input found was:\nsort=newest\n\nThe user-controlled value was:\nnewest"
-						},
-						{
-							"id": "82",
+							"id": "78",
 							"uri": "http://localhost:3001/user/login",
 							"nodeName": "http:\/\/localhost:3001\/user\/login ()(password,remember,user_name)",
 							"method": "POST",
@@ -941,7 +911,7 @@
 							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttp://localhost:3001/user/login\n\nappears to include user input in:\na(n) [input] tag [value] attribute\n\nThe user input found was:\npassword=ZAP\n\nThe user-controlled value was:\nzap"
 						},
 						{
-							"id": "83",
+							"id": "79",
 							"uri": "http://localhost:3001/user/login",
 							"nodeName": "http:\/\/localhost:3001\/user\/login ()(password,remember,user_name)",
 							"method": "POST",
@@ -951,7 +921,7 @@
 							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttp://localhost:3001/user/login\n\nappears to include user input in:\na(n) [input] tag [value] attribute\n\nThe user input found was:\nuser_name=ZAP\n\nThe user-controlled value was:\nzap"
 						},
 						{
-							"id": "89",
+							"id": "86",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up ()(email,password,retype,user_name)",
 							"method": "POST",
@@ -961,7 +931,7 @@
 							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttp://localhost:3001/user/sign_up\n\nappears to include user input in:\na(n) [input] tag [value] attribute\n\nThe user input found was:\nemail=zaproxy@example.com\n\nThe user-controlled value was:\nzaproxy@example.com"
 						},
 						{
-							"id": "86",
+							"id": "83",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up ()(email,password,retype,user_name)",
 							"method": "POST",
@@ -971,7 +941,7 @@
 							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttp://localhost:3001/user/sign_up\n\nappears to include user input in:\na(n) [input] tag [value] attribute\n\nThe user input found was:\npassword=ZAP\n\nThe user-controlled value was:\nzap"
 						},
 						{
-							"id": "87",
+							"id": "84",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up ()(email,password,retype,user_name)",
 							"method": "POST",
@@ -981,7 +951,7 @@
 							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttp://localhost:3001/user/sign_up\n\nappears to include user input in:\na(n) [input] tag [value] attribute\n\nThe user input found was:\nretype=ZAP\n\nThe user-controlled value was:\nzap"
 						},
 						{
-							"id": "88",
+							"id": "85",
 							"uri": "http://localhost:3001/user/sign_up",
 							"nodeName": "http:\/\/localhost:3001\/user\/sign_up ()(email,password,retype,user_name)",
 							"method": "POST",
@@ -991,10 +961,10 @@
 							"otherinfo": "User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:\n\nhttp://localhost:3001/user/sign_up\n\nappears to include user input in:\na(n) [input] tag [value] attribute\n\nThe user input found was:\nuser_name=ZAP\n\nThe user-controlled value was:\nzap"
 						}
 					],
-					"count": "8",
+					"count": "6",
 					"systemic": false,
 					"solution": "<p>Validate all input and sanitize output it before writing to any HTML attributes.</p>",
-					"otherinfo": "<p>User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:</p><p></p><p>http://localhost:3001/explore/repos?archived=1&fork=1&mirror=1&only_show_relevant=false&private=1&q&sort=newest&template=1</p><p></p><p>appears to include user input in:</p><p>a(n) [input] tag [value] attribute</p><p></p><p>The user input found was:</p><p>only_show_relevant=false</p><p></p><p>The user-controlled value was:</p><p>false</p>",
+					"otherinfo": "<p>User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:</p><p></p><p>http://localhost:3001/user/login</p><p></p><p>appears to include user input in:</p><p>a(n) [input] tag [value] attribute</p><p></p><p>The user input found was:</p><p>password=ZAP</p><p></p><p>The user-controlled value was:</p><p>zap</p>",
 					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html</p>",
 					"cweid": "20",
 					"wascid": "20",
