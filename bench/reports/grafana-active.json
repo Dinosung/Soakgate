@@ -1,8 +1,8 @@
 {
 	"@programName": "ZAP",
 	"@version": "2.17.1",
-	"@generated": "Sun, 27 Dec 2026 16:20:34",
-	"created": "2026-12-27T16:20:34.572853413Z",
+	"@generated": "Sun, 27 Dec 2026 17:48:19",
+	"created": "2026-12-27T17:48:19.602226054Z",
 	"insights":[
 		{
 			"level": "Low",
@@ -10,7 +10,7 @@
 			"site": "",
 			"key": "insight.log.warn",
 			"description": "ZAP warnings logged - see the zap.log file for details",
-			"statistic": "32"
+			"statistic": "25"
 		},
 		{
 			"level": "Info",
@@ -18,7 +18,7 @@
 			"site": "",
 			"key": "insight.network.failure",
 			"description": "Percentage of network failures",
-			"statistic": "1"
+			"statistic": "2"
 		},
 		{
 			"level": "Info",
@@ -26,7 +26,7 @@
 			"site": "http://localhost:3007",
 			"key": "insight.code.2xx",
 			"description": "Percentage of responses with status code 2xx",
-			"statistic": "52"
+			"statistic": "53"
 		},
 		{
 			"level": "Info",
@@ -42,7 +42,7 @@
 			"site": "http://localhost:3007",
 			"key": "insight.code.4xx",
 			"description": "Percentage of responses with status code 4xx",
-			"statistic": "43"
+			"statistic": "42"
 		},
 		{
 			"level": "Info",
@@ -82,7 +82,7 @@
 			"site": "http://localhost:3007",
 			"key": "insight.endpoint.ctype.image/svg+xml",
 			"description": "Percentage of endpoints with content type image/svg+xml",
-			"statistic": "24"
+			"statistic": "25"
 		},
 		{
 			"level": "Info",
@@ -106,7 +106,7 @@
 			"site": "http://localhost:3007",
 			"key": "insight.endpoint.ctype.text/javascript",
 			"description": "Percentage of endpoints with content type text/javascript",
-			"statistic": "50"
+			"statistic": "49"
 		},
 		{
 			"level": "Info",
@@ -146,7 +146,167 @@
 			"site": "http://localhost:3007",
 			"key": "insight.endpoint.total",
 			"description": "Count of total endpoints",
-			"statistic": "339"
+			"statistic": "389"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://api.rudderlabs.com",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://api.rudderlabs.com",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "25"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://avatars.discourse-cdn.com",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://community.grafana.com",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://community.grafana.com",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "10"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://emoji.discourse-cdn.com",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://emoji.discourse-cdn.com",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://grafana.com",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://grafana.com",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "50"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://rs.grafana.com",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://rs.grafana.com",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://rsdk.grafana.com",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://rsdk.grafana.com",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://sea2.discourse-cdn.com",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://sea2.discourse-cdn.com",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "1"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://us1.discourse-cdn.com",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://www.google-analytics.com",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://www.googleoptimize.com",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://www.googletagmanager.com",
+			"key": "insight.code.2xx",
+			"description": "Percentage of responses with status code 2xx",
+			"statistic": "100"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://www.googletagmanager.com",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "100"
 		}
 	],
 	"site":[ 
@@ -167,7 +327,7 @@
 					"desc": "<p>SQL injection may be possible.</p>",
 					"instances":[ 
 						{
-							"id": "148",
+							"id": "147",
 							"uri": "http://localhost:3007/soak-canary?id=3-2",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary (id)",
 							"method": "GET",
@@ -175,16 +335,26 @@
 							"attack": "3-2",
 							"evidence": "",
 							"otherinfo": "The original page results were successfully replicated using the expression [3-2] as the parameter value\nThe parameter value being modified was stripped from the HTML output for the purposes of the comparison."
+						},
+						{
+							"id": "146",
+							"uri": "http://localhost:3007/ofrep/v1/evaluate/flags",
+							"nodeName": "http:\/\/localhost:3007\/ofrep\/v1\/evaluate\/flags ()({context:{targetingKey,grafana_version,namespace}})",
+							"method": "POST",
+							"param": "targetingKey",
+							"attack": "default AND 1=1",
+							"evidence": "",
+							"otherinfo": "The page results were successfully manipulated using the boolean conditions [default AND 1=1] and [default AND 1=2]\nThe parameter value being modified was stripped from the HTML output for the purposes of the comparison.\nData was returned for the original parameter.\nThe vulnerability was detected by successfully restricting the data originally returned, by manipulating the parameter."
 						}
 					],
-					"count": "1",
+					"count": "2",
 					"systemic": false,
 					"solution": "<p>Do not trust client side input, even if there is client side validation in place.</p><p>In general, type check all data on the server side.</p><p>If the application uses JDBC, use PreparedStatement or CallableStatement, with parameters passed by '?'</p><p>If the application uses ASP, use ADO Command Objects with strong type checking and parameterized queries.</p><p>If database Stored Procedures can be used, use them.</p><p>Do *not* concatenate strings into queries in the stored procedure, or use 'exec', 'exec immediate', or equivalent functionality!</p><p>Do not create dynamic SQL queries using simple string concatenation.</p><p>Escape all data received from the client.</p><p>Apply an 'allow list' of allowed characters, or a 'deny list' of disallowed characters in user input.</p><p>Apply the principle of least privilege by using the least privileged database user possible.</p><p>In particular, avoid using the 'sa' or 'db-owner' database users. This does not eliminate SQL injection, but minimizes its impact.</p><p>Grant the minimum database access that is necessary for the application.</p>",
 					"otherinfo": "<p>The original page results were successfully replicated using the expression [3-2] as the parameter value</p><p>The parameter value being modified was stripped from the HTML output for the purposes of the comparison.</p>",
 					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html</p>",
 					"cweid": "89",
 					"wascid": "19",
-					"sourceid": "8489"
+					"sourceid": "10379"
 				},
 				{
 					"pluginid": "43",
@@ -197,44 +367,44 @@
 					"desc": "<p>The Path Traversal attack technique allows an attacker access to files, directories, and commands that potentially reside outside the web document root directory. An attacker may manipulate a URL in such a way that the web site will execute or reveal the contents of arbitrary files anywhere on the web server. Any device that exposes an HTTP-based interface is potentially vulnerable to Path Traversal.</p><p></p><p>Most web sites restrict user access to a specific portion of the file-system, typically called the \"web document root\" or \"CGI root\" directory. These directories contain the files intended for user access and the executable necessary to drive web application functionality. To access files or execute commands anywhere on the file-system, Path Traversal attacks will utilize the ability of special-characters sequences.</p><p></p><p>The most basic Path Traversal attack uses the \"../\" special-character sequence to alter the resource location requested in the URL. Although most popular web servers will prevent this technique from escaping the web document root, alternate encodings of the \"../\" sequence may help bypass the security filters. These method variations include valid and invalid Unicode-encoding (\"..%u2216\" or \"..%c0%af\") of the forward slash character, backslash characters (\"..\\\") on Windows-based servers, URL encoded characters \"%2e%2e%2f\"), and double URL encoding (\"..%255c\") of the backslash character.</p><p></p><p>Even if the web server properly restricts Path Traversal attempts in the URL path, a web application itself may still be vulnerable due to improper handling of user-supplied input. This is a common problem of web applications that use template mechanisms or load static text from files. In variations of the attack, the original URL parameter value is substituted with the file name of one of the web application's dynamic scripts. Consequently, the results can reveal source code because the file is interpreted as text instead of an executable script. These techniques often employ additional special characters such as the dot (\".\") to reveal the listing of the current working directory, or \"%00\" NULL characters in order to bypass rudimentary file extension checks.</p>",
 					"instances":[ 
 						{
-							"id": "541",
+							"id": "604",
 							"uri": "http://localhost:3007/apis/dashboard.grafana.app/v0alpha1/namespaces/default/search?facet=tags&facetLimit=1000&query=*&limit=1",
 							"nodeName": "http:\/\/localhost:3007\/apis\/dashboard.grafana.app\/v0alpha1\/namespaces\/default\/search (facet,facetLimit,limit,query)",
 							"method": "GET",
 							"param": "facet",
 							"attack": "apis/dashboard.grafana.app/v0alpha1/namespaces/default/search",
 							"evidence": "",
-							"otherinfo": "The output for the source code filename [apis/dashboard.grafana.app/v0alpha1/namespaces/default/search] differs sufficiently from that of the random parameter [deaseeiwoujhaamzazjagfnrghbhrjfmfnpcne], at [74%], compared to a threshold of [75%]"
+							"otherinfo": "The output for the source code filename [apis/dashboard.grafana.app/v0alpha1/namespaces/default/search] differs sufficiently from that of the random parameter [prpabhjepzsnnmcbnhlydqgjsapfyczbbvkzqk], at [71%], compared to a threshold of [75%]"
 						},
 						{
-							"id": "542",
-							"uri": "http://localhost:3007/explore?schemaVersion=1&panes=%7B%22cp6%22:%7B%22datasource%22:%22grafana%22,%22queries%22:%5B%7B%22queryType%22:%22randomWalk%22,%22refId%22:%22A%22,%22datasource%22:%7B%22type%22:%22datasource%22,%22uid%22:%22grafana%22%7D%7D%5D,%22range%22:%7B%22from%22:%22now-1h%22,%22to%22:%22now%22%7D,%22compact%22:false%7D%7D&forceLogin=true",
+							"id": "605",
+							"uri": "http://localhost:3007/explore?schemaVersion=1&panes=%7B%228c4%22:%7B%22datasource%22:%22grafana%22,%22queries%22:%5B%7B%22queryType%22:%22randomWalk%22,%22refId%22:%22A%22,%22datasource%22:%7B%22type%22:%22datasource%22,%22uid%22:%22grafana%22%7D%7D%5D,%22range%22:%7B%22from%22:%22now-1h%22,%22to%22:%22now%22%7D,%22compact%22:false%7D%7D&forceLogin=true",
 							"nodeName": "http:\/\/localhost:3007\/explore (forceLogin,panes,schemaVersion)",
 							"method": "GET",
 							"param": "panes",
-							"attack": "../explore",
+							"attack": "/explore",
 							"evidence": "",
-							"otherinfo": "The output for the source code filename [../explore] differs sufficiently from that of the random parameter [deaseeiwoujhaamzazjagfnrghbhrjfmfnpcne], at [75%], compared to a threshold of [75%]"
+							"otherinfo": "The output for the source code filename [/explore] differs sufficiently from that of the random parameter [prpabhjepzsnnmcbnhlydqgjsapfyczbbvkzqk], at [75%], compared to a threshold of [75%]"
 						},
 						{
-							"id": "543",
+							"id": "606",
 							"uri": "http://localhost:3007/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary (id)",
 							"method": "GET",
 							"param": "id",
 							"attack": "soak-canary",
 							"evidence": "",
-							"otherinfo": "The output for the source code filename [soak-canary] differs sufficiently from that of the random parameter [deaseeiwoujhaamzazjagfnrghbhrjfmfnpcne], at [74%], compared to a threshold of [75%]"
+							"otherinfo": "The output for the source code filename [soak-canary] differs sufficiently from that of the random parameter [prpabhjepzsnnmcbnhlydqgjsapfyczbbvkzqk], at [75%], compared to a threshold of [75%]"
 						}
 					],
 					"count": "3",
 					"systemic": false,
 					"solution": "<p>Assume all input is malicious. Use an \"accept known good\" input validation strategy, i.e., use an allow list of acceptable inputs that strictly conform to specifications. Reject any input that does not strictly conform to specifications, or transform it into something that does. Do not rely exclusively on looking for malicious or malformed inputs (i.e., do not rely on a deny list). However, deny lists can be useful for detecting potential attacks or determining which inputs are so malformed that they should be rejected outright.</p><p></p><p>When performing input validation, consider all potentially relevant properties, including length, type of input, the full range of acceptable values, missing or extra inputs, syntax, consistency across related fields, and conformance to business rules. As an example of business rule logic, \"boat\" may be syntactically valid because it only contains alphanumeric characters, but it is not valid if you are expecting colors such as \"red\" or \"blue.\"</p><p></p><p>For filenames, use stringent allow lists that limit the character set to be used. If feasible, only allow a single \".\" character in the filename to avoid weaknesses, and exclude directory separators such as \"/\". Use an allow list of allowable file extensions.</p><p></p><p>Warning: if you attempt to cleanse your data, then do so that the end result is not in the form that can be dangerous. A sanitizing mechanism can remove characters such as '.' and ';' which may be required for some exploits. An attacker can try to fool the sanitizing mechanism into \"cleaning\" data into a dangerous form. Suppose the attacker injects a '.' inside a filename (e.g. \"sensi.tiveFile\") and the sanitizing mechanism removes the character resulting in the valid filename, \"sensitiveFile\". If the input data are now assumed to be safe, then the file may be compromised. </p><p></p><p>Inputs should be decoded and canonicalized to the application's current internal representation before being validated. Make sure that your application does not decode the same input twice. Such errors could be used to bypass allow list schemes by introducing dangerous inputs after they have been checked.</p><p></p><p>Use a built-in path canonicalization function (such as realpath() in C) that produces the canonical version of the pathname, which effectively removes \"..\" sequences and symbolic links.</p><p></p><p>Run your code using the lowest privileges that are required to accomplish the necessary tasks. If possible, create isolated accounts with limited privileges that are only used for a single task. That way, a successful attack will not immediately give the attacker access to the rest of the software or its environment. For example, database applications rarely need to run as the database administrator, especially in day-to-day operations.</p><p></p><p>When the set of acceptable objects, such as filenames or URLs, is limited or known, create a mapping from a set of fixed input values (such as numeric IDs) to the actual filenames or URLs, and reject all other inputs.</p><p></p><p>Run your code in a \"jail\" or similar sandbox environment that enforces strict boundaries between the process and the operating system. This may effectively restrict which files can be accessed in a particular directory or which commands can be executed by your software.</p><p></p><p>OS-level examples include the Unix chroot jail, AppArmor, and SELinux. In general, managed code may provide some protection. For example, java.io.FilePermission in the Java SecurityManager allows you to specify restrictions on file operations.</p><p></p><p>This may not be a feasible solution, and it only limits the impact to the operating system; the rest of your application may still be subject to compromise.</p><p></p>",
-					"otherinfo": "<p>The output for the source code filename [apis/dashboard.grafana.app/v0alpha1/namespaces/default/search] differs sufficiently from that of the random parameter [deaseeiwoujhaamzazjagfnrghbhrjfmfnpcne], at [74%], compared to a threshold of [75%]</p>",
+					"otherinfo": "<p>The output for the source code filename [apis/dashboard.grafana.app/v0alpha1/namespaces/default/search] differs sufficiently from that of the random parameter [prpabhjepzsnnmcbnhlydqgjsapfyczbbvkzqk], at [71%], compared to a threshold of [75%]</p>",
 					"reference": "<p>https://community.owasp.org/attacks/Path_Traversal</p><p>https://cwe.mitre.org/data/definitions/22.html</p>",
 					"cweid": "541",
 					"wascid": "33",
-					"sourceid": "31131"
+					"sourceid": "38682"
 				},
 				{
 					"pluginid": "10095",
@@ -247,7 +417,7 @@
 					"desc": "<p>A backup of the file was disclosed by the web server.</p>",
 					"instances":[ 
 						{
-							"id": "555",
+							"id": "618",
 							"uri": "http://localhost:3007/soak-canary%20-%20Copy",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary - Copy",
 							"method": "GET",
@@ -257,7 +427,7 @@
 							"otherinfo": "A backup of [http://localhost:3007/soak-canary?id=1] is available at [http://localhost:3007/soak-canary%20-%20Copy]"
 						},
 						{
-							"id": "556",
+							"id": "619",
 							"uri": "http://localhost:3007/soak-canary%20-%20Copy%20(2)",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary - Copy (2)",
 							"method": "GET",
@@ -267,7 +437,7 @@
 							"otherinfo": "A backup of [http://localhost:3007/soak-canary?id=1] is available at [http://localhost:3007/soak-canary%20-%20Copy%20(2)]"
 						},
 						{
-							"id": "557",
+							"id": "620",
 							"uri": "http://localhost:3007/soak-canary%20-%20Copy%20(3)",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary - Copy (3)",
 							"method": "GET",
@@ -277,7 +447,7 @@
 							"otherinfo": "A backup of [http://localhost:3007/soak-canary?id=1] is available at [http://localhost:3007/soak-canary%20-%20Copy%20(3)]"
 						},
 						{
-							"id": "546",
+							"id": "609",
 							"uri": "http://localhost:3007/soak-canary.bac",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary.bac",
 							"method": "GET",
@@ -287,7 +457,7 @@
 							"otherinfo": "A backup of [http://localhost:3007/soak-canary?id=1] is available at [http://localhost:3007/soak-canary.bac]"
 						},
 						{
-							"id": "545",
+							"id": "608",
 							"uri": "http://localhost:3007/soak-canary.backup",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary.backup",
 							"method": "GET",
@@ -297,7 +467,7 @@
 							"otherinfo": "A backup of [http://localhost:3007/soak-canary?id=1] is available at [http://localhost:3007/soak-canary.backup]"
 						},
 						{
-							"id": "544",
+							"id": "607",
 							"uri": "http://localhost:3007/soak-canary.bak",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary.bak",
 							"method": "GET",
@@ -307,7 +477,7 @@
 							"otherinfo": "A backup of [http://localhost:3007/soak-canary?id=1] is available at [http://localhost:3007/soak-canary.bak]"
 						},
 						{
-							"id": "549",
+							"id": "612",
 							"uri": "http://localhost:3007/soak-canary.jar",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary.jar",
 							"method": "GET",
@@ -317,7 +487,7 @@
 							"otherinfo": "A backup of [http://localhost:3007/soak-canary?id=1] is available at [http://localhost:3007/soak-canary.jar]"
 						},
 						{
-							"id": "550",
+							"id": "613",
 							"uri": "http://localhost:3007/soak-canary.log",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary.log",
 							"method": "GET",
@@ -327,7 +497,7 @@
 							"otherinfo": "A backup of [http://localhost:3007/soak-canary?id=1] is available at [http://localhost:3007/soak-canary.log]"
 						},
 						{
-							"id": "553",
+							"id": "616",
 							"uri": "http://localhost:3007/soak-canary.old",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary.old",
 							"method": "GET",
@@ -337,7 +507,7 @@
 							"otherinfo": "A backup of [http://localhost:3007/soak-canary?id=1] is available at [http://localhost:3007/soak-canary.old]"
 						},
 						{
-							"id": "551",
+							"id": "614",
 							"uri": "http://localhost:3007/soak-canary.swp",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary.swp",
 							"method": "GET",
@@ -347,7 +517,7 @@
 							"otherinfo": "A backup of [http://localhost:3007/soak-canary?id=1] is available at [http://localhost:3007/soak-canary.swp]"
 						},
 						{
-							"id": "548",
+							"id": "611",
 							"uri": "http://localhost:3007/soak-canary.tar",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary.tar",
 							"method": "GET",
@@ -357,7 +527,7 @@
 							"otherinfo": "A backup of [http://localhost:3007/soak-canary?id=1] is available at [http://localhost:3007/soak-canary.tar]"
 						},
 						{
-							"id": "547",
+							"id": "610",
 							"uri": "http://localhost:3007/soak-canary.zip",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary.zip",
 							"method": "GET",
@@ -367,7 +537,7 @@
 							"otherinfo": "A backup of [http://localhost:3007/soak-canary?id=1] is available at [http://localhost:3007/soak-canary.zip]"
 						},
 						{
-							"id": "554",
+							"id": "617",
 							"uri": "http://localhost:3007/soak-canary.~bk",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary.~bk",
 							"method": "GET",
@@ -377,7 +547,7 @@
 							"otherinfo": "A backup of [http://localhost:3007/soak-canary?id=1] is available at [http://localhost:3007/soak-canary.~bk]"
 						},
 						{
-							"id": "558",
+							"id": "621",
 							"uri": "http://localhost:3007/soak-canarybackup",
 							"nodeName": "http:\/\/localhost:3007\/soak-canarybackup",
 							"method": "GET",
@@ -387,7 +557,7 @@
 							"otherinfo": "A backup of [http://localhost:3007/soak-canary?id=1] is available at [http://localhost:3007/soak-canarybackup]"
 						},
 						{
-							"id": "552",
+							"id": "615",
 							"uri": "http://localhost:3007/soak-canary~",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary~",
 							"method": "GET",
@@ -404,7 +574,7 @@
 					"reference": "<p>https://cwe.mitre.org/data/definitions/530.html</p><p>https://wstg.owasp.org/v4.1/4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/04-Review_Old_Backup_and_Unreferenced_Files_for_Sensitive_Information/</p>",
 					"cweid": "530",
 					"wascid": "34",
-					"sourceid": "50183"
+					"sourceid": "61040"
 				},
 				{
 					"pluginid": "40038",
@@ -417,7 +587,7 @@
 					"desc": "<p>Bypassing 403 endpoints may be possible, the scan rule sent a payload that caused the response to be accessible (status code 200).</p>",
 					"instances":[ 
 						{
-							"id": "563",
+							"id": "626",
 							"uri": "http://localhost:3007/",
 							"nodeName": "http:\/\/localhost:3007\/",
 							"method": "GET",
@@ -427,7 +597,7 @@
 							"otherinfo": "http://localhost:3007/apis/preferences.grafana.app/v1/namespaces"
 						},
 						{
-							"id": "564",
+							"id": "628",
 							"uri": "http://localhost:3007/",
 							"nodeName": "http:\/\/localhost:3007\/",
 							"method": "GET",
@@ -437,7 +607,7 @@
 							"otherinfo": "http://localhost:3007/apis/preferences.grafana.app/v1/namespaces/default"
 						},
 						{
-							"id": "565",
+							"id": "629",
 							"uri": "http://localhost:3007/",
 							"nodeName": "http:\/\/localhost:3007\/",
 							"method": "GET",
@@ -447,7 +617,7 @@
 							"otherinfo": "http://localhost:3007/apis/provisioning.grafana.app/v0alpha1/namespaces"
 						},
 						{
-							"id": "566",
+							"id": "627",
 							"uri": "http://localhost:3007/",
 							"nodeName": "http:\/\/localhost:3007\/",
 							"method": "GET",
@@ -464,7 +634,7 @@
 					"reference": "<p>https://www.acunetix.com/blog/articles/a-fresh-look-on-reverse-proxy-related-attacks/</p><p>https://i.blackhat.com/us-18/Wed-August-8/us-18-Orange-Tsai-Breaking-Parser-Logic-Take-Your-Path-Normalization-Off-And-Pop-0days-Out-2.pdf</p><p>https://seclists.org/fulldisclosure/2011/Oct/273</p>",
 					"cweid": "348",
 					"wascid": "0",
-					"sourceid": "54174"
+					"sourceid": "65690"
 				},
 				{
 					"pluginid": "10038",
@@ -477,7 +647,7 @@
 					"desc": "<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks, including Cross Site Scripting (XSS) and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page \u2014 covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>",
 					"instances":[ 
 						{
-							"id": "23",
+							"id": "24",
 							"uri": "http://localhost:3007",
 							"nodeName": "http:\/\/localhost:3007",
 							"method": "GET",
@@ -497,7 +667,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "119",
+							"id": "100",
 							"uri": "http://localhost:3007/login?redirectTo=%2F%3F",
 							"nodeName": "http:\/\/localhost:3007\/login (redirectTo)",
 							"method": "GET",
@@ -507,7 +677,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "10",
+							"id": "8",
 							"uri": "http://localhost:3007/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3007\/sitemap.xml",
 							"method": "GET",
@@ -517,7 +687,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "16",
+							"id": "13",
 							"uri": "http://localhost:3007/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary (id)",
 							"method": "GET",
@@ -547,42 +717,42 @@
 					"desc": "<p>An integer overflow condition exists when an integer used in a compiled program extends beyond the range limits and has not been properly checked from the input stream.</p>",
 					"instances":[ 
 						{
-							"id": "562",
+							"id": "625",
 							"uri": "http://localhost:3007/apis/dashboard.grafana.app/v0alpha1/namespaces/default/search?facet=tags&facetLimit=1000&query=*&limit=1",
 							"nodeName": "http:\/\/localhost:3007\/apis\/dashboard.grafana.app\/v0alpha1\/namespaces\/default\/search (facet,facetLimit,limit,query)",
 							"method": "GET",
 							"param": "limit",
-							"attack": "29725459200218386387094224526911247259186817",
+							"attack": "16859324143918979007804530530574064515412621",
 							"evidence": "HTTP/1.1 500 Internal Server Error",
 							"otherinfo": "Potential Integer Overflow. Status code changed on the input of a long string of random integers."
 						},
 						{
-							"id": "560",
-							"uri": "http://localhost:3007/apis/dashboard.grafana.app/v0alpha1/namespaces/default/search?query=*&limit=50&folder=general&type=dashboard",
+							"id": "623",
+							"uri": "http://localhost:3007/apis/dashboard.grafana.app/v0alpha1/namespaces/default/search?query=*&limit=50&folder=general&type=folder",
 							"nodeName": "http:\/\/localhost:3007\/apis\/dashboard.grafana.app\/v0alpha1\/namespaces\/default\/search (folder,limit,query,type)",
 							"method": "GET",
 							"param": "limit",
-							"attack": "29255259711115206246696706898080477043479249",
+							"attack": "58710386038215503694312185655613164734526086",
 							"evidence": "HTTP/1.1 500 Internal Server Error",
 							"otherinfo": "Potential Integer Overflow. Status code changed on the input of a long string of random integers."
 						},
 						{
-							"id": "559",
-							"uri": "http://localhost:3007/apis/dashboard.grafana.app/v0alpha1/namespaces/default/search?query=All%20alertsAll%20alerts&limit=100&type=dashboard&type=folder",
-							"nodeName": "http:\/\/localhost:3007\/apis\/dashboard.grafana.app\/v0alpha1\/namespaces\/default\/search (limit,query,type,type)",
+							"id": "624",
+							"uri": "http://localhost:3007/apis/dashboard.grafana.app/v0alpha1/namespaces/default/search?query=New%20dashboard&limit=50&folder=general&type=dashboard&type=folder",
+							"nodeName": "http:\/\/localhost:3007\/apis\/dashboard.grafana.app\/v0alpha1\/namespaces\/default\/search (folder,limit,query,type,type)",
 							"method": "GET",
 							"param": "limit",
-							"attack": "87333080543393043809871625042863600682628789",
+							"attack": "90326232621231173201520062845961086343510365",
 							"evidence": "HTTP/1.1 500 Internal Server Error",
 							"otherinfo": "Potential Integer Overflow. Status code changed on the input of a long string of random integers."
 						},
 						{
-							"id": "561",
+							"id": "622",
 							"uri": "http://localhost:3007/apis/dashboard.grafana.app/v0alpha1/namespaces/default/search?type=folder&limit=100000",
 							"nodeName": "http:\/\/localhost:3007\/apis\/dashboard.grafana.app\/v0alpha1\/namespaces\/default\/search (limit,type)",
 							"method": "GET",
 							"param": "limit",
-							"attack": "54601753831942711671289032575154147991667018",
+							"attack": "58039597385089118965656925162781563901907080",
 							"evidence": "HTTP/1.1 500 Internal Server Error",
 							"otherinfo": "Potential Integer Overflow. Status code changed on the input of a long string of random integers."
 						}
@@ -594,7 +764,7 @@
 					"reference": "<p>https://en.wikipedia.org/wiki/Integer_overflow</p><p>https://cwe.mitre.org/data/definitions/190.html</p>",
 					"cweid": "190",
 					"wascid": "3",
-					"sourceid": "50512"
+					"sourceid": "61408"
 				},
 				{
 					"pluginid": "10020",
@@ -607,7 +777,7 @@
 					"desc": "<p>The response does not protect against 'ClickJacking' attacks. It should include either Content-Security-Policy with 'frame-ancestors' directive or X-Frame-Options.</p>",
 					"instances":[ 
 						{
-							"id": "15",
+							"id": "12",
 							"uri": "http://localhost:3007/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary (id)",
 							"method": "GET",
@@ -624,7 +794,7 @@
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options</p>",
 					"cweid": "1021",
 					"wascid": "15",
-					"sourceid": "21"
+					"sourceid": "14"
 				},
 				{
 					"pluginid": "90004",
@@ -647,7 +817,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "21",
+							"id": "18",
 							"uri": "http://localhost:3007/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary (id)",
 							"method": "GET",
@@ -687,7 +857,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "22",
+							"id": "19",
 							"uri": "http://localhost:3007/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary (id)",
 							"method": "GET",
@@ -727,9 +897,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "27",
-							"uri": "http://localhost:3007/public/build/grafana.dark.453fbc8c19310720.css",
-							"nodeName": "http:\/\/localhost:3007\/public\/build\/grafana.dark.453fbc8c19310720.css",
+							"id": "22",
+							"uri": "http://localhost:3007/public/build/img/fav32.png",
+							"nodeName": "http:\/\/localhost:3007\/public\/build\/img\/fav32.png",
 							"method": "GET",
 							"param": "Cross-Origin-Resource-Policy",
 							"attack": "",
@@ -737,9 +907,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "14",
-							"uri": "http://localhost:3007/public/build/img/fav32.png",
-							"nodeName": "http:\/\/localhost:3007\/public\/build\/img\/fav32.png",
+							"id": "27",
+							"uri": "http://localhost:3007/public/img/grafana_mask_icon.svg",
+							"nodeName": "http:\/\/localhost:3007\/public\/img\/grafana_mask_icon.svg",
 							"method": "GET",
 							"param": "Cross-Origin-Resource-Policy",
 							"attack": "",
@@ -757,7 +927,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "20",
+							"id": "17",
 							"uri": "http://localhost:3007/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary (id)",
 							"method": "GET",
@@ -787,7 +957,7 @@
 					"desc": "<p>Permissions Policy Header is an added layer of security that helps to restrict from unauthorized access or usage of browser/client features by web resources. This policy ensures the user privacy by limiting or specifying the features of the browsers can be used by the web resources. Permissions Policy provides a set of standard HTTP headers that allow website owners to limit which features of browsers can be used by the page such as camera, microphone, location, full screen etc.</p>",
 					"instances":[ 
 						{
-							"id": "49",
+							"id": "52",
 							"uri": "http://localhost:3007",
 							"nodeName": "http:\/\/localhost:3007",
 							"method": "GET",
@@ -807,7 +977,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "54",
+							"id": "49",
 							"uri": "http://localhost:3007/public/build/app.e84aae45c282e631.js",
 							"nodeName": "http:\/\/localhost:3007\/public\/build\/app.e84aae45c282e631.js",
 							"method": "GET",
@@ -817,7 +987,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "40",
+							"id": "47",
 							"uri": "http://localhost:3007/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3007\/sitemap.xml",
 							"method": "GET",
@@ -827,7 +997,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "19",
+							"id": "16",
 							"uri": "http://localhost:3007/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary (id)",
 							"method": "GET",
@@ -877,7 +1047,7 @@
 							"otherinfo": "1797862683, which evaluates to: 2026-12-21 14:18:03."
 						},
 						{
-							"id": "81",
+							"id": "76",
 							"uri": "http://localhost:3007/public/plugins/grafana-assistantonboarding-app/module.js?_cache=2.1.21",
 							"nodeName": "http:\/\/localhost:3007\/public\/plugins\/grafana-assistantonboarding-app\/module.js (_cache)",
 							"method": "GET",
@@ -887,7 +1057,7 @@
 							"otherinfo": "1540483477, which evaluates to: 2018-10-25 16:04:37."
 						},
 						{
-							"id": "38",
+							"id": "43",
 							"uri": "http://localhost:3007/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3007\/sitemap.xml",
 							"method": "GET",
@@ -917,16 +1087,6 @@
 					"desc": "<p>The Anti-MIME-Sniffing header X-Content-Type-Options was not set to 'nosniff'. This allows older versions of Internet Explorer and Chrome to perform MIME-sniffing on the response body, potentially causing the response body to be interpreted and displayed as a content type other than the declared content type. Current (early 2014) and legacy versions of Firefox will use the declared content type (if one is set), rather than performing MIME-sniffing.</p>",
 					"instances":[ 
 						{
-							"id": "25",
-							"uri": "http://localhost:3007/public/build/grafana.dark.453fbc8c19310720.css",
-							"nodeName": "http:\/\/localhost:3007\/public\/build\/grafana.dark.453fbc8c19310720.css",
-							"method": "GET",
-							"param": "x-content-type-options",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
-						},
-						{
 							"id": "28",
 							"uri": "http://localhost:3007/public/build/img/apple-touch-icon.png",
 							"nodeName": "http:\/\/localhost:3007\/public\/build\/img\/apple-touch-icon.png",
@@ -937,7 +1097,7 @@
 							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
 						},
 						{
-							"id": "12",
+							"id": "20",
 							"uri": "http://localhost:3007/public/build/img/fav32.png",
 							"nodeName": "http:\/\/localhost:3007\/public\/build\/img\/fav32.png",
 							"method": "GET",
@@ -947,7 +1107,17 @@
 							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
 						},
 						{
-							"id": "8",
+							"id": "25",
+							"uri": "http://localhost:3007/public/img/grafana_mask_icon.svg",
+							"nodeName": "http:\/\/localhost:3007\/public\/img\/grafana_mask_icon.svg",
+							"method": "GET",
+							"param": "x-content-type-options",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
+						},
+						{
+							"id": "9",
 							"uri": "http://localhost:3007/robots.txt",
 							"nodeName": "http:\/\/localhost:3007\/robots.txt",
 							"method": "GET",
@@ -957,7 +1127,7 @@
 							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
 						},
 						{
-							"id": "17",
+							"id": "14",
 							"uri": "http://localhost:3007/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary (id)",
 							"method": "GET",
@@ -974,7 +1144,37 @@
 					"reference": "<p>https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</p><p>https://community.owasp.org/Security_Headers</p>",
 					"cweid": "693",
 					"wascid": "15",
-					"sourceid": "22"
+					"sourceid": "24"
+				},
+				{
+					"pluginid": "10111",
+					"alertRef": "10111",
+					"alert": "Authentication Request Identified",
+					"name": "Authentication Request Identified",
+					"riskcode": "0",
+					"confidence": "3",
+					"riskdesc": "Informational (High)",
+					"desc": "<p>The given request has been identified as an authentication request. The 'Other Info' field contains a set of key=value lines which identify any relevant fields. If the request is in a context which has an Authentication Method set to \"Auto-Detect\" then this rule will change the authentication to match the request identified.</p>",
+					"instances":[ 
+						{
+							"id": "139",
+							"uri": "http://localhost:3007/login",
+							"nodeName": "http:\/\/localhost:3007\/login ()({user,password})",
+							"method": "POST",
+							"param": "user",
+							"attack": "",
+							"evidence": "password",
+							"otherinfo": "userParam=user\nuserValue=ZAP\npasswordParam=password\nreferer=http://localhost:3007/login"
+						}
+					],
+					"count": "1",
+					"systemic": false,
+					"solution": "<p>This is an informational alert rather than a vulnerability and so there is nothing to fix.</p>",
+					"otherinfo": "<p>userParam=user</p><p>userValue=ZAP</p><p>passwordParam=password</p><p>referer=http://localhost:3007/login</p>",
+					"reference": "<p>https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/</p>",
+					"cweid": "-1",
+					"wascid": "-1",
+					"sourceid": "1433"
 				},
 				{
 					"pluginid": "120000",
@@ -987,7 +1187,7 @@
 					"desc": "<p>Information was stored in browser localStorage.</p><p>This is not unusual or necessarily unsafe - this informational alert has been raised to help you get a better understanding of what this app is doing. For more details see the Client tabs - this information was set directly in the browser and will therefore not necessarily appear in this form in any HTTP(S) messages.</p>",
 					"instances":[ 
 						{
-							"id": "74",
+							"id": "75",
 							"uri": "http://localhost:3007/",
 							"nodeName": "http:\/\/localhost:3007\/",
 							"method": "GET",
@@ -997,7 +1197,27 @@
 							"otherinfo": "The following data (key=value) was set: grafana-page-history:0:history={\"clearedAt\":0,\"entries\":[]}\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "79",
+							"id": "142",
+							"uri": "http://localhost:3007/",
+							"nodeName": "http:\/\/localhost:3007\/",
+							"method": "GET",
+							"param": "grafana.dashboard.editor.ui.optionGroup[conditional-rendering-options]",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The following data (key=value) was set: grafana.dashboard.editor.ui.optionGroup[conditional-rendering-options]={\"isExpanded\":true}\nNote that this alert will only be raised once for each URL + key."
+						},
+						{
+							"id": "143",
+							"uri": "http://localhost:3007/",
+							"nodeName": "http:\/\/localhost:3007\/",
+							"method": "GET",
+							"param": "grafana.dashboard.editor.ui.optionGroup[repeat-options]",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The following data (key=value) was set: grafana.dashboard.editor.ui.optionGroup[repeat-options]={\"isExpanded\":false}\nNote that this alert will only be raised once for each URL + key."
+						},
+						{
+							"id": "82",
 							"uri": "http://localhost:3007/",
 							"nodeName": "http:\/\/localhost:3007\/",
 							"method": "GET",
@@ -1007,7 +1227,7 @@
 							"otherinfo": "The following data (key=value) was set: grafana.home.alertsIncidents.tab=firing-alerts\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "138",
+							"id": "132",
 							"uri": "http://localhost:3007/",
 							"nodeName": "http:\/\/localhost:3007\/",
 							"method": "GET",
@@ -1017,7 +1237,7 @@
 							"otherinfo": "The following data (key=value) was set: grafana.home.recentActivity.filter=all\nThe value can be base64 decoded: grafana.home.recentActivity.filter=jY\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "80",
+							"id": "83",
 							"uri": "http://localhost:3007/",
 							"nodeName": "http:\/\/localhost:3007\/",
 							"method": "GET",
@@ -1027,7 +1247,7 @@
 							"otherinfo": "The following data (key=value) was set: grafana.navigation.docked=false\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "57",
+							"id": "59",
 							"uri": "http://localhost:3007/",
 							"nodeName": "http:\/\/localhost:3007\/",
 							"method": "GET",
@@ -1037,7 +1257,7 @@
 							"otherinfo": "The following data (key=value) was set: grafana.navigation.extensionSidebarFloatingWidth=480\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "58",
+							"id": "61",
 							"uri": "http://localhost:3007/",
 							"nodeName": "http:\/\/localhost:3007\/",
 							"method": "GET",
@@ -1047,7 +1267,7 @@
 							"otherinfo": "The following data (key=value) was set: grafana.navigation.extensionSidebarHeight=320\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "56",
+							"id": "60",
 							"uri": "http://localhost:3007/",
 							"nodeName": "http:\/\/localhost:3007\/",
 							"method": "GET",
@@ -1057,7 +1277,7 @@
 							"otherinfo": "The following data (key=value) was set: grafana.navigation.extensionSidebarWidth=460\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "67",
+							"id": "65",
 							"uri": "http://localhost:3007/",
 							"nodeName": "http:\/\/localhost:3007\/",
 							"method": "GET",
@@ -1077,68 +1297,78 @@
 							"otherinfo": "The following data (key=value) was set: grafana.navigation.megamenu.section-order=[]\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "134",
+							"id": "137",
 							"uri": "http://localhost:3007/alerting",
 							"nodeName": "http:\/\/localhost:3007\/alerting",
 							"method": "GET",
 							"param": "grafana-page-history:0:history",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "The following data (key=value) was set: grafana-page-history:0:history={\"clearedAt\":0,\"entries\":[{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22jdn%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387792974,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22l4q%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387753629},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%222kb%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387745355},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22tmm%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387739913},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22ctk%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387728395},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22o7e%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387724269},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%223yb%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387717279},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22gem%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387709658},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22nvz%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387703862,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22lw5%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387696646}]}\nNote that this alert will only be raised once for each URL + key."
+							"otherinfo": "The following data (key=value) was set: grafana-page-history:0:history={\"clearedAt\":1798393019133,\"entries\":[{\"pathname\":\"/alerting/routes\",\"search\":\"\",\"lastVisited\":1798393055698,\"title\":\"Notification configuration\"}]}\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "99",
-							"uri": "http://localhost:3007/drilldown",
-							"nodeName": "http:\/\/localhost:3007\/drilldown",
+							"id": "145",
+							"uri": "http://localhost:3007/alerting/new/alerting",
+							"nodeName": "http:\/\/localhost:3007\/alerting\/new\/alerting",
+							"method": "GET",
+							"param": "notifications",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The following data (key=value) was set: notifications={\"c98de0e3-0fba-4fee-81f8-1f6f8f3d5e87\":{\"id\":\"c98de0e3-0fba-4fee-81f8-1f6f8f3d5e87\",\"severity\":\"error\",\"icon\":\"exclamation-triangle\",\"title\":\"NetworkError when attempting to fetch resource.\",\"text\":\"\",\"timestamp\":1798393103406,\"showing\":false}}\nNote that this alert will only be raised once for each URL + key."
+						},
+						{
+							"id": "125",
+							"uri": "http://localhost:3007/connections",
+							"nodeName": "http:\/\/localhost:3007\/connections",
 							"method": "GET",
 							"param": "grafana-page-history:0:history",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "The following data (key=value) was set: grafana-page-history:0:history={\"clearedAt\":0,\"entries\":[{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22k2b%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387679773,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%220lf%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387672933},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22tvp%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387664203,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22csl%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387652386,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22jdn%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387622855,\"title\":\"-- Grafana --\"}]}\nNote that this alert will only be raised once for each URL + key."
+							"otherinfo": "The following data (key=value) was set: grafana-page-history:0:history={\"clearedAt\":0,\"entries\":[{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22uo9%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392953540,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%228c4%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392944091,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22pvd%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392936009},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%227cc%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392932406},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%229f5%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392925948},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22jnu%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392922610},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22g7j%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392915920},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22m9k%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392910158},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22zfo%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392902618},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22hpp%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392897418,\"title\":\"-- Grafana --\"}]}\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "88",
+							"id": "140",
+							"uri": "http://localhost:3007/dashboard/new?from=now-6h&to=now&timezone=browser",
+							"nodeName": "http:\/\/localhost:3007\/dashboard\/new (from,timezone,to)",
+							"method": "GET",
+							"param": "grafana.dashboard.timepicker.history",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The following data (key=value) was set: grafana.dashboard.timepicker.history=[]\nNote that this alert will only be raised once for each URL + key."
+						},
+						{
+							"id": "93",
 							"uri": "http://localhost:3007/explore",
 							"nodeName": "http:\/\/localhost:3007\/explore",
 							"method": "GET",
 							"param": "grafana-page-history:0:history",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "The following data (key=value) was set: grafana-page-history:0:history={\"clearedAt\":0,\"entries\":[{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22az0%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387661071},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22fcf%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387656761,\"title\":\"-- Grafana --\"}]}\nNote that this alert will only be raised once for each URL + key."
+							"otherinfo": "The following data (key=value) was set: grafana-page-history:0:history={\"clearedAt\":0,\"entries\":[{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22kdn%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392878908},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22od3%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392875331,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22uo9%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392827490,\"title\":\"-- Grafana --\"}]}\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "101",
-							"uri": "http://localhost:3007/explore?panes=%7B%22jdn%22:%7B%22datasource%22:%22grafana%22,%22queries%22:%5B%7B%22queryType%22:%22randomWalk%22,%22refId%22:%22A%22,%22datasource%22:%7B%22type%22:%22datasource%22,%22uid%22:%22grafana%22%7D%7D%5D,%22range%22:%7B%22from%22:%22now-1h%22,%22to%22:%22now%22%7D,%22compact%22:false%7D%7D",
+							"id": "107",
+							"uri": "http://localhost:3007/explore?panes=%7B%22uo9%22:%7B%22datasource%22:%22grafana%22,%22queries%22:%5B%7B%22queryType%22:%22randomWalk%22,%22refId%22:%22A%22,%22datasource%22:%7B%22type%22:%22datasource%22,%22uid%22:%22grafana%22%7D%7D%5D,%22range%22:%7B%22from%22:%22now-1h%22,%22to%22:%22now%22%7D,%22compact%22:false%7D%7D",
 							"nodeName": "http:\/\/localhost:3007\/explore (panes)",
 							"method": "GET",
 							"param": "grafana-page-history:0:history",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "The following data (key=value) was set: grafana-page-history:0:history={\"clearedAt\":0,\"entries\":[{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22i6b%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387690356,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%221v3%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387669547,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22az0%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387661071},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22fcf%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387656761,\"title\":\"-- Grafana --\"}]}\nNote that this alert will only be raised once for each URL + key."
+							"otherinfo": "The following data (key=value) was set: grafana-page-history:0:history={\"clearedAt\":0,\"entries\":[{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22zfo%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392902618},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22hpp%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392897418,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%226qy%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392891161,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22kdn%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392878908},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22od3%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392875331,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22uo9%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392827490,\"title\":\"-- Grafana --\"}]}\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
 							"id": "127",
-							"uri": "http://localhost:3007/explore?schemaVersion=1&panes=%7B%22jdn%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D",
+							"uri": "http://localhost:3007/explore?schemaVersion=1&panes=%7B%22uo9%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D",
 							"nodeName": "http:\/\/localhost:3007\/explore (panes,schemaVersion)",
 							"method": "GET",
 							"param": "grafana-page-history:0:history",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "The following data (key=value) was set: grafana-page-history:0:history={\"clearedAt\":0,\"entries\":[{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22l4q%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387753629},{\"pathname\":\"/explore\",\"search\":\"?panes=%7B%22jdn%22:%7B%22datasource%22:%22grafana%22,%22queries%22:%5B%7B%22queryType%22:%22randomWalk%22,%22refId%22:%22A%22,%22datasource%22:%7B%22type%22:%22datasource%22,%22uid%22:%22grafana%22%7D%7D%5D,%22range%22:%7B%22from%22:%22now-1h%22,%22to%22:%22now%22%7D,%22compact%22:false%7D%7D\",\"lastVisited\":1798387752149,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%222kb%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387745355},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22tmm%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387739913},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22ctk%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387728395},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22o7e%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387724269},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%223yb%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387717279},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22gem%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387709658},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22nvz%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387703862,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22lw5%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387696646}]}\nNote that this alert will only be raised once for each URL + key."
+							"otherinfo": "The following data (key=value) was set: grafana-page-history:0:history={\"clearedAt\":0,\"entries\":[{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22uo9%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392950852,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22vs1%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392937864},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22ju9%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392934451},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22eb7%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392930676},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22vfk%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392927451},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22lrm%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392923822},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22t1g%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392918681},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22dbg%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392912248},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%221o6%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392907158},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22z43%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392901491}]}\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "130",
-							"uri": "http://localhost:3007/explore?schemaVersion=1&panes=%7B%22jdn%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D",
-							"nodeName": "http:\/\/localhost:3007\/explore (panes,schemaVersion)",
-							"method": "GET",
-							"param": "grafana.explore.contentOutline.expanded",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": "The following data (key=value) was set: grafana.explore.contentOutline.expanded=false\nNote that this alert will only be raised once for each URL + key."
-						},
-						{
-							"id": "133",
-							"uri": "http://localhost:3007/explore?schemaVersion=1&panes=%7B%22jdn%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D",
+							"id": "128",
+							"uri": "http://localhost:3007/explore?schemaVersion=1&panes=%7B%22uo9%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D",
 							"nodeName": "http:\/\/localhost:3007\/explore (panes,schemaVersion)",
 							"method": "GET",
 							"param": "notifications",
@@ -1147,24 +1377,24 @@
 							"otherinfo": "The following data (key=value) was set: notifications={}\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "87",
-							"uri": "http://localhost:3007/login?redirectTo=%2Fexplore%3FschemaVersion%3D1%26panes%3D%257B%2522csl%2522%3A%257B%2522datasource%2522%3A%2522grafana%2522%2C%2522queries%2522%3A%255B%257B%2522queryType%2522%3A%2522randomWalk%2522%2C%2522refId%2522%3A%2522A%2522%2C%2522datasource%2522%3A%257B%2522type%2522%3A%2522datasource%2522%2C%2522uid%2522%3A%2522grafana%2522%257D%257D%255D%2C%2522range%2522%3A%257B%2522from%2522%3A%2522now-1h%2522%2C%2522to%2522%3A%2522now%2522%257D%2C%2522compact%2522%3Afalse%257D%257D",
+							"id": "92",
+							"uri": "http://localhost:3007/login?redirectTo=%2Fexplore%3FschemaVersion%3D1%26panes%3D%257B%2522z2z%2522%3A%257B%2522datasource%2522%3A%2522grafana%2522%2C%2522queries%2522%3A%255B%257B%2522queryType%2522%3A%2522randomWalk%2522%2C%2522refId%2522%3A%2522A%2522%2C%2522datasource%2522%3A%257B%2522type%2522%3A%2522datasource%2522%2C%2522uid%2522%3A%2522grafana%2522%257D%257D%255D%2C%2522range%2522%3A%257B%2522from%2522%3A%2522now-1h%2522%2C%2522to%2522%3A%2522now%2522%257D%2C%2522compact%2522%3Afalse%257D%257D",
 							"nodeName": "http:\/\/localhost:3007\/login (redirectTo)",
 							"method": "GET",
 							"param": "grafana-page-history:0:history",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "The following data (key=value) was set: grafana-page-history:0:history={\"clearedAt\":0,\"entries\":[{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22csl%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387652386,\"title\":\"-- Grafana --\"},{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22jdn%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798387622855,\"title\":\"-- Grafana --\"}]}\nNote that this alert will only be raised once for each URL + key."
+							"otherinfo": "The following data (key=value) was set: grafana-page-history:0:history={\"clearedAt\":0,\"entries\":[{\"pathname\":\"/explore\",\"search\":\"?schemaVersion=1&panes=%7B%22z2z%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D\",\"lastVisited\":1798392870248,\"title\":\"-- Grafana --\"}]}\nNote that this alert will only be raised once for each URL + key."
 						}
 					],
-					"count": "17",
+					"count": "20",
 					"systemic": false,
 					"solution": "<p>This is an informational alert and no action is necessary. </p>",
 					"otherinfo": "<p>The following data (key=value) was set: grafana-page-history:0:history={\"clearedAt\":0,\"entries\":[]}</p><p>Note that this alert will only be raised once for each URL + key.</p>",
 					"reference": "",
 					"cweid": "359",
 					"wascid": "13",
-					"sourceid": "286"
+					"sourceid": "441"
 				},
 				{
 					"pluginid": "120000",
@@ -1177,7 +1407,7 @@
 					"desc": "<p>Information was stored in browser sessionStorage.</p><p>This is not unusual or necessarily unsafe - this informational alert has been raised to help you get a better understanding of what this app is doing. For more details see the Client tabs - this information was set directly in the browser and will therefore not necessarily appear in this form in any HTTP(S) messages.</p>",
 					"instances":[ 
 						{
-							"id": "76",
+							"id": "81",
 							"uri": "http://localhost:3007/",
 							"nodeName": "http:\/\/localhost:3007\/",
 							"method": "GET",
@@ -1187,7 +1417,7 @@
 							"otherinfo": "The following data (key=value) was set: redirectTo=%2F\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "86",
+							"id": "131",
 							"uri": "http://localhost:3007/a/grafana-assistant-app",
 							"nodeName": "http:\/\/localhost:3007\/a\/grafana-assistant-app",
 							"method": "GET",
@@ -1197,7 +1427,7 @@
 							"otherinfo": "The following data (key=value) was set: redirectTo=%2Fa%2Fgrafana-assistant-app\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "141",
+							"id": "135",
 							"uri": "http://localhost:3007/admin",
 							"nodeName": "http:\/\/localhost:3007\/admin",
 							"method": "GET",
@@ -1207,7 +1437,7 @@
 							"otherinfo": "The following data (key=value) was set: redirectTo=%2Fadmin\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "135",
+							"id": "136",
 							"uri": "http://localhost:3007/alerting",
 							"nodeName": "http:\/\/localhost:3007\/alerting",
 							"method": "GET",
@@ -1217,7 +1447,17 @@
 							"otherinfo": "The following data (key=value) was set: redirectTo=%2Falerting\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "140",
+							"id": "144",
+							"uri": "http://localhost:3007/alerting/new/alerting",
+							"nodeName": "http:\/\/localhost:3007\/alerting\/new\/alerting",
+							"method": "GET",
+							"param": "redirectTo",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The following data (key=value) was set: redirectTo=%2Falerting%2Fnew%2Falerting\nNote that this alert will only be raised once for each URL + key."
+						},
+						{
+							"id": "123",
 							"uri": "http://localhost:3007/connections",
 							"nodeName": "http:\/\/localhost:3007\/connections",
 							"method": "GET",
@@ -1227,7 +1467,17 @@
 							"otherinfo": "The following data (key=value) was set: redirectTo=%2Fconnections\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "100",
+							"id": "141",
+							"uri": "http://localhost:3007/dashboard/new?from=now-6h&to=now&timezone=browser",
+							"nodeName": "http:\/\/localhost:3007\/dashboard\/new (from,timezone,to)",
+							"method": "GET",
+							"param": "redirectTo",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": "The following data (key=value) was set: redirectTo=%2Fdashboard%2Fnew%3Ffrom%3Dnow-6h%26to%3Dnow%26timezone%3Dbrowser\nNote that this alert will only be raised once for each URL + key."
+						},
+						{
+							"id": "134",
 							"uri": "http://localhost:3007/drilldown",
 							"nodeName": "http:\/\/localhost:3007\/drilldown",
 							"method": "GET",
@@ -1235,26 +1485,16 @@
 							"attack": "",
 							"evidence": "",
 							"otherinfo": "The following data (key=value) was set: redirectTo=%2Fdrilldown\nNote that this alert will only be raised once for each URL + key."
-						},
-						{
-							"id": "128",
-							"uri": "http://localhost:3007/explore?schemaVersion=1&panes=%7B%22cp6%22%3A%7B%22datasource%22%3A%22grafana%22%2C%22queries%22%3A%5B%7B%22queryType%22%3A%22randomWalk%22%2C%22refId%22%3A%22A%22%2C%22datasource%22%3A%7B%22type%22%3A%22datasource%22%2C%22uid%22%3A%22grafana%22%7D%7D%5D%2C%22range%22%3A%7B%22from%22%3A%22now-1h%22%2C%22to%22%3A%22now%22%7D%2C%22compact%22%3Afalse%7D%7D",
-							"nodeName": "http:\/\/localhost:3007\/explore (panes,schemaVersion)",
-							"method": "GET",
-							"param": "redirectTo",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": "The following data (key=value) was set: redirectTo=%2Fexplore%3FschemaVersion%3D1%26panes%3D%257B%2522cp6%2522%253A%257B%2522datasource%2522%253A%2522grafana%2522%252C%2522queries%2522%253A%255B%257B%2522queryType%2522%253A%2522randomWalk%2522%252C%2522refId%2522%253A%2522A%2522%252C%2522datasource%2522%253A%257B%2522type%2522%253A%2522datasource%2522%252C%2522uid%2522%253A%2522grafana%2522%257D%257D%255D%252C%2522range%2522%253A%257B%2522from%2522%253A%2522now-1h%2522%252C%2522to%2522%253A%2522now%2522%257D%252C%2522compact%2522%253Afalse%257D%257D\nNote that this alert will only be raised once for each URL + key."
 						}
 					],
-					"count": "7",
+					"count": "8",
 					"systemic": false,
 					"solution": "<p>This is an informational alert and no action is necessary. </p>",
 					"otherinfo": "<p>The following data (key=value) was set: redirectTo=%2F</p><p>Note that this alert will only be raised once for each URL + key.</p>",
 					"reference": "",
 					"cweid": "359",
 					"wascid": "13",
-					"sourceid": "451"
+					"sourceid": "459"
 				},
 				{
 					"pluginid": "10109",
@@ -1267,7 +1507,7 @@
 					"desc": "<p>The application appears to be a modern web application. If you need to explore it automatically then the Client Spider may well be more effective than the standard one.</p>",
 					"instances":[ 
 						{
-							"id": "42",
+							"id": "41",
 							"uri": "http://localhost:3007",
 							"nodeName": "http:\/\/localhost:3007",
 							"method": "GET",
@@ -1287,9 +1527,9 @@
 							"otherinfo": "A noScript tag has been found, which is an indication that the application works differently with JavaScript enabled compared to when it is not."
 						},
 						{
-							"id": "125",
-							"uri": "http://localhost:3007/a/grafana-assistant-app",
-							"nodeName": "http:\/\/localhost:3007\/a\/grafana-assistant-app",
+							"id": "105",
+							"uri": "http://localhost:3007/dashboards",
+							"nodeName": "http:\/\/localhost:3007\/dashboards",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -1297,7 +1537,7 @@
 							"otherinfo": "A noScript tag has been found, which is an indication that the application works differently with JavaScript enabled compared to when it is not."
 						},
 						{
-							"id": "121",
+							"id": "101",
 							"uri": "http://localhost:3007/login?redirectTo=%2F%3F",
 							"nodeName": "http:\/\/localhost:3007\/login (redirectTo)",
 							"method": "GET",
@@ -1307,7 +1547,7 @@
 							"otherinfo": "A noScript tag has been found, which is an indication that the application works differently with JavaScript enabled compared to when it is not."
 						},
 						{
-							"id": "37",
+							"id": "40",
 							"uri": "http://localhost:3007/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3007\/sitemap.xml",
 							"method": "GET",
@@ -1337,16 +1577,6 @@
 					"desc": "<p>The response contents are not storable by caching components such as proxy servers. If the response does not contain sensitive, personal or user-specific information, it may benefit from being stored and cached, to improve performance.</p>",
 					"instances":[ 
 						{
-							"id": "46",
-							"uri": "http://localhost:3007",
-							"nodeName": "http:\/\/localhost:3007",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "no-store",
-							"otherinfo": ""
-						},
-						{
 							"id": "3",
 							"uri": "http://localhost:3007/",
 							"nodeName": "http:\/\/localhost:3007\/",
@@ -1357,7 +1587,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "39",
+							"id": "46",
 							"uri": "http://localhost:3007/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3007\/sitemap.xml",
 							"method": "GET",
@@ -1367,14 +1597,14 @@
 							"otherinfo": ""
 						}
 					],
-					"count": "3",
+					"count": "2",
 					"systemic": false,
 					"solution": "<p>The content may be marked as storable by ensuring that the following conditions are satisfied:</p><p>The request method must be understood by the cache and defined as being cacheable (\"GET\", \"HEAD\", and \"POST\" are currently defined as cacheable)</p><p>The response status code must be understood by the cache (one of the 1XX, 2XX, 3XX, 4XX, or 5XX response classes are generally understood)</p><p>The \"no-store\" cache directive must not appear in the request or response header fields</p><p>For caching by \"shared\" caches such as \"proxy\" caches, the \"private\" response directive must not appear in the response</p><p>For caching by \"shared\" caches such as \"proxy\" caches, the \"Authorization\" header field must not appear in the request, unless the response explicitly allows it (using one of the \"must-revalidate\", \"public\", or \"s-maxage\" Cache-Control response directives)</p><p>In addition to the conditions above, at least one of the following conditions must also be satisfied by the response:</p><p>It must contain an \"Expires\" header field</p><p>It must contain a \"max-age\" response directive</p><p>For \"shared\" caches such as \"proxy\" caches, it must contain a \"s-maxage\" response directive</p><p>It must contain a \"Cache Control Extension\" that allows it to be cached</p><p>It must have a status code that is defined as cacheable by default (200, 203, 204, 206, 300, 301, 404, 405, 410, 414, 501).</p>",
 					"otherinfo": "",
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
 					"cweid": "524",
 					"wascid": "13",
-					"sourceid": "10"
+					"sourceid": "1"
 				},
 				{
 					"pluginid": "10049",
@@ -1387,16 +1617,6 @@
 					"desc": "<p>The response contents are storable by caching components such as proxy servers, and may be retrieved directly from the cache, rather than from the origin server by the caching servers, in response to similar requests from other users. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where \"shared\" caching servers such as \"proxy\" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>",
 					"instances":[ 
 						{
-							"id": "26",
-							"uri": "http://localhost:3007/public/build/grafana.dark.453fbc8c19310720.css",
-							"nodeName": "http:\/\/localhost:3007\/public\/build\/grafana.dark.453fbc8c19310720.css",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "max-age=31536000",
-							"otherinfo": ""
-						},
-						{
 							"id": "29",
 							"uri": "http://localhost:3007/public/build/img/apple-touch-icon.png",
 							"nodeName": "http:\/\/localhost:3007\/public\/build\/img\/apple-touch-icon.png",
@@ -1407,7 +1627,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "13",
+							"id": "21",
 							"uri": "http://localhost:3007/public/build/img/fav32.png",
 							"nodeName": "http:\/\/localhost:3007\/public\/build\/img\/fav32.png",
 							"method": "GET",
@@ -1417,7 +1637,17 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "9",
+							"id": "26",
+							"uri": "http://localhost:3007/public/img/grafana_mask_icon.svg",
+							"nodeName": "http:\/\/localhost:3007\/public\/img\/grafana_mask_icon.svg",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "max-age=3600",
+							"otherinfo": ""
+						},
+						{
+							"id": "10",
 							"uri": "http://localhost:3007/robots.txt",
 							"nodeName": "http:\/\/localhost:3007\/robots.txt",
 							"method": "GET",
@@ -1427,7 +1657,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "18",
+							"id": "15",
 							"uri": "http://localhost:3007/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3007\/soak-canary (id)",
 							"method": "GET",
@@ -1444,7 +1674,7 @@
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
 					"cweid": "524",
 					"wascid": "13",
-					"sourceid": "22"
+					"sourceid": "24"
 				},
 				{
 					"pluginid": "10104",
@@ -1457,7 +1687,27 @@
 					"desc": "<p>Check for differences in response based on fuzzed User Agent (eg. mobile sites, access as a Search Engine Crawler). Compares the response statuscode and the hashcode of the response body with the original response.</p>",
 					"instances":[ 
 						{
-							"id": "153",
+							"id": "149",
+							"uri": "http://localhost:3007/apis/dashboard.grafana.app/",
+							"nodeName": "http:\/\/localhost:3007\/apis\/dashboard.grafana.app\/",
+							"method": "GET",
+							"param": "Header User-Agent",
+							"attack": "Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "152",
+							"uri": "http://localhost:3007/apis/folder.grafana.app/",
+							"nodeName": "http:\/\/localhost:3007\/apis\/folder.grafana.app\/",
+							"method": "GET",
+							"param": "Header User-Agent",
+							"attack": "Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "151",
 							"uri": "http://localhost:3007/apis/folder.grafana.app/",
 							"nodeName": "http:\/\/localhost:3007\/apis\/folder.grafana.app\/",
 							"method": "GET",
@@ -1467,7 +1717,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "149",
+							"id": "148",
 							"uri": "http://localhost:3007/apis/folder.grafana.app/",
 							"nodeName": "http:\/\/localhost:3007\/apis\/folder.grafana.app\/",
 							"method": "GET",
@@ -1478,28 +1728,8 @@
 						},
 						{
 							"id": "150",
-							"uri": "http://localhost:3007/api/query-history",
-							"nodeName": "http:\/\/localhost:3007\/api\/query-history ()({dataSourceUid,queries:[{queryType,refId,datasource:{type,uid}}]})",
-							"method": "POST",
-							"param": "Header User-Agent",
-							"attack": "Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)",
-							"evidence": "",
-							"otherinfo": ""
-						},
-						{
-							"id": "152",
 							"uri": "http://localhost:3007/apis/shorturl.grafana.app/v1beta1/namespaces/default/shorturls",
 							"nodeName": "http:\/\/localhost:3007\/apis\/shorturl.grafana.app\/v1beta1\/namespaces\/default\/shorturls ()({apiVersion,kind,metadata:{generateName},spec:{path}})",
-							"method": "POST",
-							"param": "Header User-Agent",
-							"attack": "Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)",
-							"evidence": "",
-							"otherinfo": ""
-						},
-						{
-							"id": "151",
-							"uri": "http://localhost:3007/ofrep/v1/evaluate/flags",
-							"nodeName": "http:\/\/localhost:3007\/ofrep\/v1\/evaluate\/flags ()({context:{targetingKey,grafana_version,namespace}})",
 							"method": "POST",
 							"param": "Header User-Agent",
 							"attack": "Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)",
@@ -1514,7 +1744,7 @@
 					"reference": "<p>https://owasp.org/projects/web-security-testing-guide</p>",
 					"cweid": "0",
 					"wascid": "0",
-					"sourceid": "25392"
+					"sourceid": "31964"
 				}
 			]
 		}

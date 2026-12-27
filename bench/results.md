@@ -2,15 +2,15 @@
 
 | App | Scan | Minutes | Seeded bug | Gate | High | Medium | Low | Info |
 |---|---|---|---|---|---|---|---|---|
-| ghost-active | full | 8.7 | caught | passed (1 advisory) | 0 | 6 | 8 | 9 |
-| ghost | baseline | 0.8 | - | passed | 0 | 4 | 7 | 6 |
-| gitea-active | full | 46.1 | - | scan error | 0 | 0 | 0 | 0 |
-| gitea | baseline | 1.0 | - | passed | 0 | 4 | 4 | 6 |
-| grafana-active | full | 14.5 | caught | passed (1 advisory) | 0 | 3 | 6 | 6 |
-| grafana | baseline | 1.0 | - | passed | 0 | 1 | 6 | 3 |
-| juice-shop | full | 47.7 | caught | blocked | 3 | 7 | 8 | 9 |
+| ghost-active | full | 7.7 | caught | passed (1 advisory) | 0 | 6 | 8 | 9 |
+| ghost | baseline | 0.8 | - | passed | 0 | 3 | 7 | 6 |
+| gitea-active | full | 135.5 | - | scan error | 0 | 0 | 0 | 0 |
+| gitea | baseline | 0.9 | - | passed | 0 | 4 | 4 | 6 |
+| grafana-active | full | 15.4 | caught | blocked (1 advisory) | 1 | 3 | 6 | 7 |
+| grafana | baseline | 0.9 | - | passed | 0 | 1 | 6 | 3 |
+| juice-shop | full | 46.8 | caught | blocked | 3 | 7 | 8 | 9 |
 | keycloak | baseline | 0.8 | - | passed | 0 | 4 | 4 | 4 |
-| wordpress | baseline | 0.7 | - | blocked | 1 | 7 | 10 | 7 |
+| wordpress | baseline | 0.8 | - | blocked | 1 | 7 | 10 | 7 |
 
 ## ghost-active
 
@@ -33,7 +33,6 @@
 ## ghost
 
 - medium: Content Security Policy (CSP) Header Not Set (5)
-- medium: Cross-Domain Misconfiguration (1)
 - medium: Missing Anti-clickjacking Header (5)
 - medium: Sub Resource Integrity Attribute Missing (5)
 - low: Cross-Domain JavaScript Source File Inclusion (5)
@@ -50,13 +49,14 @@
 - medium: CSP: Failure to Define Directive with No Fallback (4)
 - medium: CSP: Wildcard Directive (4)
 - medium: CSP: style-src unsafe-inline (4)
-- low: Cross-Origin-Embedder-Policy Header Missing or Invalid (3)
-- low: Cross-Origin-Opener-Policy Header Missing or Invalid (3)
-- low: Cross-Origin-Resource-Policy Header Missing or Invalid (3)
+- low: Cross-Origin-Embedder-Policy Header Missing or Invalid (4)
+- low: Cross-Origin-Opener-Policy Header Missing or Invalid (4)
+- low: Cross-Origin-Resource-Policy Header Missing or Invalid (5)
 - low: Permissions Policy Header Not Set (5)
 
 ## grafana-active
 
+- high: SQL Injection (2)
 - high: Source Code Disclosure - File Inclusion (3) [advisory]
 - medium: Bypassing 403 (4)
 - medium: Content Security Policy (CSP) Header Not Set (5)
@@ -122,9 +122,9 @@
 - medium: Missing Anti-clickjacking Header (5)
 - low: Cookie No HttpOnly Flag (3)
 - low: Cookie without SameSite Attribute (5)
-- low: Cross-Origin-Embedder-Policy Header Missing or Invalid (3)
-- low: Cross-Origin-Opener-Policy Header Missing or Invalid (3)
-- low: Cross-Origin-Resource-Policy Header Missing or Invalid (3)
+- low: Cross-Origin-Embedder-Policy Header Missing or Invalid (4)
+- low: Cross-Origin-Opener-Policy Header Missing or Invalid (4)
+- low: Cross-Origin-Resource-Policy Header Missing or Invalid (5)
 - low: Permissions Policy Header Not Set (5)
 - low: Server Leaks Information via "X-Powered-By" HTTP Response Header Field(s) (5)
 - low: Server Leaks Version Information via "Server" HTTP Response Header Field (5)

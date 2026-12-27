@@ -1,8 +1,8 @@
 {
 	"@programName": "ZAP",
 	"@version": "2.17.1",
-	"@generated": "Sun, 27 Dec 2026 16:53:32",
-	"created": "2026-12-27T16:53:32.757182021Z",
+	"@generated": "Sun, 27 Dec 2026 18:19:34",
+	"created": "2026-12-27T18:19:34.608533957Z",
 	"insights":[
 		{
 			"level": "Medium",
@@ -18,15 +18,7 @@
 			"site": "",
 			"key": "insight.log.warn",
 			"description": "ZAP warnings logged - see the zap.log file for details",
-			"statistic": "46"
-		},
-		{
-			"level": "Info",
-			"reason": "Informational",
-			"site": "",
-			"key": "insight.network.failure",
-			"description": "Percentage of network failures",
-			"statistic": "1"
+			"statistic": "34"
 		},
 		{
 			"level": "Info",
@@ -34,7 +26,7 @@
 			"site": "http://localhost:3000",
 			"key": "insight.code.2xx",
 			"description": "Percentage of responses with status code 2xx",
-			"statistic": "62"
+			"statistic": "58"
 		},
 		{
 			"level": "Info",
@@ -46,11 +38,11 @@
 		},
 		{
 			"level": "Info",
-			"reason": "Informational",
+			"reason": "Exceeded Low",
 			"site": "http://localhost:3000",
 			"key": "insight.code.5xx",
 			"description": "Percentage of responses with status code 5xx",
-			"statistic": "4"
+			"statistic": "5"
 		},
 		{
 			"level": "Info",
@@ -58,7 +50,7 @@
 			"site": "http://localhost:3000",
 			"key": "insight.endpoint.ctype.application/javascript",
 			"description": "Percentage of endpoints with content type application/javascript",
-			"statistic": "3"
+			"statistic": "4"
 		},
 		{
 			"level": "Info",
@@ -66,7 +58,7 @@
 			"site": "http://localhost:3000",
 			"key": "insight.endpoint.ctype.application/json",
 			"description": "Percentage of endpoints with content type application/json",
-			"statistic": "7"
+			"statistic": "9"
 		},
 		{
 			"level": "Info",
@@ -74,7 +66,7 @@
 			"site": "http://localhost:3000",
 			"key": "insight.endpoint.ctype.application/octet-stream",
 			"description": "Percentage of endpoints with content type application/octet-stream",
-			"statistic": "1"
+			"statistic": "2"
 		},
 		{
 			"level": "Info",
@@ -82,7 +74,7 @@
 			"site": "http://localhost:3000",
 			"key": "insight.endpoint.ctype.image/avif",
 			"description": "Percentage of endpoints with content type image/avif",
-			"statistic": "6"
+			"statistic": "8"
 		},
 		{
 			"level": "Info",
@@ -90,7 +82,7 @@
 			"site": "http://localhost:3000",
 			"key": "insight.endpoint.ctype.image/jpeg",
 			"description": "Percentage of endpoints with content type image/jpeg",
-			"statistic": "10"
+			"statistic": "4"
 		},
 		{
 			"level": "Info",
@@ -98,15 +90,7 @@
 			"site": "http://localhost:3000",
 			"key": "insight.endpoint.ctype.image/png",
 			"description": "Percentage of endpoints with content type image/png",
-			"statistic": "1"
-		},
-		{
-			"level": "Info",
-			"reason": "Informational",
-			"site": "http://localhost:3000",
-			"key": "insight.endpoint.ctype.image/svg+xml",
-			"description": "Percentage of endpoints with content type image/svg+xml",
-			"statistic": "17"
+			"statistic": "2"
 		},
 		{
 			"level": "Info",
@@ -130,7 +114,7 @@
 			"site": "http://localhost:3000",
 			"key": "insight.endpoint.ctype.text/html",
 			"description": "Percentage of endpoints with content type text/html",
-			"statistic": "47"
+			"statistic": "62"
 		},
 		{
 			"level": "Info",
@@ -154,7 +138,7 @@
 			"site": "http://localhost:3000",
 			"key": "insight.endpoint.method.GET",
 			"description": "Percentage of endpoints with method GET",
-			"statistic": "97"
+			"statistic": "96"
 		},
 		{
 			"level": "Info",
@@ -162,7 +146,7 @@
 			"site": "http://localhost:3000",
 			"key": "insight.endpoint.method.POST",
 			"description": "Percentage of endpoints with method POST",
-			"statistic": "2"
+			"statistic": "3"
 		},
 		{
 			"level": "Info",
@@ -170,7 +154,7 @@
 			"site": "http://localhost:3000",
 			"key": "insight.endpoint.total",
 			"description": "Count of total endpoints",
-			"statistic": "255"
+			"statistic": "193"
 		},
 		{
 			"level": "Info",
@@ -178,7 +162,7 @@
 			"site": "http://localhost:3000",
 			"key": "insight.response.slow",
 			"description": "Percentage of slow responses",
-			"statistic": "1"
+			"statistic": "2"
 		},
 		{
 			"level": "Info",
@@ -210,7 +194,7 @@
 			"site": "https://api.github.com",
 			"key": "insight.endpoint.total",
 			"description": "Count of total endpoints",
-			"statistic": "4"
+			"statistic": "1"
 		},
 		{
 			"level": "Info",
@@ -218,7 +202,7 @@
 			"site": "https://api.github.com",
 			"key": "insight.response.slow",
 			"description": "Percentage of slow responses",
-			"statistic": "25"
+			"statistic": "100"
 		},
 		{
 			"level": "Info",
@@ -266,7 +250,7 @@
 			"site": "https://camo.githubusercontent.com",
 			"key": "insight.code.2xx",
 			"description": "Percentage of responses with status code 2xx",
-			"statistic": "91"
+			"statistic": "38"
 		},
 		{
 			"level": "Info",
@@ -280,9 +264,17 @@
 			"level": "Info",
 			"reason": "Informational",
 			"site": "https://camo.githubusercontent.com",
+			"key": "insight.code.5xx",
+			"description": "Percentage of responses with status code 5xx",
+			"statistic": "52"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://camo.githubusercontent.com",
 			"key": "insight.endpoint.ctype.image/svg+xml",
 			"description": "Percentage of endpoints with content type image/svg+xml",
-			"statistic": "93"
+			"statistic": "51"
 		},
 		{
 			"level": "Info",
@@ -290,7 +282,7 @@
 			"site": "https://camo.githubusercontent.com",
 			"key": "insight.endpoint.ctype.text/plain",
 			"description": "Percentage of endpoints with content type text/plain",
-			"statistic": "6"
+			"statistic": "48"
 		},
 		{
 			"level": "Info",
@@ -314,7 +306,7 @@
 			"site": "https://camo.githubusercontent.com",
 			"key": "insight.response.slow",
 			"description": "Percentage of slow responses",
-			"statistic": "51"
+			"statistic": "76"
 		},
 		{
 			"level": "Info",
@@ -346,7 +338,7 @@
 			"site": "https://collector.github.com",
 			"key": "insight.response.slow",
 			"description": "Percentage of slow responses",
-			"statistic": "33"
+			"statistic": "37"
 		},
 		{
 			"level": "Info",
@@ -375,6 +367,14 @@
 		{
 			"level": "Info",
 			"reason": "Informational",
+			"site": "https://ghcc.githubassets.com",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "50"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
 			"site": "https://github.blog",
 			"key": "insight.code.2xx",
 			"description": "Percentage of responses with status code 2xx",
@@ -383,10 +383,18 @@
 		{
 			"level": "Info",
 			"reason": "Informational",
+			"site": "https://github.blog",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "3"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
 			"site": "https://github.com",
 			"key": "insight.code.2xx",
 			"description": "Percentage of responses with status code 2xx",
-			"statistic": "85"
+			"statistic": "92"
 		},
 		{
 			"level": "Info",
@@ -394,7 +402,7 @@
 			"site": "https://github.com",
 			"key": "insight.code.3xx",
 			"description": "Percentage of responses with status code 3xx",
-			"statistic": "14"
+			"statistic": "7"
 		},
 		{
 			"level": "Info",
@@ -450,7 +458,7 @@
 			"site": "https://github.com",
 			"key": "insight.response.slow",
 			"description": "Percentage of slow responses",
-			"statistic": "71"
+			"statistic": "92"
 		},
 		{
 			"level": "Info",
@@ -499,6 +507,14 @@
 			"key": "insight.endpoint.total",
 			"description": "Count of total endpoints",
 			"statistic": "106"
+		},
+		{
+			"level": "Info",
+			"reason": "Informational",
+			"site": "https://github.githubassets.com",
+			"key": "insight.response.slow",
+			"description": "Percentage of slow responses",
+			"statistic": "3"
 		},
 		{
 			"level": "Info",
@@ -554,7 +570,7 @@
 			"site": "https://raw.githubusercontent.com",
 			"key": "insight.response.slow",
 			"description": "Percentage of slow responses",
-			"statistic": "52"
+			"statistic": "88"
 		}
 	],
 	"site":[ 
@@ -575,16 +591,16 @@
 			]
 		},
 		{
-			"@name": "https://camo.githubusercontent.com",
-			"@host": "camo.githubusercontent.com",
+			"@name": "https://avatars.githubusercontent.com",
+			"@host": "avatars.githubusercontent.com",
 			"@port": "443",
 			"@ssl": "true",
 			"alerts": [ 
 			]
 		},
 		{
-			"@name": "https://avatars.githubusercontent.com",
-			"@host": "avatars.githubusercontent.com",
+			"@name": "https://camo.githubusercontent.com",
+			"@host": "camo.githubusercontent.com",
 			"@port": "443",
 			"@ssl": "true",
 			"alerts": [ 
@@ -615,7 +631,7 @@
 					"desc": "<p>Permissions Policy Header is an added layer of security that helps to restrict from unauthorized access or usage of browser/client features by web resources. This policy ensures the user privacy by limiting or specifying the features of the browsers can be used by the web resources. Permissions Policy provides a set of standard HTTP headers that allow website owners to limit which features of browsers can be used by the page such as camera, microphone, location, full screen etc.</p>",
 					"instances":[ 
 						{
-							"id": "128",
+							"id": "135",
 							"uri": "https://github.githubassets.com/assets/react-8fde0d8abb63d2b8.js",
 							"nodeName": "https:\/\/github.githubassets.com\/assets\/react-8fde0d8abb63d2b8.js",
 							"method": "GET",
@@ -625,7 +641,27 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "137",
+							"id": "134",
+							"uri": "https://github.githubassets.com/assets/react-compiler-runtime-d8f000062e51da3a.js",
+							"nodeName": "https:\/\/github.githubassets.com\/assets\/react-compiler-runtime-d8f000062e51da3a.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "138",
+							"uri": "https://github.githubassets.com/assets/react-dom-374694ada842675b.js",
+							"nodeName": "https:\/\/github.githubassets.com\/assets\/react-dom-374694ada842675b.js",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "142",
 							"uri": "https://github.githubassets.com/assets/scheduler-66f27a08480bb006.js",
 							"nodeName": "https:\/\/github.githubassets.com\/assets\/scheduler-66f27a08480bb006.js",
 							"method": "GET",
@@ -635,14 +671,14 @@
 							"otherinfo": ""
 						}
 					],
-					"count": "2",
+					"count": "4",
 					"systemic": false,
 					"solution": "<p>Ensure that your web server, application server, load balancer, etc. is configured to set the Permissions-Policy header.</p>",
 					"otherinfo": "",
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy</p><p>https://developer.chrome.com/blog/feature-policy/</p><p>https://scotthelme.co.uk/a-new-security-header-feature-policy/</p><p>https://w3c.github.io/webappsec-feature-policy/</p><p>https://www.smashingmagazine.com/2018/12/feature-policy/</p>",
 					"cweid": "693",
 					"wascid": "15",
-					"sourceid": "380"
+					"sourceid": "379"
 				},
 				{
 					"pluginid": "10036",
@@ -655,9 +691,9 @@
 					"desc": "<p>The web/application server is leaking version information via the \"Server\" HTTP response header. Access to such information may facilitate attackers identifying other vulnerabilities your web/application server is subject to.</p>",
 					"instances":[ 
 						{
-							"id": "130",
-							"uri": "https://github.githubassets.com/assets/dark_high_contrast-a35cd2e5c78dec3e.css",
-							"nodeName": "https:\/\/github.githubassets.com\/assets\/dark_high_contrast-a35cd2e5c78dec3e.css",
+							"id": "123",
+							"uri": "https://github.githubassets.com/assets/dark-501a487bcb1eb636.css",
+							"nodeName": "https:\/\/github.githubassets.com\/assets\/dark-501a487bcb1eb636.css",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -665,7 +701,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "132",
+							"id": "125",
 							"uri": "https://github.githubassets.com/assets/light-8a97673f00e497fa.css",
 							"nodeName": "https:\/\/github.githubassets.com\/assets\/light-8a97673f00e497fa.css",
 							"method": "GET",
@@ -675,7 +711,17 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "125",
+							"id": "127",
+							"uri": "https://github.githubassets.com/assets/light_high_contrast-7a378cbb4cdfd17c.css",
+							"nodeName": "https:\/\/github.githubassets.com\/assets\/light_high_contrast-7a378cbb4cdfd17c.css",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "Windows-Azure-Web/1.0 Microsoft-HTTPAPI/2.0",
+							"otherinfo": ""
+						},
+						{
+							"id": "121",
 							"uri": "https://github.githubassets.com/assets/primer-primitives-83ab4ca727f90dd3.css",
 							"nodeName": "https:\/\/github.githubassets.com\/assets\/primer-primitives-83ab4ca727f90dd3.css",
 							"method": "GET",
@@ -685,19 +731,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "127",
+							"id": "129",
 							"uri": "https://github.githubassets.com/assets/react-8fde0d8abb63d2b8.js",
 							"nodeName": "https:\/\/github.githubassets.com\/assets\/react-8fde0d8abb63d2b8.js",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "Windows-Azure-Web/1.0 Microsoft-HTTPAPI/2.0",
-							"otherinfo": ""
-						},
-						{
-							"id": "134",
-							"uri": "https://github.githubassets.com/assets/scheduler-66f27a08480bb006.js",
-							"nodeName": "https:\/\/github.githubassets.com\/assets\/scheduler-66f27a08480bb006.js",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -712,7 +748,7 @@
 					"reference": "<p>https://httpd.apache.org/docs/current/mod/core.html#servertokens</p><p>https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10)</p><p>https://www.troyhunt.com/shhh-dont-let-your-response-headers/</p>",
 					"cweid": "497",
 					"wascid": "13",
-					"sourceid": "379"
+					"sourceid": "377"
 				},
 				{
 					"pluginid": "10027",
@@ -725,7 +761,7 @@
 					"desc": "<p>The response appears to contain suspicious comments which may help an attacker.</p>",
 					"instances":[ 
 						{
-							"id": "267",
+							"id": "263",
 							"uri": "https://github.githubassets.com/assets/chunk-lazy-element-select-panel-821bf9d66b0f7d86.js",
 							"nodeName": "https:\/\/github.githubassets.com\/assets\/chunk-lazy-element-select-panel-821bf9d66b0f7d86.js",
 							"method": "GET",
@@ -742,7 +778,7 @@
 					"reference": "",
 					"cweid": "615",
 					"wascid": "13",
-					"sourceid": "542"
+					"sourceid": "485"
 				},
 				{
 					"pluginid": "10050",
@@ -755,9 +791,9 @@
 					"desc": "<p>The content was retrieved from a shared cache. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where caching servers such as \"proxy\" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>",
 					"instances":[ 
 						{
-							"id": "129",
-							"uri": "https://github.githubassets.com/assets/dark_high_contrast-a35cd2e5c78dec3e.css",
-							"nodeName": "https:\/\/github.githubassets.com\/assets\/dark_high_contrast-a35cd2e5c78dec3e.css",
+							"id": "122",
+							"uri": "https://github.githubassets.com/assets/dark-501a487bcb1eb636.css",
+							"nodeName": "https:\/\/github.githubassets.com\/assets\/dark-501a487bcb1eb636.css",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -765,7 +801,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "131",
+							"id": "124",
 							"uri": "https://github.githubassets.com/assets/light-8a97673f00e497fa.css",
 							"nodeName": "https:\/\/github.githubassets.com\/assets\/light-8a97673f00e497fa.css",
 							"method": "GET",
@@ -775,7 +811,17 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "124",
+							"id": "126",
+							"uri": "https://github.githubassets.com/assets/light_high_contrast-7a378cbb4cdfd17c.css",
+							"nodeName": "https:\/\/github.githubassets.com\/assets\/light_high_contrast-7a378cbb4cdfd17c.css",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "HIT",
+							"otherinfo": ""
+						},
+						{
+							"id": "120",
 							"uri": "https://github.githubassets.com/assets/primer-primitives-83ab4ca727f90dd3.css",
 							"nodeName": "https:\/\/github.githubassets.com\/assets\/primer-primitives-83ab4ca727f90dd3.css",
 							"method": "GET",
@@ -785,19 +831,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "126",
+							"id": "128",
 							"uri": "https://github.githubassets.com/assets/react-8fde0d8abb63d2b8.js",
 							"nodeName": "https:\/\/github.githubassets.com\/assets\/react-8fde0d8abb63d2b8.js",
-							"method": "GET",
-							"param": "",
-							"attack": "",
-							"evidence": "HIT",
-							"otherinfo": ""
-						},
-						{
-							"id": "133",
-							"uri": "https://github.githubassets.com/assets/scheduler-66f27a08480bb006.js",
-							"nodeName": "https:\/\/github.githubassets.com\/assets\/scheduler-66f27a08480bb006.js",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -812,7 +848,7 @@
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.rfc-editor.org/rfc/rfc9110.html</p>",
 					"cweid": "525",
 					"wascid": "-1",
-					"sourceid": "379"
+					"sourceid": "377"
 				}
 			]
 		},
@@ -833,7 +869,7 @@
 					"desc": "<p>Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks. Including (but not limited to) Cross Site Scripting (XSS), and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page \u2014 covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.</p>",
 					"instances":[ 
 						{
-							"id": "149",
+							"id": "147",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -843,7 +879,7 @@
 							"otherinfo": "style-src includes unsafe-inline."
 						},
 						{
-							"id": "263",
+							"id": "269",
 							"uri": "https://github.com/juice-shop/juice-shop/raw/master/screenshots/slideshow.gif",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop\/raw\/master\/screenshots\/slideshow.gif",
 							"method": "GET",
@@ -860,7 +896,7 @@
 					"reference": "<p>https://www.w3.org/TR/CSP/</p><p>https://caniuse.com/#search=content+security+policy</p><p>https://content-security-policy.com/</p><p>https://github.com/HtmlUnit/htmlunit-csp</p><p>https://web.dev/articles/csp#resource-options</p>",
 					"cweid": "693",
 					"wascid": "15",
-					"sourceid": "370"
+					"sourceid": "369"
 				},
 				{
 					"pluginid": "90003",
@@ -873,7 +909,7 @@
 					"desc": "<p>The integrity attribute is missing on a script or link tag served by an external server. The integrity tag prevents an attacker who have gained access to this server from injecting a malicious content.</p>",
 					"instances":[ 
 						{
-							"id": "160",
+							"id": "158",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -883,7 +919,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "161",
+							"id": "159",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -893,7 +929,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "163",
+							"id": "161",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -903,7 +939,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "164",
+							"id": "162",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -913,7 +949,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "162",
+							"id": "160",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -930,7 +966,7 @@
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Subresource_Integrity</p>",
 					"cweid": "345",
 					"wascid": "15",
-					"sourceid": "370"
+					"sourceid": "369"
 				},
 				{
 					"pluginid": "10010",
@@ -943,7 +979,7 @@
 					"desc": "<p>A cookie has been set without the HttpOnly flag, which means that the cookie can be accessed by JavaScript. If a malicious script can be run on this page then the cookie will be accessible and can be transmitted to another site. If this is a session cookie then session hijacking may be possible.</p>",
 					"instances":[ 
 						{
-							"id": "150",
+							"id": "148",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -960,7 +996,7 @@
 					"reference": "<p>https://community.owasp.org/HttpOnly</p>",
 					"cweid": "1004",
 					"wascid": "13",
-					"sourceid": "370"
+					"sourceid": "369"
 				},
 				{
 					"pluginid": "10017",
@@ -973,7 +1009,7 @@
 					"desc": "<p>The page includes one or more script files from a third-party domain.</p>",
 					"instances":[ 
 						{
-							"id": "155",
+							"id": "153",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -983,7 +1019,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "153",
+							"id": "151",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -993,7 +1029,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "152",
+							"id": "150",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -1003,7 +1039,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "151",
+							"id": "149",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -1013,7 +1049,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "154",
+							"id": "152",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -1030,7 +1066,7 @@
 					"reference": "",
 					"cweid": "829",
 					"wascid": "15",
-					"sourceid": "370"
+					"sourceid": "369"
 				},
 				{
 					"pluginid": "2",
@@ -1043,7 +1079,7 @@
 					"desc": "<p>A private IP (such as 10.x.x.x, 172.x.x.x, 192.168.x.x) or an Amazon EC2 private hostname (for example, ip-10-0-56-78) has been found in the HTTP response body. This information might be helpful for further attacks targeting internal systems.</p>",
 					"instances":[ 
 						{
-							"id": "159",
+							"id": "157",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -1070,7 +1106,7 @@
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc1918</p>",
 					"cweid": "497",
 					"wascid": "13",
-					"sourceid": "370"
+					"sourceid": "369"
 				},
 				{
 					"pluginid": "10096",
@@ -1083,7 +1119,7 @@
 					"desc": "<p>A timestamp was disclosed by the application/web server. - Unix</p>",
 					"instances":[ 
 						{
-							"id": "256",
+							"id": "254",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -1093,17 +1129,17 @@
 							"otherinfo": "1797968866, which evaluates to: 2026-12-22 19:47:46."
 						},
 						{
-							"id": "255",
+							"id": "253",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
 							"param": "Set-Cookie",
 							"attack": "",
-							"evidence": "1798387642",
-							"otherinfo": "1798387642, which evaluates to: 2026-12-27 16:07:22."
+							"evidence": "1798392852",
+							"otherinfo": "1798392852, which evaluates to: 2026-12-27 17:34:12."
 						},
 						{
-							"id": "269",
+							"id": "268",
 							"uri": "https://github.com/juice-shop/juice-shop/refs?type=branch",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop\/refs (type)",
 							"method": "GET",
@@ -1120,7 +1156,7 @@
 					"reference": "<p>https://cwe.mitre.org/data/definitions/200.html</p>",
 					"cweid": "497",
 					"wascid": "13",
-					"sourceid": "370"
+					"sourceid": "369"
 				},
 				{
 					"pluginid": "120000",
@@ -1133,27 +1169,27 @@
 					"desc": "<p>Information was stored in browser localStorage.</p><p>This is not unusual or necessarily unsafe - this informational alert has been raised to help you get a better understanding of what this app is doing. For more details see the Client tabs - this information was set directly in the browser and will therefore not necessarily appear in this form in any HTTP(S) messages.</p>",
 					"instances":[ 
 						{
-							"id": "262",
+							"id": "260",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
 							"param": "offline_cache_last_cleanup::offline_cache_v2::undefined::queries",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "The following data (key=value) was set: offline_cache_last_cleanup::offline_cache_v2::undefined::queries=1798387650512\nNote that this alert will only be raised once for each URL + key."
+							"otherinfo": "The following data (key=value) was set: offline_cache_last_cleanup::offline_cache_v2::undefined::queries=1798392866055\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "261",
+							"id": "259",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
 							"param": "offline_cache_schema_first_seen::offline_cache_v2::",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "The following data (key=value) was set: offline_cache_schema_first_seen::offline_cache_v2::=1798387650504\nNote that this alert will only be raised once for each URL + key."
+							"otherinfo": "The following data (key=value) was set: offline_cache_schema_first_seen::offline_cache_v2::=1798392866049\nNote that this alert will only be raised once for each URL + key."
 						},
 						{
-							"id": "259",
+							"id": "257",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -1166,11 +1202,11 @@
 					"count": "3",
 					"systemic": false,
 					"solution": "<p>This is an informational alert and no action is necessary. </p>",
-					"otherinfo": "<p>The following data (key=value) was set: offline_cache_last_cleanup::offline_cache_v2::undefined::queries=1798387650512</p><p>Note that this alert will only be raised once for each URL + key.</p>",
+					"otherinfo": "<p>The following data (key=value) was set: offline_cache_last_cleanup::offline_cache_v2::undefined::queries=1798392866055</p><p>Note that this alert will only be raised once for each URL + key.</p>",
 					"reference": "",
 					"cweid": "359",
 					"wascid": "13",
-					"sourceid": "624"
+					"sourceid": "615"
 				},
 				{
 					"pluginid": "120000",
@@ -1183,7 +1219,7 @@
 					"desc": "<p>Information was stored in browser sessionStorage.</p><p>This is not unusual or necessarily unsafe - this informational alert has been raised to help you get a better understanding of what this app is doing. For more details see the Client tabs - this information was set directly in the browser and will therefore not necessarily appear in this form in any HTTP(S) messages.</p>",
 					"instances":[ 
 						{
-							"id": "260",
+							"id": "258",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -1200,7 +1236,7 @@
 					"reference": "",
 					"cweid": "359",
 					"wascid": "13",
-					"sourceid": "622"
+					"sourceid": "613"
 				},
 				{
 					"pluginid": "10015",
@@ -1213,7 +1249,7 @@
 					"desc": "<p>The cache-control header has not been set properly or is missing, allowing the browser and proxies to cache content. For static assets like css, js, or image files this might be intended, however, the resources should be reviewed to ensure that no sensitive content will be cached.</p>",
 					"instances":[ 
 						{
-							"id": "144",
+							"id": "141",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -1233,7 +1269,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "265",
+							"id": "264",
 							"uri": "https://github.com/juice-shop/juice-shop/latest-commit",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop\/latest-commit",
 							"method": "GET",
@@ -1243,7 +1279,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "264",
+							"id": "265",
 							"uri": "https://github.com/juice-shop/juice-shop/recently-touched-branches",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop\/recently-touched-branches",
 							"method": "GET",
@@ -1253,7 +1289,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "268",
+							"id": "267",
 							"uri": "https://github.com/juice-shop/juice-shop/refs?type=branch",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop\/refs (type)",
 							"method": "GET",
@@ -1270,7 +1306,7 @@
 					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#web-content-caching</p><p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control</p><p>https://grayduck.mn/2021/09/13/cache-control-recommendations/</p>",
 					"cweid": "525",
 					"wascid": "13",
-					"sourceid": "370"
+					"sourceid": "369"
 				},
 				{
 					"pluginid": "10112",
@@ -1283,7 +1319,7 @@
 					"desc": "<p>The given response has been identified as containing a session management token. The 'Other Info' field contains a set of header tokens that can be used in the Header Based Session Management Method. If the request is in a context which has a Session Management Method set to \"Auto-Detect\" then this rule will change the session management to use the tokens identified.</p>",
 					"instances":[ 
 						{
-							"id": "258",
+							"id": "256",
 							"uri": "https://github.com/juice-shop/juice-shop",
 							"nodeName": "https:\/\/github.com\/juice-shop\/juice-shop",
 							"method": "GET",
@@ -1300,7 +1336,7 @@
 					"reference": "<p>https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/</p>",
 					"cweid": "-1",
 					"wascid": "-1",
-					"sourceid": "370"
+					"sourceid": "369"
 				}
 			]
 		},
@@ -1321,13 +1357,13 @@
 					"desc": "<p>URL redirectors represent common functionality employed by web sites to forward an incoming request to an alternate resource. This can be done for a variety of reasons and is often done to allow resources to be moved within the directory structure and to avoid breaking functionality for users that request the resource at its previous location. URL redirectors may also be used to implement load balancing, leveraging abbreviated URLs or recording outgoing links. It is this last implementation which is often used in phishing attacks as described in the example below. URL redirectors do not necessarily represent a direct security vulnerability but can be abused by attackers trying to social engineer victims into believing that they are navigating to a site other than the true destination.</p>",
 					"instances":[ 
 						{
-							"id": "292",
-							"uri": "http://localhost:3000/redirect?to=https%3A%2F%2F2037285732525915155.owasp.org%2F%3Fhttps%3A%2F%2Fgithub.com%2Fjuice-shop%2Fjuice-shop",
+							"id": "288",
+							"uri": "http://localhost:3000/redirect?to=https%3A%2F%2F1437604476052652524.owasp.org%2F%3Fhttps%3A%2F%2Fgithub.com%2Fjuice-shop%2Fjuice-shop",
 							"nodeName": "http:\/\/localhost:3000\/redirect (to)",
 							"method": "GET",
 							"param": "to",
-							"attack": "https://2037285732525915155.owasp.org/?https://github.com/juice-shop/juice-shop",
-							"evidence": "https://2037285732525915155.owasp.org/?@@@original@@@",
+							"attack": "https://1437604476052652524.owasp.org/?https://github.com/juice-shop/juice-shop",
+							"evidence": "https://1437604476052652524.owasp.org/?@@@original@@@",
 							"otherinfo": "The response contains a redirect in its Location header which allows an external Url to be set."
 						}
 					],
@@ -1338,7 +1374,7 @@
 					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html</p><p>https://cwe.mitre.org/data/definitions/601.html</p>",
 					"cweid": "601",
 					"wascid": "38",
-					"sourceid": "3812"
+					"sourceid": "3380"
 				},
 				{
 					"pluginid": "10028",
@@ -1351,7 +1387,7 @@
 					"desc": "<p>Open redirects are one of the OWASP 2010 Top Ten vulnerabilities. This check looks at user-supplied input in query string parameters and POST data to identify where open redirects might be possible. Open redirects occur when an application allows user-supplied input (e.g. https://nottrusted.com) to control an off-site destination. This is generally a pretty accurate way to find where 301 or 302 redirects could be exploited by spammers or phishing attacks.</p><p></p><p>For example an attacker could supply a user with the following link: https://example.com/example.php?url=https://malicious.example.com.</p><p></p><p>NOTE: For the purposes of the passive check the authority portion of the origin and destination were compared. Manual testing may be required to validate the impact of this finding.</p>",
 					"instances":[ 
 						{
-							"id": "119",
+							"id": "117",
 							"uri": "http://localhost:3000/redirect?to=https://github.com/juice-shop/juice-shop",
 							"nodeName": "http:\/\/localhost:3000\/redirect (to)",
 							"method": "GET",
@@ -1381,7 +1417,7 @@
 					"desc": "<p>SQL injection may be possible.</p>",
 					"instances":[ 
 						{
-							"id": "295",
+							"id": "291",
 							"uri": "http://localhost:3000/rest/products/search?q=%27%28",
 							"nodeName": "http:\/\/localhost:3000\/rest\/products\/search (q)",
 							"method": "GET",
@@ -1391,7 +1427,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "293",
+							"id": "289",
 							"uri": "http://localhost:3000/rest/user/login",
 							"nodeName": "http:\/\/localhost:3000\/rest\/user\/login ()({email,password})",
 							"method": "POST",
@@ -1401,7 +1437,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "294",
+							"id": "290",
 							"uri": "http://localhost:3000/soak-canary?id=3-2",
 							"nodeName": "http:\/\/localhost:3000\/soak-canary (id)",
 							"method": "GET",
@@ -1418,7 +1454,7 @@
 					"reference": "<p>https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html</p>",
 					"cweid": "89",
 					"wascid": "19",
-					"sourceid": "5817"
+					"sourceid": "5326"
 				},
 				{
 					"pluginid": "43",
@@ -1431,24 +1467,24 @@
 					"desc": "<p>The Path Traversal attack technique allows an attacker access to files, directories, and commands that potentially reside outside the web document root directory. An attacker may manipulate a URL in such a way that the web site will execute or reveal the contents of arbitrary files anywhere on the web server. Any device that exposes an HTTP-based interface is potentially vulnerable to Path Traversal.</p><p></p><p>Most web sites restrict user access to a specific portion of the file-system, typically called the \"web document root\" or \"CGI root\" directory. These directories contain the files intended for user access and the executable necessary to drive web application functionality. To access files or execute commands anywhere on the file-system, Path Traversal attacks will utilize the ability of special-characters sequences.</p><p></p><p>The most basic Path Traversal attack uses the \"../\" special-character sequence to alter the resource location requested in the URL. Although most popular web servers will prevent this technique from escaping the web document root, alternate encodings of the \"../\" sequence may help bypass the security filters. These method variations include valid and invalid Unicode-encoding (\"..%u2216\" or \"..%c0%af\") of the forward slash character, backslash characters (\"..\\\") on Windows-based servers, URL encoded characters \"%2e%2e%2f\"), and double URL encoding (\"..%255c\") of the backslash character.</p><p></p><p>Even if the web server properly restricts Path Traversal attempts in the URL path, a web application itself may still be vulnerable due to improper handling of user-supplied input. This is a common problem of web applications that use template mechanisms or load static text from files. In variations of the attack, the original URL parameter value is substituted with the file name of one of the web application's dynamic scripts. Consequently, the results can reveal source code because the file is interpreted as text instead of an executable script. These techniques often employ additional special characters such as the dot (\".\") to reveal the listing of the current working directory, or \"%00\" NULL characters in order to bypass rudimentary file extension checks.</p>",
 					"instances":[ 
 						{
-							"id": "548",
+							"id": "544",
 							"uri": "http://localhost:3000/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3000\/soak-canary (id)",
 							"method": "GET",
 							"param": "id",
 							"attack": "soak-canary",
 							"evidence": "",
-							"otherinfo": "The output for the source code filename [soak-canary] differs sufficiently from that of the random parameter [koiaatgwxdenxbsexodhbgmzjfqunsdopkkqhs], at [74%], compared to a threshold of [75%]"
+							"otherinfo": "The output for the source code filename [soak-canary] differs sufficiently from that of the random parameter [nmrvxwbtmngxbundlcvyqdcufxpvzfkjjwvfct], at [74%], compared to a threshold of [75%]"
 						}
 					],
 					"count": "1",
 					"systemic": false,
 					"solution": "<p>Assume all input is malicious. Use an \"accept known good\" input validation strategy, i.e., use an allow list of acceptable inputs that strictly conform to specifications. Reject any input that does not strictly conform to specifications, or transform it into something that does. Do not rely exclusively on looking for malicious or malformed inputs (i.e., do not rely on a deny list). However, deny lists can be useful for detecting potential attacks or determining which inputs are so malformed that they should be rejected outright.</p><p></p><p>When performing input validation, consider all potentially relevant properties, including length, type of input, the full range of acceptable values, missing or extra inputs, syntax, consistency across related fields, and conformance to business rules. As an example of business rule logic, \"boat\" may be syntactically valid because it only contains alphanumeric characters, but it is not valid if you are expecting colors such as \"red\" or \"blue.\"</p><p></p><p>For filenames, use stringent allow lists that limit the character set to be used. If feasible, only allow a single \".\" character in the filename to avoid weaknesses, and exclude directory separators such as \"/\". Use an allow list of allowable file extensions.</p><p></p><p>Warning: if you attempt to cleanse your data, then do so that the end result is not in the form that can be dangerous. A sanitizing mechanism can remove characters such as '.' and ';' which may be required for some exploits. An attacker can try to fool the sanitizing mechanism into \"cleaning\" data into a dangerous form. Suppose the attacker injects a '.' inside a filename (e.g. \"sensi.tiveFile\") and the sanitizing mechanism removes the character resulting in the valid filename, \"sensitiveFile\". If the input data are now assumed to be safe, then the file may be compromised. </p><p></p><p>Inputs should be decoded and canonicalized to the application's current internal representation before being validated. Make sure that your application does not decode the same input twice. Such errors could be used to bypass allow list schemes by introducing dangerous inputs after they have been checked.</p><p></p><p>Use a built-in path canonicalization function (such as realpath() in C) that produces the canonical version of the pathname, which effectively removes \"..\" sequences and symbolic links.</p><p></p><p>Run your code using the lowest privileges that are required to accomplish the necessary tasks. If possible, create isolated accounts with limited privileges that are only used for a single task. That way, a successful attack will not immediately give the attacker access to the rest of the software or its environment. For example, database applications rarely need to run as the database administrator, especially in day-to-day operations.</p><p></p><p>When the set of acceptable objects, such as filenames or URLs, is limited or known, create a mapping from a set of fixed input values (such as numeric IDs) to the actual filenames or URLs, and reject all other inputs.</p><p></p><p>Run your code in a \"jail\" or similar sandbox environment that enforces strict boundaries between the process and the operating system. This may effectively restrict which files can be accessed in a particular directory or which commands can be executed by your software.</p><p></p><p>OS-level examples include the Unix chroot jail, AppArmor, and SELinux. In general, managed code may provide some protection. For example, java.io.FilePermission in the Java SecurityManager allows you to specify restrictions on file operations.</p><p></p><p>This may not be a feasible solution, and it only limits the impact to the operating system; the rest of your application may still be subject to compromise.</p><p></p>",
-					"otherinfo": "<p>The output for the source code filename [soak-canary] differs sufficiently from that of the random parameter [koiaatgwxdenxbsexodhbgmzjfqunsdopkkqhs], at [74%], compared to a threshold of [75%]</p>",
+					"otherinfo": "<p>The output for the source code filename [soak-canary] differs sufficiently from that of the random parameter [nmrvxwbtmngxbundlcvyqdcufxpvzfkjjwvfct], at [74%], compared to a threshold of [75%]</p>",
 					"reference": "<p>https://community.owasp.org/attacks/Path_Traversal</p><p>https://cwe.mitre.org/data/definitions/22.html</p>",
 					"cweid": "541",
 					"wascid": "33",
-					"sourceid": "21803"
+					"sourceid": "20502"
 				},
 				{
 					"pluginid": "10095",
@@ -1461,7 +1497,7 @@
 					"desc": "<p>A backup of the file was disclosed by the web server.</p>",
 					"instances":[ 
 						{
-							"id": "560",
+							"id": "556",
 							"uri": "http://localhost:3000/ftp/quarantine%20-%20Copy",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine - Copy",
 							"method": "GET",
@@ -1471,7 +1507,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine] is available at [http://localhost:3000/ftp/quarantine%20-%20Copy]"
 						},
 						{
-							"id": "561",
+							"id": "557",
 							"uri": "http://localhost:3000/ftp/quarantine%20-%20Copy%20(2)",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine - Copy (2)",
 							"method": "GET",
@@ -1481,7 +1517,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine] is available at [http://localhost:3000/ftp/quarantine%20-%20Copy%20(2)]"
 						},
 						{
-							"id": "569",
+							"id": "563",
 							"uri": "http://localhost:3000/ftp/quarantine%20-%20Copy%20(2)/juicy_malware_linux_amd_64.url",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine - Copy (2)\/juicy_malware_linux_amd_64.url",
 							"method": "GET",
@@ -1491,7 +1527,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine/juicy_malware_linux_amd_64.url] is available at [http://localhost:3000/ftp/quarantine%20-%20Copy%20(2)/juicy_malware_linux_amd_64.url]"
 						},
 						{
-							"id": "568",
+							"id": "569",
 							"uri": "http://localhost:3000/ftp/quarantine%20-%20Copy%20(2)/juicy_malware_linux_arm_64.url",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine - Copy (2)\/juicy_malware_linux_arm_64.url",
 							"method": "GET",
@@ -1501,7 +1537,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine/juicy_malware_linux_arm_64.url] is available at [http://localhost:3000/ftp/quarantine%20-%20Copy%20(2)/juicy_malware_linux_arm_64.url]"
 						},
 						{
-							"id": "567",
+							"id": "562",
 							"uri": "http://localhost:3000/ftp/quarantine%20-%20Copy%20(2)/juicy_malware_macos_64.url",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine - Copy (2)\/juicy_malware_macos_64.url",
 							"method": "GET",
@@ -1511,7 +1547,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine/juicy_malware_macos_64.url] is available at [http://localhost:3000/ftp/quarantine%20-%20Copy%20(2)/juicy_malware_macos_64.url]"
 						},
 						{
-							"id": "577",
+							"id": "571",
 							"uri": "http://localhost:3000/ftp/quarantine%20-%20Copy%20(2)/juicy_malware_windows_64.exe.url",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine - Copy (2)\/juicy_malware_windows_64.exe.url",
 							"method": "GET",
@@ -1521,7 +1557,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine/juicy_malware_windows_64.exe.url] is available at [http://localhost:3000/ftp/quarantine%20-%20Copy%20(2)/juicy_malware_windows_64.exe.url]"
 						},
 						{
-							"id": "562",
+							"id": "558",
 							"uri": "http://localhost:3000/ftp/quarantine%20-%20Copy%20(3)",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine - Copy (3)",
 							"method": "GET",
@@ -1531,7 +1567,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine] is available at [http://localhost:3000/ftp/quarantine%20-%20Copy%20(3)]"
 						},
 						{
-							"id": "572",
+							"id": "566",
 							"uri": "http://localhost:3000/ftp/quarantine%20-%20Copy%20(3)/juicy_malware_linux_amd_64.url",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine - Copy (3)\/juicy_malware_linux_amd_64.url",
 							"method": "GET",
@@ -1541,7 +1577,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine/juicy_malware_linux_amd_64.url] is available at [http://localhost:3000/ftp/quarantine%20-%20Copy%20(3)/juicy_malware_linux_amd_64.url]"
 						},
 						{
-							"id": "571",
+							"id": "572",
 							"uri": "http://localhost:3000/ftp/quarantine%20-%20Copy%20(3)/juicy_malware_linux_arm_64.url",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine - Copy (3)\/juicy_malware_linux_arm_64.url",
 							"method": "GET",
@@ -1551,7 +1587,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine/juicy_malware_linux_arm_64.url] is available at [http://localhost:3000/ftp/quarantine%20-%20Copy%20(3)/juicy_malware_linux_arm_64.url]"
 						},
 						{
-							"id": "570",
+							"id": "564",
 							"uri": "http://localhost:3000/ftp/quarantine%20-%20Copy%20(3)/juicy_malware_macos_64.url",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine - Copy (3)\/juicy_malware_macos_64.url",
 							"method": "GET",
@@ -1561,7 +1597,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine/juicy_malware_macos_64.url] is available at [http://localhost:3000/ftp/quarantine%20-%20Copy%20(3)/juicy_malware_macos_64.url]"
 						},
 						{
-							"id": "578",
+							"id": "573",
 							"uri": "http://localhost:3000/ftp/quarantine%20-%20Copy%20(3)/juicy_malware_windows_64.exe.url",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine - Copy (3)\/juicy_malware_windows_64.exe.url",
 							"method": "GET",
@@ -1571,7 +1607,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine/juicy_malware_windows_64.exe.url] is available at [http://localhost:3000/ftp/quarantine%20-%20Copy%20(3)/juicy_malware_windows_64.exe.url]"
 						},
 						{
-							"id": "566",
+							"id": "561",
 							"uri": "http://localhost:3000/ftp/quarantine%20-%20Copy/juicy_malware_linux_amd_64.url",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine - Copy\/juicy_malware_linux_amd_64.url",
 							"method": "GET",
@@ -1591,7 +1627,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine/juicy_malware_linux_arm_64.url] is available at [http://localhost:3000/ftp/quarantine%20-%20Copy/juicy_malware_linux_arm_64.url]"
 						},
 						{
-							"id": "564",
+							"id": "560",
 							"uri": "http://localhost:3000/ftp/quarantine%20-%20Copy/juicy_malware_macos_64.url",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine - Copy\/juicy_malware_macos_64.url",
 							"method": "GET",
@@ -1601,7 +1637,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine/juicy_malware_macos_64.url] is available at [http://localhost:3000/ftp/quarantine%20-%20Copy/juicy_malware_macos_64.url]"
 						},
 						{
-							"id": "576",
+							"id": "567",
 							"uri": "http://localhost:3000/ftp/quarantine%20-%20Copy/juicy_malware_windows_64.exe.url",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine - Copy\/juicy_malware_windows_64.exe.url",
 							"method": "GET",
@@ -1611,7 +1647,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine/juicy_malware_windows_64.exe.url] is available at [http://localhost:3000/ftp/quarantine%20-%20Copy/juicy_malware_windows_64.exe.url]"
 						},
 						{
-							"id": "551",
+							"id": "547",
 							"uri": "http://localhost:3000/ftp/quarantine.bac",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine.bac",
 							"method": "GET",
@@ -1621,7 +1657,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine] is available at [http://localhost:3000/ftp/quarantine.bac]"
 						},
 						{
-							"id": "550",
+							"id": "546",
 							"uri": "http://localhost:3000/ftp/quarantine.backup",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine.backup",
 							"method": "GET",
@@ -1631,7 +1667,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine] is available at [http://localhost:3000/ftp/quarantine.backup]"
 						},
 						{
-							"id": "549",
+							"id": "545",
 							"uri": "http://localhost:3000/ftp/quarantine.bak",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine.bak",
 							"method": "GET",
@@ -1641,7 +1677,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine] is available at [http://localhost:3000/ftp/quarantine.bak]"
 						},
 						{
-							"id": "554",
+							"id": "550",
 							"uri": "http://localhost:3000/ftp/quarantine.jar",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine.jar",
 							"method": "GET",
@@ -1651,7 +1687,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine] is available at [http://localhost:3000/ftp/quarantine.jar]"
 						},
 						{
-							"id": "555",
+							"id": "551",
 							"uri": "http://localhost:3000/ftp/quarantine.log",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine.log",
 							"method": "GET",
@@ -1661,7 +1697,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine] is available at [http://localhost:3000/ftp/quarantine.log]"
 						},
 						{
-							"id": "558",
+							"id": "554",
 							"uri": "http://localhost:3000/ftp/quarantine.old",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine.old",
 							"method": "GET",
@@ -1671,7 +1707,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine] is available at [http://localhost:3000/ftp/quarantine.old]"
 						},
 						{
-							"id": "556",
+							"id": "552",
 							"uri": "http://localhost:3000/ftp/quarantine.swp",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine.swp",
 							"method": "GET",
@@ -1681,7 +1717,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine] is available at [http://localhost:3000/ftp/quarantine.swp]"
 						},
 						{
-							"id": "553",
+							"id": "549",
 							"uri": "http://localhost:3000/ftp/quarantine.tar",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine.tar",
 							"method": "GET",
@@ -1691,7 +1727,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine] is available at [http://localhost:3000/ftp/quarantine.tar]"
 						},
 						{
-							"id": "552",
+							"id": "548",
 							"uri": "http://localhost:3000/ftp/quarantine.zip",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine.zip",
 							"method": "GET",
@@ -1701,7 +1737,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine] is available at [http://localhost:3000/ftp/quarantine.zip]"
 						},
 						{
-							"id": "559",
+							"id": "555",
 							"uri": "http://localhost:3000/ftp/quarantine.~bk",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine.~bk",
 							"method": "GET",
@@ -1711,7 +1747,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine] is available at [http://localhost:3000/ftp/quarantine.~bk]"
 						},
 						{
-							"id": "563",
+							"id": "559",
 							"uri": "http://localhost:3000/ftp/quarantinebackup",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantinebackup",
 							"method": "GET",
@@ -1721,7 +1757,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine] is available at [http://localhost:3000/ftp/quarantinebackup]"
 						},
 						{
-							"id": "575",
+							"id": "570",
 							"uri": "http://localhost:3000/ftp/quarantinebackup/juicy_malware_linux_amd_64.url",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantinebackup\/juicy_malware_linux_amd_64.url",
 							"method": "GET",
@@ -1741,7 +1777,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine/juicy_malware_linux_arm_64.url] is available at [http://localhost:3000/ftp/quarantinebackup/juicy_malware_linux_arm_64.url]"
 						},
 						{
-							"id": "573",
+							"id": "568",
 							"uri": "http://localhost:3000/ftp/quarantinebackup/juicy_malware_macos_64.url",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantinebackup\/juicy_malware_macos_64.url",
 							"method": "GET",
@@ -1751,7 +1787,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine/juicy_malware_macos_64.url] is available at [http://localhost:3000/ftp/quarantinebackup/juicy_malware_macos_64.url]"
 						},
 						{
-							"id": "579",
+							"id": "575",
 							"uri": "http://localhost:3000/ftp/quarantinebackup/juicy_malware_windows_64.exe.url",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantinebackup\/juicy_malware_windows_64.exe.url",
 							"method": "GET",
@@ -1761,7 +1797,7 @@
 							"otherinfo": "A backup of [http://localhost:3000/ftp/quarantine/juicy_malware_windows_64.exe.url] is available at [http://localhost:3000/ftp/quarantinebackup/juicy_malware_windows_64.exe.url]"
 						},
 						{
-							"id": "557",
+							"id": "553",
 							"uri": "http://localhost:3000/ftp/quarantine~",
 							"nodeName": "http:\/\/localhost:3000\/ftp\/quarantine~",
 							"method": "GET",
@@ -1778,7 +1814,7 @@
 					"reference": "<p>https://cwe.mitre.org/data/definitions/530.html</p><p>https://wstg.owasp.org/v4.1/4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/04-Review_Old_Backup_and_Unreferenced_Files_for_Sensitive_Information/</p>",
 					"cweid": "530",
 					"wascid": "34",
-					"sourceid": "29155"
+					"sourceid": "26480"
 				},
 				{
 					"pluginid": "40038",
@@ -1791,7 +1827,7 @@
 					"desc": "<p>Bypassing 403 endpoints may be possible, the scan rule sent a payload that caused the response to be accessible (status code 200).</p>",
 					"instances":[ 
 						{
-							"id": "580",
+							"id": "576",
 							"uri": "http://localhost:3000/%2e/ftp/coupons_2013.md.bak",
 							"nodeName": "http:\/\/localhost:3000\/.\/ftp\/coupons_2013.md.bak",
 							"method": "GET",
@@ -1801,7 +1837,7 @@
 							"otherinfo": "http://localhost:3000/ftp/coupons_2013.md.bak"
 						},
 						{
-							"id": "582",
+							"id": "577",
 							"uri": "http://localhost:3000/%2e/ftp/eastere.gg",
 							"nodeName": "http:\/\/localhost:3000\/.\/ftp\/eastere.gg",
 							"method": "GET",
@@ -1811,7 +1847,7 @@
 							"otherinfo": "http://localhost:3000/ftp/eastere.gg"
 						},
 						{
-							"id": "581",
+							"id": "578",
 							"uri": "http://localhost:3000/%2e/ftp/encrypt.pyc",
 							"nodeName": "http:\/\/localhost:3000\/.\/ftp\/encrypt.pyc",
 							"method": "GET",
@@ -1821,7 +1857,7 @@
 							"otherinfo": "http://localhost:3000/ftp/encrypt.pyc"
 						},
 						{
-							"id": "583",
+							"id": "580",
 							"uri": "http://localhost:3000/%2e/ftp/package-lock.json.bak",
 							"nodeName": "http:\/\/localhost:3000\/.\/ftp\/package-lock.json.bak",
 							"method": "GET",
@@ -1831,7 +1867,7 @@
 							"otherinfo": "http://localhost:3000/ftp/package-lock.json.bak"
 						},
 						{
-							"id": "584",
+							"id": "579",
 							"uri": "http://localhost:3000/%2e/ftp/package.json.bak",
 							"nodeName": "http:\/\/localhost:3000\/.\/ftp\/package.json.bak",
 							"method": "GET",
@@ -1841,7 +1877,7 @@
 							"otherinfo": "http://localhost:3000/ftp/package.json.bak"
 						},
 						{
-							"id": "585",
+							"id": "581",
 							"uri": "http://localhost:3000/%2e/ftp/suspicious_errors.yml",
 							"nodeName": "http:\/\/localhost:3000\/.\/ftp\/suspicious_errors.yml",
 							"method": "GET",
@@ -1858,7 +1894,7 @@
 					"reference": "<p>https://www.acunetix.com/blog/articles/a-fresh-look-on-reverse-proxy-related-attacks/</p><p>https://i.blackhat.com/us-18/Wed-August-8/us-18-Orange-Tsai-Breaking-Parser-Logic-Take-Your-Path-Normalization-Off-And-Pop-0days-Out-2.pdf</p><p>https://seclists.org/fulldisclosure/2011/Oct/273</p>",
 					"cweid": "348",
 					"wascid": "0",
-					"sourceid": "36844"
+					"sourceid": "32083"
 				},
 				{
 					"pluginid": "40040",
@@ -1871,52 +1907,52 @@
 					"desc": "<p>This CORS misconfiguration could allow an attacker to perform AJAX queries to the vulnerable website from a malicious page loaded by the victim's user agent.</p><p>In order to perform authenticated AJAX queries, the server must specify the header \"Access-Control-Allow-Credentials: true\" and the \"Access-Control-Allow-Origin\" header must be set to null or the malicious page's domain. Even if this misconfiguration doesn't allow authenticated AJAX requests, unauthenticated sensitive content can still be accessed (e.g intranet websites).</p><p>A malicious page can belong to a malicious website but also a trusted website with flaws (e.g XSS, support of HTTP without TLS allowing code injection through MITM, etc).</p>",
 					"instances":[ 
 						{
-							"id": "593",
+							"id": "589",
 							"uri": "http://localhost:3000/",
 							"nodeName": "http:\/\/localhost:3000\/",
 							"method": "GET",
 							"param": "",
-							"attack": "origin: http://qtDIQDYK.com",
+							"attack": "origin: http://kcKMIHcC.com",
 							"evidence": "",
 							"otherinfo": ""
 						},
 						{
-							"id": "591",
+							"id": "587",
 							"uri": "http://localhost:3000/api/Quantitys/",
 							"nodeName": "http:\/\/localhost:3000\/api\/Quantitys\/",
 							"method": "GET",
 							"param": "",
-							"attack": "origin: http://qtDIQDYK.com",
+							"attack": "origin: http://kcKMIHcC.com",
 							"evidence": "",
 							"otherinfo": ""
 						},
 						{
-							"id": "592",
+							"id": "588",
 							"uri": "http://localhost:3000/api/SecurityQuestions/",
 							"nodeName": "http:\/\/localhost:3000\/api\/SecurityQuestions\/",
 							"method": "GET",
 							"param": "",
-							"attack": "origin: http://qtDIQDYK.com",
+							"attack": "origin: http://kcKMIHcC.com",
 							"evidence": "",
 							"otherinfo": ""
 						},
 						{
-							"id": "589",
+							"id": "585",
 							"uri": "http://localhost:3000/rest/captcha/",
 							"nodeName": "http:\/\/localhost:3000\/rest\/captcha\/",
 							"method": "GET",
 							"param": "",
-							"attack": "origin: http://qtDIQDYK.com",
+							"attack": "origin: http://kcKMIHcC.com",
 							"evidence": "",
 							"otherinfo": ""
 						},
 						{
-							"id": "590",
+							"id": "586",
 							"uri": "http://localhost:3000/rest/memories/",
 							"nodeName": "http:\/\/localhost:3000\/rest\/memories\/",
 							"method": "GET",
 							"param": "",
-							"attack": "origin: http://qtDIQDYK.com",
+							"attack": "origin: http://kcKMIHcC.com",
 							"evidence": "",
 							"otherinfo": ""
 						}
@@ -1928,7 +1964,7 @@
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS</p><p>https://portswigger.net/web-security/cors</p>",
 					"cweid": "942",
 					"wascid": "14",
-					"sourceid": "37066"
+					"sourceid": "32264"
 				},
 				{
 					"pluginid": "10038",
@@ -1962,8 +1998,8 @@
 						},
 						{
 							"id": "48",
-							"uri": "http://localhost:3000/ftp/coupons_2013.md.bak",
-							"nodeName": "http:\/\/localhost:3000\/ftp\/coupons_2013.md.bak",
+							"uri": "http://localhost:3000/ftp/eastere.gg",
+							"nodeName": "http:\/\/localhost:3000\/ftp\/eastere.gg",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -1971,7 +2007,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "10",
+							"id": "11",
 							"uri": "http://localhost:3000/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3000\/sitemap.xml",
 							"method": "GET",
@@ -1998,7 +2034,7 @@
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP</p><p>https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html</p><p>https://www.w3.org/TR/CSP/</p><p>https://w3c.github.io/webappsec-csp/</p><p>https://web.dev/articles/csp</p><p>https://caniuse.com/#feat=contentsecuritypolicy</p><p>https://content-security-policy.com/</p>",
 					"cweid": "693",
 					"wascid": "15",
-					"sourceid": "8"
+					"sourceid": "11"
 				},
 				{
 					"pluginid": "10098",
@@ -2011,7 +2047,7 @@
 					"desc": "<p>Web browser data loading may be possible, due to a Cross Origin Resource Sharing (CORS) misconfiguration on the web server.</p>",
 					"instances":[ 
 						{
-							"id": "11",
+							"id": "9",
 							"uri": "http://localhost:3000",
 							"nodeName": "http:\/\/localhost:3000",
 							"method": "GET",
@@ -2032,8 +2068,8 @@
 						},
 						{
 							"id": "34",
-							"uri": "http://localhost:3000/assets/public/favicon_js.ico",
-							"nodeName": "http:\/\/localhost:3000\/assets\/public\/favicon_js.ico",
+							"uri": "http://localhost:3000/chunk-DBPdFzgj.js",
+							"nodeName": "http:\/\/localhost:3000\/chunk-DBPdFzgj.js",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -2051,7 +2087,7 @@
 							"otherinfo": "The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing."
 						},
 						{
-							"id": "12",
+							"id": "14",
 							"uri": "http://localhost:3000/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3000\/sitemap.xml",
 							"method": "GET",
@@ -2068,7 +2104,7 @@
 					"reference": "<p>https://vulncat.fortify.com/en/detail?category=HTML5&subcategory=Overly%20Permissive%20CORS%20Policy</p>",
 					"cweid": "264",
 					"wascid": "14",
-					"sourceid": "8"
+					"sourceid": "11"
 				},
 				{
 					"pluginid": "10020",
@@ -2091,8 +2127,8 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "117",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1khu9m26&sid=WR1XT-GwaPdco0bhAAAC",
+							"id": "118",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4o5nqvxz&sid=fVCwBAKbBQWUNmXNAAAC",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(1)",
 							"method": "POST",
 							"param": "x-frame-options",
@@ -2102,7 +2138,7 @@
 						},
 						{
 							"id": "70",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jq537nj&sid=I5I0e5RAe0L4zcILAAAA",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4nfur27k&sid=dLu6lZNR-pBs3X5BAAAA",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(40)",
 							"method": "POST",
 							"param": "x-frame-options",
@@ -2111,8 +2147,8 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "79",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jqkijiy&sid=I5I0e5RAe0L4zcILAAAA",
+							"id": "83",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ngltd6a&sid=dLu6lZNR-pBs3X5BAAAA",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(42[\"notification received\",\"8d2072c6b0a4...)",
 							"method": "POST",
 							"param": "x-frame-options",
@@ -2121,8 +2157,8 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "83",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jr14wfa&sid=I5I0e5RAe0L4zcILAAAA",
+							"id": "79",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ng82wpk&sid=dLu6lZNR-pBs3X5BAAAA",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(42[\"notification received\",\"9c297196ecf8...)",
 							"method": "POST",
 							"param": "x-frame-options",
@@ -2138,7 +2174,7 @@
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options</p>",
 					"cweid": "1021",
 					"wascid": "15",
-					"sourceid": "14"
+					"sourceid": "15"
 				},
 				{
 					"pluginid": "3",
@@ -2152,52 +2188,52 @@
 					"instances":[ 
 						{
 							"id": "75",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jq540fv&sid=I5I0e5RAe0L4zcILAAAA",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4nfusmux&sid=dLu6lZNR-pBs3X5BAAAA",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)",
 							"method": "GET",
 							"param": "sid",
 							"attack": "",
-							"evidence": "I5I0e5RAe0L4zcILAAAA",
+							"evidence": "dLu6lZNR-pBs3X5BAAAA",
 							"otherinfo": ""
 						},
 						{
 							"id": "74",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=websocket&sid=I5I0e5RAe0L4zcILAAAA",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=websocket&sid=dLu6lZNR-pBs3X5BAAAA",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,transport)",
 							"method": "GET",
 							"param": "sid",
 							"attack": "",
-							"evidence": "I5I0e5RAe0L4zcILAAAA",
+							"evidence": "dLu6lZNR-pBs3X5BAAAA",
 							"otherinfo": ""
 						},
 						{
 							"id": "71",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jq537nj&sid=I5I0e5RAe0L4zcILAAAA",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4nfur27k&sid=dLu6lZNR-pBs3X5BAAAA",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(40)",
 							"method": "POST",
 							"param": "sid",
 							"attack": "",
-							"evidence": "I5I0e5RAe0L4zcILAAAA",
-							"otherinfo": ""
-						},
-						{
-							"id": "80",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jqkijiy&sid=I5I0e5RAe0L4zcILAAAA",
-							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(42[\"notification received\",\"8d2072c6b0a4...)",
-							"method": "POST",
-							"param": "sid",
-							"attack": "",
-							"evidence": "I5I0e5RAe0L4zcILAAAA",
+							"evidence": "dLu6lZNR-pBs3X5BAAAA",
 							"otherinfo": ""
 						},
 						{
 							"id": "84",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jr14wfa&sid=I5I0e5RAe0L4zcILAAAA",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ngltd6a&sid=dLu6lZNR-pBs3X5BAAAA",
+							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(42[\"notification received\",\"8d2072c6b0a4...)",
+							"method": "POST",
+							"param": "sid",
+							"attack": "",
+							"evidence": "dLu6lZNR-pBs3X5BAAAA",
+							"otherinfo": ""
+						},
+						{
+							"id": "80",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ng82wpk&sid=dLu6lZNR-pBs3X5BAAAA",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(42[\"notification received\",\"9c297196ecf8...)",
 							"method": "POST",
 							"param": "sid",
 							"attack": "",
-							"evidence": "I5I0e5RAe0L4zcILAAAA",
+							"evidence": "dLu6lZNR-pBs3X5BAAAA",
 							"otherinfo": ""
 						}
 					],
@@ -2208,7 +2244,7 @@
 					"reference": "<p>https://seclists.org/webappsec/2002/q4/111</p>",
 					"cweid": "598",
 					"wascid": "13",
-					"sourceid": "242"
+					"sourceid": "243"
 				},
 				{
 					"pluginid": "90022",
@@ -2221,7 +2257,7 @@
 					"desc": "<p>This page contains an error/warning message that may disclose sensitive information like the location of the file that produced the unhandled exception. This information can be used to launch further attacks against the web application. The alert could be a false positive if the error message is found inside a documentation page.</p>",
 					"instances":[ 
 						{
-							"id": "281",
+							"id": "280",
 							"uri": "http://localhost:3000/rest/user/reset-password",
 							"nodeName": "http:\/\/localhost:3000\/rest\/user\/reset-password ()({email,answer,new,repeat})",
 							"method": "POST",
@@ -2238,7 +2274,7 @@
 					"reference": "",
 					"cweid": "550",
 					"wascid": "13",
-					"sourceid": "816"
+					"sourceid": "802"
 				},
 				{
 					"pluginid": "90004",
@@ -2251,7 +2287,7 @@
 					"desc": "<p>Cross-Origin-Embedder-Policy header is a response header that prevents a document from loading any cross-origin resources that don't explicitly grant the document permission (using CORP or CORS).</p>",
 					"instances":[ 
 						{
-							"id": "30",
+							"id": "19",
 							"uri": "http://localhost:3000",
 							"nodeName": "http:\/\/localhost:3000",
 							"method": "GET",
@@ -2271,7 +2307,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "52",
+							"id": "51",
 							"uri": "http://localhost:3000/ftp",
 							"nodeName": "http:\/\/localhost:3000\/ftp",
 							"method": "GET",
@@ -2281,7 +2317,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "26",
+							"id": "32",
 							"uri": "http://localhost:3000/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3000\/sitemap.xml",
 							"method": "GET",
@@ -2291,7 +2327,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "20",
+							"id": "24",
 							"uri": "http://localhost:3000/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3000\/soak-canary (id)",
 							"method": "GET",
@@ -2308,7 +2344,7 @@
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy</p>",
 					"cweid": "693",
 					"wascid": "14",
-					"sourceid": "8"
+					"sourceid": "11"
 				},
 				{
 					"pluginid": "90004",
@@ -2321,7 +2357,7 @@
 					"desc": "<p>Cross-Origin-Opener-Policy header is a response header that allows a site to control if others included documents share the same browsing context. Sharing the same browsing context with untrusted documents might lead to data leak.</p>",
 					"instances":[ 
 						{
-							"id": "31",
+							"id": "20",
 							"uri": "http://localhost:3000",
 							"nodeName": "http:\/\/localhost:3000",
 							"method": "GET",
@@ -2341,7 +2377,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "53",
+							"id": "52",
 							"uri": "http://localhost:3000/ftp",
 							"nodeName": "http:\/\/localhost:3000\/ftp",
 							"method": "GET",
@@ -2351,7 +2387,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "27",
+							"id": "33",
 							"uri": "http://localhost:3000/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3000\/sitemap.xml",
 							"method": "GET",
@@ -2361,7 +2397,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "21",
+							"id": "25",
 							"uri": "http://localhost:3000/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3000\/soak-canary (id)",
 							"method": "GET",
@@ -2378,7 +2414,7 @@
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Opener-Policy</p>",
 					"cweid": "693",
 					"wascid": "14",
-					"sourceid": "8"
+					"sourceid": "11"
 				},
 				{
 					"pluginid": "90004",
@@ -2391,7 +2427,7 @@
 					"desc": "<p>Cross-Origin-Resource-Policy header is an opt-in header designed to counter side-channels attacks like Spectre. Resource should be specifically set as shareable amongst different origins.</p>",
 					"instances":[ 
 						{
-							"id": "19",
+							"id": "23",
 							"uri": "http://localhost:3000/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3000\/soak-canary (id)",
 							"method": "GET",
@@ -2408,7 +2444,7 @@
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy</p>",
 					"cweid": "693",
 					"wascid": "14",
-					"sourceid": "14"
+					"sourceid": "15"
 				},
 				{
 					"pluginid": "10110",
@@ -2441,7 +2477,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "59",
+							"id": "65",
 							"uri": "http://localhost:3000/main.js",
 							"nodeName": "http:\/\/localhost:3000\/main.js",
 							"method": "GET",
@@ -2458,7 +2494,7 @@
 					"reference": "<p>https://v17.angular.io/guide/security</p>",
 					"cweid": "749",
 					"wascid": "-1",
-					"sourceid": "344"
+					"sourceid": "354"
 				},
 				{
 					"pluginid": "10063",
@@ -2471,7 +2507,7 @@
 					"desc": "<p>Permissions Policy Header is an added layer of security that helps to restrict from unauthorized access or usage of browser/client features by web resources. This policy ensures the user privacy by limiting or specifying the features of the browsers can be used by the web resources. Permissions Policy provides a set of standard HTTP headers that allow website owners to limit which features of browsers can be used by the page such as camera, microphone, location, full screen etc.</p>",
 					"instances":[ 
 						{
-							"id": "18",
+							"id": "22",
 							"uri": "http://localhost:3000/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3000\/soak-canary (id)",
 							"method": "GET",
@@ -2481,8 +2517,8 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "118",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1khu9m26&sid=WR1XT-GwaPdco0bhAAAC",
+							"id": "119",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4o5nqvxz&sid=fVCwBAKbBQWUNmXNAAAC",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(1)",
 							"method": "POST",
 							"param": "",
@@ -2492,7 +2528,7 @@
 						},
 						{
 							"id": "73",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jq537nj&sid=I5I0e5RAe0L4zcILAAAA",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4nfur27k&sid=dLu6lZNR-pBs3X5BAAAA",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(40)",
 							"method": "POST",
 							"param": "",
@@ -2501,8 +2537,8 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "82",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jqkijiy&sid=I5I0e5RAe0L4zcILAAAA",
+							"id": "86",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ngltd6a&sid=dLu6lZNR-pBs3X5BAAAA",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(42[\"notification received\",\"8d2072c6b0a4...)",
 							"method": "POST",
 							"param": "",
@@ -2511,8 +2547,8 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "86",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jr14wfa&sid=I5I0e5RAe0L4zcILAAAA",
+							"id": "82",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ng82wpk&sid=dLu6lZNR-pBs3X5BAAAA",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(42[\"notification received\",\"9c297196ecf8...)",
 							"method": "POST",
 							"param": "",
@@ -2528,7 +2564,7 @@
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Permissions-Policy</p><p>https://developer.chrome.com/blog/feature-policy/</p><p>https://scotthelme.co.uk/a-new-security-header-feature-policy/</p><p>https://w3c.github.io/webappsec-feature-policy/</p><p>https://www.smashingmagazine.com/2018/12/feature-policy/</p>",
 					"cweid": "693",
 					"wascid": "15",
-					"sourceid": "14"
+					"sourceid": "15"
 				},
 				{
 					"pluginid": "2",
@@ -2551,7 +2587,7 @@
 							"otherinfo": "192.168.99.100:3000\n192.168.99.100:4200\n"
 						},
 						{
-							"id": "282",
+							"id": "281",
 							"uri": "http://localhost:3000/rest/user/reset-password",
 							"nodeName": "http:\/\/localhost:3000\/rest\/user\/reset-password ()({email,answer,new,repeat})",
 							"method": "POST",
@@ -2641,7 +2677,7 @@
 					"desc": "<p>The Anti-MIME-Sniffing header X-Content-Type-Options was not set to 'nosniff'. This allows older versions of Internet Explorer and Chrome to perform MIME-sniffing on the response body, potentially causing the response body to be interpreted and displayed as a content type other than the declared content type. Current (early 2014) and legacy versions of Firefox will use the declared content type (if one is set), rather than performing MIME-sniffing.</p>",
 					"instances":[ 
 						{
-							"id": "16",
+							"id": "17",
 							"uri": "http://localhost:3000/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3000\/soak-canary (id)",
 							"method": "GET",
@@ -2652,7 +2688,7 @@
 						},
 						{
 							"id": "76",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jq540fv&sid=I5I0e5RAe0L4zcILAAAA",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4nfusmux&sid=dLu6lZNR-pBs3X5BAAAA",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)",
 							"method": "GET",
 							"param": "x-content-type-options",
@@ -2662,7 +2698,7 @@
 						},
 						{
 							"id": "66",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jpwseob",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4nfhsns8",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,t,transport)",
 							"method": "GET",
 							"param": "x-content-type-options",
@@ -2672,7 +2708,7 @@
 						},
 						{
 							"id": "72",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jq537nj&sid=I5I0e5RAe0L4zcILAAAA",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4nfur27k&sid=dLu6lZNR-pBs3X5BAAAA",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(40)",
 							"method": "POST",
 							"param": "x-content-type-options",
@@ -2682,8 +2718,8 @@
 						},
 						{
 							"id": "81",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jqkijiy&sid=I5I0e5RAe0L4zcILAAAA",
-							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(42[\"notification received\",\"8d2072c6b0a4...)",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ng82wpk&sid=dLu6lZNR-pBs3X5BAAAA",
+							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(42[\"notification received\",\"9c297196ecf8...)",
 							"method": "POST",
 							"param": "x-content-type-options",
 							"attack": "",
@@ -2698,7 +2734,7 @@
 					"reference": "<p>https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</p><p>https://community.owasp.org/Security_Headers</p>",
 					"cweid": "693",
 					"wascid": "15",
-					"sourceid": "14"
+					"sourceid": "15"
 				},
 				{
 					"pluginid": "10111",
@@ -2711,7 +2747,7 @@
 					"desc": "<p>The given request has been identified as an authentication request. The 'Other Info' field contains a set of key=value lines which identify any relevant fields. If the request is in a context which has an Authentication Method set to \"Auto-Detect\" then this rule will change the authentication to match the request identified.</p>",
 					"instances":[ 
 						{
-							"id": "277",
+							"id": "278",
 							"uri": "http://localhost:3000/rest/user/login",
 							"nodeName": "http:\/\/localhost:3000\/rest\/user\/login ()({email,password})",
 							"method": "POST",
@@ -2728,7 +2764,7 @@
 					"reference": "<p>https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/</p>",
 					"cweid": "-1",
 					"wascid": "-1",
-					"sourceid": "685"
+					"sourceid": "740"
 				},
 				{
 					"pluginid": "40040",
@@ -2741,52 +2777,52 @@
 					"desc": "<p>Cross-Origin Resource Sharing (CORS) is an HTTP-header based mechanism that allows a server to indicate any other origins (domain, scheme, or port) than its own from which a browser should permit loading of resources. It relaxes the Same-Origin Policy (SOP).</p>",
 					"instances":[ 
 						{
-							"id": "587",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1pwg8c3c&sid=N1XlXewYokeqrTP8AAAb",
+							"id": "583",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ql7js77&sid=yF_4CA1FdT97IV7cAAAN",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)",
 							"method": "GET",
 							"param": "",
-							"attack": "origin: http://qtDIQDYK.com",
+							"attack": "origin: http://kcKMIHcC.com",
 							"evidence": "",
 							"otherinfo": ""
 						},
 						{
-							"id": "586",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=websocket&sid=yQ1jB1I6tUuf3Uc3AAAZ",
+							"id": "584",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=websocket&sid=yF_4CA1FdT97IV7cAAAN",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,transport)",
 							"method": "GET",
 							"param": "",
-							"attack": "origin: http://qtDIQDYK.com",
+							"attack": "origin: http://kcKMIHcC.com",
 							"evidence": "",
 							"otherinfo": ""
 						},
 						{
-							"id": "588",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1pwg0ekh",
+							"id": "582",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ql7dzm8",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,t,transport)",
 							"method": "GET",
 							"param": "",
-							"attack": "origin: http://qtDIQDYK.com",
+							"attack": "origin: http://kcKMIHcC.com",
 							"evidence": "",
 							"otherinfo": ""
 						},
 						{
-							"id": "595",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1lxbzd1y&sid=a1txkn9y3RAmADvAAAAJ",
+							"id": "590",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4prhr6o7&sid=BOtPEx-3AkzCa3_vAAAI",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(1)",
 							"method": "POST",
 							"param": "",
-							"attack": "origin: http://qtDIQDYK.com",
+							"attack": "origin: http://kcKMIHcC.com",
 							"evidence": "",
 							"otherinfo": ""
 						},
 						{
-							"id": "601",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1jqkijiy&sid=I5I0e5RAe0L4zcILAAAA",
-							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(42[\"notification received\",\"8d2072c6b0a4...)",
+							"id": "597",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ql7i6kq&sid=yF_4CA1FdT97IV7cAAAN",
+							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)(40)",
 							"method": "POST",
 							"param": "",
-							"attack": "origin: http://qtDIQDYK.com",
+							"attack": "origin: http://kcKMIHcC.com",
 							"evidence": "",
 							"otherinfo": ""
 						}
@@ -2798,7 +2834,7 @@
 					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS</p><p>https://portswigger.net/web-security/cors</p>",
 					"cweid": "942",
 					"wascid": "14",
-					"sourceid": "37055"
+					"sourceid": "32251"
 				},
 				{
 					"pluginid": "90027",
@@ -2811,28 +2847,28 @@
 					"desc": "<p>Repeated GET requests: drop a different cookie each time, followed by normal request with all cookies to stabilize session, compare responses against original baseline GET. This can reveal areas where cookie based authentication/attributes are not actually enforced.</p>",
 					"instances":[ 
 						{
-							"id": "846",
-							"uri": "http://localhost:3000/rest/captcha/",
-							"nodeName": "http:\/\/localhost:3000\/rest\/captcha\/",
+							"id": "780",
+							"uri": "http://localhost:3000/",
+							"nodeName": "http:\/\/localhost:3000\/",
 							"method": "GET",
 							"param": "",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "Dropping this cookie appears to have invalidated the session: [language] A follow-on request with all original cookies still had a different response than the original request.\n"
+							"otherinfo": "Cookies that don't have expected effects can reveal flaws in application logic. In the worst case, this can reveal where authentication via cookie token(s) is not actually enforced.\nThese cookies affected the response: \nThese cookies did NOT affect the response: language\n"
 						},
 						{
-							"id": "847",
+							"id": "781",
 							"uri": "http://localhost:3000/rest/memories/",
 							"nodeName": "http:\/\/localhost:3000\/rest\/memories\/",
 							"method": "GET",
 							"param": "",
 							"attack": "",
 							"evidence": "",
-							"otherinfo": "Cookies that don't have expected effects can reveal flaws in application logic. In the worst case, this can reveal where authentication via cookie token(s) is not actually enforced.\nThese cookies affected the response: \nThese cookies did NOT affect the response: continueCode,language\n"
+							"otherinfo": "Cookies that don't have expected effects can reveal flaws in application logic. In the worst case, this can reveal where authentication via cookie token(s) is not actually enforced.\nThese cookies affected the response: \nThese cookies did NOT affect the response: language\n"
 						},
 						{
-							"id": "844",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1pwg8c3c&sid=N1XlXewYokeqrTP8AAAb",
+							"id": "778",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ql7js77&sid=yF_4CA1FdT97IV7cAAAN",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)",
 							"method": "GET",
 							"param": "",
@@ -2841,8 +2877,8 @@
 							"otherinfo": "Dropping this cookie appears to have invalidated the session: [continueCode] A follow-on request with all original cookies still had a different response than the original request.\n"
 						},
 						{
-							"id": "843",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=websocket&sid=yQ1jB1I6tUuf3Uc3AAAZ",
+							"id": "777",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=websocket&sid=yF_4CA1FdT97IV7cAAAN",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,transport)",
 							"method": "GET",
 							"param": "",
@@ -2851,8 +2887,8 @@
 							"otherinfo": "Dropping this cookie appears to have invalidated the session: [continueCode] A follow-on request with all original cookies still had a different response than the original request.\n"
 						},
 						{
-							"id": "845",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1pwg0ekh",
+							"id": "779",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ql7dzm8",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,t,transport)",
 							"method": "GET",
 							"param": "",
@@ -2864,11 +2900,11 @@
 					"count": "5",
 					"systemic": true,
 					"solution": "",
-					"otherinfo": "<p>Dropping this cookie appears to have invalidated the session: [language] A follow-on request with all original cookies still had a different response than the original request.</p><p></p>",
+					"otherinfo": "<p>Cookies that don't have expected effects can reveal flaws in application logic. In the worst case, this can reveal where authentication via cookie token(s) is not actually enforced.</p><p>These cookies affected the response: </p><p>These cookies did NOT affect the response: language</p><p></p>",
 					"reference": "<p>https://cwe.mitre.org/data/definitions/205.html</p>",
 					"cweid": "205",
 					"wascid": "45",
-					"sourceid": "37972"
+					"sourceid": "32982"
 				},
 				{
 					"pluginid": "10024",
@@ -2881,7 +2917,7 @@
 					"desc": "<p>The request appeared to contain sensitive information leaked in the URL. This can violate PCI and most organizational compliance policies. You can configure the list of strings for this check to add or remove values specific to your environment.</p>",
 					"instances":[ 
 						{
-							"id": "283",
+							"id": "282",
 							"uri": "http://localhost:3000/rest/user/security-question?email=foo-bar@example.com",
 							"nodeName": "http:\/\/localhost:3000\/rest\/user\/security-question (email)",
 							"method": "GET",
@@ -2898,7 +2934,7 @@
 					"reference": "",
 					"cweid": "598",
 					"wascid": "13",
-					"sourceid": "822"
+					"sourceid": "803"
 				},
 				{
 					"pluginid": "10109",
@@ -2911,7 +2947,7 @@
 					"desc": "<p>The application appears to be a modern web application. If you need to explore it automatically then the Client Spider may well be more effective than the standard one.</p>",
 					"instances":[ 
 						{
-							"id": "23",
+							"id": "16",
 							"uri": "http://localhost:3000",
 							"nodeName": "http:\/\/localhost:3000",
 							"method": "GET",
@@ -2931,7 +2967,7 @@
 							"otherinfo": "A noScript tag has been found, which is an indication that the application works differently with JavaScript enabled compared to when it is not."
 						},
 						{
-							"id": "57",
+							"id": "58",
 							"uri": "http://localhost:3000/juice-shop/build/routes/fileServer.js:52:13",
 							"nodeName": "http:\/\/localhost:3000\/juice-shop\/build\/routes\/fileServer.js:52:13",
 							"method": "GET",
@@ -2941,7 +2977,7 @@
 							"otherinfo": "A noScript tag has been found, which is an indication that the application works differently with JavaScript enabled compared to when it is not."
 						},
 						{
-							"id": "58",
+							"id": "57",
 							"uri": "http://localhost:3000/juice-shop/build/routes/fileServer.js:68:18",
 							"nodeName": "http:\/\/localhost:3000\/juice-shop\/build\/routes\/fileServer.js:68:18",
 							"method": "GET",
@@ -2951,7 +2987,7 @@
 							"otherinfo": "A noScript tag has been found, which is an indication that the application works differently with JavaScript enabled compared to when it is not."
 						},
 						{
-							"id": "24",
+							"id": "27",
 							"uri": "http://localhost:3000/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3000\/sitemap.xml",
 							"method": "GET",
@@ -2968,7 +3004,7 @@
 					"reference": "",
 					"cweid": "-1",
 					"wascid": "-1",
-					"sourceid": "8"
+					"sourceid": "11"
 				},
 				{
 					"pluginid": "10112",
@@ -2981,7 +3017,7 @@
 					"desc": "<p>The given response has been identified as containing a session management token. The 'Other Info' field contains a set of header tokens that can be used in the Header Based Session Management Method. If the request is in a context which has a Session Management Method set to \"Auto-Detect\" then this rule will change the session management to use the tokens identified.</p>",
 					"instances":[ 
 						{
-							"id": "105",
+							"id": "104",
 							"uri": "http://localhost:3000/rest/continue-code",
 							"nodeName": "http:\/\/localhost:3000\/rest\/continue-code",
 							"method": "GET",
@@ -3021,7 +3057,7 @@
 							"otherinfo": "In the absence of an explicitly specified caching lifetime directive in the response, a liberal lifetime heuristic of 1 year was assumed. This is permitted by rfc7234."
 						},
 						{
-							"id": "17",
+							"id": "21",
 							"uri": "http://localhost:3000/soak-canary?id=1",
 							"nodeName": "http:\/\/localhost:3000\/soak-canary (id)",
 							"method": "GET",
@@ -3051,7 +3087,7 @@
 					"desc": "<p>The response contents are storable by caching components such as proxy servers, but will not be retrieved directly from the cache, without validating the request upstream, in response to similar requests from other users.</p>",
 					"instances":[ 
 						{
-							"id": "28",
+							"id": "18",
 							"uri": "http://localhost:3000",
 							"nodeName": "http:\/\/localhost:3000",
 							"method": "GET",
@@ -3071,9 +3107,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "35",
-							"uri": "http://localhost:3000/assets/public/favicon_js.ico",
-							"nodeName": "http:\/\/localhost:3000\/assets\/public\/favicon_js.ico",
+							"id": "37",
+							"uri": "http://localhost:3000/chunk-DBPdFzgj.js",
+							"nodeName": "http:\/\/localhost:3000\/chunk-DBPdFzgj.js",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -3081,7 +3117,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "37",
+							"id": "36",
 							"uri": "http://localhost:3000/rolldown-runtime-BoHGiXSq.js",
 							"nodeName": "http:\/\/localhost:3000\/rolldown-runtime-BoHGiXSq.js",
 							"method": "GET",
@@ -3091,7 +3127,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "25",
+							"id": "28",
 							"uri": "http://localhost:3000/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3000\/sitemap.xml",
 							"method": "GET",
@@ -3108,7 +3144,7 @@
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
 					"cweid": "524",
 					"wascid": "13",
-					"sourceid": "8"
+					"sourceid": "11"
 				},
 				{
 					"pluginid": "10104",
@@ -3121,18 +3157,8 @@
 					"desc": "<p>Check for differences in response based on fuzzed User Agent (eg. mobile sites, access as a Search Engine Crawler). Compares the response statuscode and the hashcode of the response body with the original response.</p>",
 					"instances":[ 
 						{
-							"id": "300",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1pwg8c3c&sid=N1XlXewYokeqrTP8AAAb",
-							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)",
-							"method": "GET",
-							"param": "Header User-Agent",
-							"attack": "Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)",
-							"evidence": "",
-							"otherinfo": ""
-						},
-						{
-							"id": "297",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1pwg8c3c&sid=N1XlXewYokeqrTP8AAAb",
+							"id": "293",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ql7js77&sid=yF_4CA1FdT97IV7cAAAN",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,t,transport)",
 							"method": "GET",
 							"param": "Header User-Agent",
@@ -3141,8 +3167,18 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "296",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=websocket&sid=yQ1jB1I6tUuf3Uc3AAAZ",
+							"id": "295",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=websocket&sid=yF_4CA1FdT97IV7cAAAN",
+							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,transport)",
+							"method": "GET",
+							"param": "Header User-Agent",
+							"attack": "Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "292",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=websocket&sid=yF_4CA1FdT97IV7cAAAN",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,sid,transport)",
 							"method": "GET",
 							"param": "Header User-Agent",
@@ -3151,8 +3187,8 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "299",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1pwg0ekh",
+							"id": "296",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ql7dzm8",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,t,transport)",
 							"method": "GET",
 							"param": "Header User-Agent",
@@ -3161,8 +3197,8 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "298",
-							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=1pwg0ekh",
+							"id": "294",
+							"uri": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=4ql7dzm8",
 							"nodeName": "http:\/\/localhost:3000\/socket.io\/ (EIO,t,transport)",
 							"method": "GET",
 							"param": "Header User-Agent",
@@ -3178,7 +3214,7 @@
 					"reference": "<p>https://owasp.org/projects/web-security-testing-guide</p>",
 					"cweid": "0",
 					"wascid": "0",
-					"sourceid": "18094"
+					"sourceid": "17539"
 				}
 			]
 		}
