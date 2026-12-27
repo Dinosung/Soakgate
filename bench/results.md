@@ -3,9 +3,11 @@
 | App | Scan | Minutes | Gate | High | Medium | Low | Info |
 |---|---|---|---|---|---|---|---|
 | ghost | baseline | 0.8 | passed | 0 | 4 | 7 | 6 |
-| gitea | baseline | 1.0 | passed | 0 | 4 | 4 | 6 |
+| gitea-active | full | 22.9 | passed | 0 | 7 | 5 | 11 |
+| gitea | baseline | 1.1 | passed | 0 | 4 | 4 | 6 |
+| grafana-active | full | 3.2 | passed | 0 | 1 | 6 | 5 |
 | grafana | baseline | 1.0 | passed | 0 | 1 | 6 | 3 |
-| juice-shop | full | 44.4 | blocked | 3 | 7 | 8 | 10 |
+| juice-shop | full | 39.6 | blocked | 3 | 7 | 8 | 9 |
 | keycloak | baseline | 0.8 | passed | 0 | 4 | 4 | 4 |
 | wordpress | baseline | 0.8 | blocked | 1 | 7 | 10 | 7 |
 
@@ -21,7 +23,22 @@
 - low: Cross-Origin-Resource-Policy Header Missing or Invalid (5)
 - low: Permissions Policy Header Not Set (5)
 - low: Server Leaks Information via "X-Powered-By" HTTP Response Header Field(s) (5)
-- low: X-Content-Type-Options Header Missing (5)
+- low: X-Content-Type-Options Header Missing (4)
+
+## gitea-active
+
+- medium: Absence of Anti-CSRF Tokens (5)
+- medium: Anti-CSRF Tokens Check (5)
+- medium: CORS Misconfiguration (5)
+- medium: CSP: Failure to Define Directive with No Fallback (4)
+- medium: CSP: Wildcard Directive (4)
+- medium: CSP: style-src unsafe-inline (4)
+- medium: Relative Path Confusion (2)
+- low: Cross-Origin-Embedder-Policy Header Missing or Invalid (3)
+- low: Cross-Origin-Opener-Policy Header Missing or Invalid (3)
+- low: Cross-Origin-Resource-Policy Header Missing or Invalid (4)
+- low: Permissions Policy Header Not Set (5)
+- low: Timestamp Disclosure - Unix (5)
 
 ## gitea
 
@@ -31,8 +48,18 @@
 - medium: CSP: style-src unsafe-inline (4)
 - low: Cross-Origin-Embedder-Policy Header Missing or Invalid (3)
 - low: Cross-Origin-Opener-Policy Header Missing or Invalid (3)
-- low: Cross-Origin-Resource-Policy Header Missing or Invalid (4)
+- low: Cross-Origin-Resource-Policy Header Missing or Invalid (3)
 - low: Permissions Policy Header Not Set (5)
+
+## grafana-active
+
+- medium: Content Security Policy (CSP) Header Not Set (2)
+- low: Cross-Origin-Embedder-Policy Header Missing or Invalid (1)
+- low: Cross-Origin-Opener-Policy Header Missing or Invalid (1)
+- low: Cross-Origin-Resource-Policy Header Missing or Invalid (5)
+- low: Permissions Policy Header Not Set (5)
+- low: Timestamp Disclosure - Unix (2)
+- low: X-Content-Type-Options Header Missing (5)
 
 ## grafana
 
@@ -54,16 +81,16 @@
 - medium: CORS Misconfiguration (5)
 - medium: Content Security Policy (CSP) Header Not Set (5)
 - medium: Cross-Domain Misconfiguration (5)
-- medium: Missing Anti-clickjacking Header (2)
+- medium: Missing Anti-clickjacking Header (3)
 - medium: Session ID in URL Rewrite (5)
 - low: Application Error Disclosure (1)
 - low: Cross-Origin-Embedder-Policy Header Missing or Invalid (5)
 - low: Cross-Origin-Opener-Policy Header Missing or Invalid (5)
 - low: Dangerous JS Functions (3)
-- low: Permissions Policy Header Not Set (2)
+- low: Permissions Policy Header Not Set (3)
 - low: Private IP Disclosure (2)
 - low: Timestamp Disclosure - Unix (4)
-- low: X-Content-Type-Options Header Missing (4)
+- low: X-Content-Type-Options Header Missing (5)
 
 ## keycloak
 
