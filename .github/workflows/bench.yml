@@ -35,6 +35,19 @@ jobs:
             health: /api/health
             scan: baseline
             start: docker run -d -p 3002:3000 grafana/grafana
+          # Active scans of two mature apps, same settings as the Juice Shop control: time and noise.
+          - app: gitea-active
+            port: 3006
+            health: /api/healthz
+            scan: full
+            zap_args: -j -m 5
+            start: docker run -d -p 3006:3000 -e GITEA__security__INSTALL_LOCK=true gitea/gitea
+          - app: grafana-active
+            port: 3007
+            health: /api/health
+            scan: full
+            zap_args: -j -m 5
+            start: docker run -d -p 3007:3000 grafana/grafana
           - app: keycloak
             port: 3003
             health: /realms/master
