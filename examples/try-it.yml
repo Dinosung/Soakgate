@@ -2,7 +2,7 @@
 # Actions -> "Try Soak Gate" -> Run workflow.
 # With a URL: a passive scan (no attack traffic) of your staging site, report-only.
 # Without one: demo mode. It starts OWASP Juice Shop, a deliberately vulnerable app, inside the
-# runner and scans that, nothing outside the runner is touched. The demo lowers the bar to medium
+# runner and scans that; nothing outside the runner is touched. The demo lowers the bar to medium
 # so a passive scan shows a block in minutes; finding Juice Shop's SQL injection takes a full
 # active scan (about 45 minutes, see the README benchmark).
 name: Try Soak Gate
