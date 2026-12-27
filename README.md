@@ -54,11 +54,7 @@ Reproduce it with the workflow on the [`bench` branch](https://github.com/Dinosu
 | Minimum soak | 2 hours | Long enough for a full active scan of a typical app; tune per service. |
 | Blocks promotion | unaccepted **high** findings | Blocking on everything means people route around the gate. |
 | Below threshold | reported in the run summary, never blocks | Triage on your normal cadence. |
-<<<<<<< HEAD
-| Known-noisy rules | reported as advisory, never block on their own | Measured, not guessed: ZAP's "Source Code Disclosure - File Inclusion" falsely blocked Grafana and Ghost in the benchmark. `block-noisy-rules: true` restores blocking. |
-=======
 | Known-noisy rules | reported as advisory, never block on their own | ZAP's "Source Code Disclosure - File Inclusion" falsely blocked Grafana and Ghost in the active-scan benchmark runs. The trade-off: a real hit from that rule won't block either. `block-noisy-rules: true` restores blocking. |
->>>>>>> main
 | Accepting a finding | PR to `.soakgate/accepted.toml` with owner, reason, expiry, and ideally a URL prefix | Risk acceptance is reviewed, scoped, and expires on its own. Without a URL it covers that rule everywhere. |
 | Releases in flight | one at a time; newer merges batch behind it | A busy repo still ships: the soak doesn't restart on every merge. |
 | Emergency fix | skip the timer with approval, never the scan | See [hotfix lane](docs/pattern.md#hotfix-lane). |
