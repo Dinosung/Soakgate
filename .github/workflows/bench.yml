@@ -44,7 +44,7 @@ jobs:
             port: 3006
             health: /api/healthz
             scan: full
-            zap_args: -m 5 -z -Xmx8g --hook=/zap/wrk/bench/zap-hook.py   # uncapped, ZAP ran out of memory at 46 and 135 min
+            zap_args: -m 5 -z -Xmx8g --hook=/zap/wrk/bench/gitea-hook.py
             upstream: app:3000
             proxy_user: bench
             start: >-
