@@ -29,7 +29,7 @@ jobs:
           docker run -d -p 3000:3000 bkimminich/juice-shop
           for _ in $(seq 1 60); do curl -fsS -o /dev/null http://localhost:3000 && exit 0; sleep 2; done
           echo "::error::Juice Shop did not start"; exit 1
-      - uses: Dinosung/soakgate@ba80211920945bfee0e61d1b854606db6b1159ff
+      - uses: Dinosung/soakgate@37f2e116c56bfee5144af93c05f10c9874a284a1
         with:
           target: ${{ inputs.url || 'http://localhost:3000' }}
           scan: baseline
