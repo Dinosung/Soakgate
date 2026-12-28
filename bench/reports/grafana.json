@@ -1,8 +1,8 @@
 {
 	"@programName": "ZAP",
 	"@version": "2.17.1",
-	"@generated": "Sun, 27 Dec 2026 20:27:28",
-	"created": "2026-12-27T20:27:28.203883054Z",
+	"@generated": "Mon, 28 Dec 2026 02:05:54",
+	"created": "2026-12-28T02:05:54.777597542Z",
 	"insights":[
 		{
 			"level": "Low",
@@ -129,7 +129,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "30",
+							"id": "10",
 							"uri": "http://localhost:3002/login",
 							"nodeName": "http:\/\/localhost:3002\/login",
 							"method": "GET",
@@ -139,7 +139,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "23",
+							"id": "18",
 							"uri": "http://localhost:3002/login?redirectTo=%2Fsitemap.xml",
 							"nodeName": "http:\/\/localhost:3002\/login (redirectTo)",
 							"method": "GET",
@@ -179,9 +179,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "42",
-							"uri": "http://localhost:3002/login?redirectTo=%2Fsitemap.xml",
-							"nodeName": "http:\/\/localhost:3002\/login (redirectTo)",
+							"id": "16",
+							"uri": "http://localhost:3002/login",
+							"nodeName": "http:\/\/localhost:3002\/login",
 							"method": "GET",
 							"param": "Cross-Origin-Embedder-Policy",
 							"attack": "",
@@ -219,9 +219,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "43",
-							"uri": "http://localhost:3002/login?redirectTo=%2Fsitemap.xml",
-							"nodeName": "http:\/\/localhost:3002\/login (redirectTo)",
+							"id": "17",
+							"uri": "http://localhost:3002/login",
+							"nodeName": "http:\/\/localhost:3002\/login",
 							"method": "GET",
 							"param": "Cross-Origin-Opener-Policy",
 							"attack": "",
@@ -259,7 +259,17 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "19",
+							"id": "15",
+							"uri": "http://localhost:3002/login",
+							"nodeName": "http:\/\/localhost:3002\/login",
+							"method": "GET",
+							"param": "Cross-Origin-Resource-Policy",
+							"attack": "",
+							"evidence": "",
+							"otherinfo": ""
+						},
+						{
+							"id": "28",
 							"uri": "http://localhost:3002/public/build/img/apple-touch-icon.png",
 							"nodeName": "http:\/\/localhost:3002\/public\/build\/img\/apple-touch-icon.png",
 							"method": "GET",
@@ -269,7 +279,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "22",
+							"id": "24",
 							"uri": "http://localhost:3002/public/build/img/fav32.png",
 							"nodeName": "http:\/\/localhost:3002\/public\/build\/img\/fav32.png",
 							"method": "GET",
@@ -279,17 +289,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "16",
-							"uri": "http://localhost:3002/public/img/grafana_mask_icon.svg",
-							"nodeName": "http:\/\/localhost:3002\/public\/img\/grafana_mask_icon.svg",
-							"method": "GET",
-							"param": "Cross-Origin-Resource-Policy",
-							"attack": "",
-							"evidence": "",
-							"otherinfo": ""
-						},
-						{
-							"id": "12",
+							"id": "21",
 							"uri": "http://localhost:3002/robots.txt",
 							"nodeName": "http:\/\/localhost:3002\/robots.txt",
 							"method": "GET",
@@ -329,7 +329,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "46",
+							"id": "14",
 							"uri": "http://localhost:3002/login",
 							"nodeName": "http:\/\/localhost:3002\/login",
 							"method": "GET",
@@ -339,7 +339,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "40",
+							"id": "42",
 							"uri": "http://localhost:3002/login?redirectTo=%2Fsitemap.xml",
 							"nodeName": "http:\/\/localhost:3002\/login (redirectTo)",
 							"method": "GET",
@@ -349,7 +349,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "33",
+							"id": "44",
 							"uri": "http://localhost:3002/public/build/app.e84aae45c282e631.js",
 							"nodeName": "http:\/\/localhost:3002\/public\/build\/app.e84aae45c282e631.js",
 							"method": "GET",
@@ -359,7 +359,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "48",
+							"id": "46",
 							"uri": "http://localhost:3002/public/build/runtime.8ffc128a37906417.js",
 							"nodeName": "http:\/\/localhost:3002\/public\/build\/runtime.8ffc128a37906417.js",
 							"method": "GET",
@@ -399,7 +399,7 @@
 							"otherinfo": "1797862683, which evaluates to: 2026-12-21 14:18:03."
 						},
 						{
-							"id": "45",
+							"id": "12",
 							"uri": "http://localhost:3002/login",
 							"nodeName": "http:\/\/localhost:3002\/login",
 							"method": "GET",
@@ -439,7 +439,7 @@
 					"desc": "<p>The Anti-MIME-Sniffing header X-Content-Type-Options was not set to 'nosniff'. This allows older versions of Internet Explorer and Chrome to perform MIME-sniffing on the response body, potentially causing the response body to be interpreted and displayed as a content type other than the declared content type. Current (early 2014) and legacy versions of Firefox will use the declared content type (if one is set), rather than performing MIME-sniffing.</p>",
 					"instances":[ 
 						{
-							"id": "24",
+							"id": "32",
 							"uri": "http://localhost:3002/public/build/grafana.app.7ca5f36f6102524c.css",
 							"nodeName": "http:\/\/localhost:3002\/public\/build\/grafana.app.7ca5f36f6102524c.css",
 							"method": "GET",
@@ -449,7 +449,7 @@
 							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
 						},
 						{
-							"id": "17",
+							"id": "26",
 							"uri": "http://localhost:3002/public/build/img/apple-touch-icon.png",
 							"nodeName": "http:\/\/localhost:3002\/public\/build\/img\/apple-touch-icon.png",
 							"method": "GET",
@@ -459,7 +459,7 @@
 							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
 						},
 						{
-							"id": "20",
+							"id": "22",
 							"uri": "http://localhost:3002/public/build/img/fav32.png",
 							"nodeName": "http:\/\/localhost:3002\/public\/build\/img\/fav32.png",
 							"method": "GET",
@@ -469,7 +469,7 @@
 							"otherinfo": "This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.\nAt \"High\" threshold this scan rule will not alert on client or server error responses."
 						},
 						{
-							"id": "14",
+							"id": "29",
 							"uri": "http://localhost:3002/public/img/grafana_mask_icon.svg",
 							"nodeName": "http:\/\/localhost:3002\/public\/img\/grafana_mask_icon.svg",
 							"method": "GET",
@@ -483,10 +483,10 @@
 					"systemic": true,
 					"solution": "<p>Ensure that the application/web server sets the Content-Type header appropriately, and that it sets the X-Content-Type-Options header to 'nosniff' for all web pages.</p><p>If possible, ensure that the end user uses a standards-compliant and modern web browser that does not perform MIME-sniffing at all, or that can be directed by the web application/web server to not perform MIME-sniffing.</p>",
 					"otherinfo": "<p>This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.</p><p>At \"High\" threshold this scan rule will not alert on client or server error responses.</p>",
-					"reference": "<p>https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</p><p>https://community.owasp.org/Security_Headers</p>",
+					"reference": "<p>https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85)</p><p>https://owasp.org/www-community/Security_Headers</p>",
 					"cweid": "693",
 					"wascid": "15",
-					"sourceid": "22"
+					"sourceid": "25"
 				},
 				{
 					"pluginid": "10109",
@@ -509,7 +509,7 @@
 							"otherinfo": "A noScript tag has been found, which is an indication that the application works differently with JavaScript enabled compared to when it is not."
 						},
 						{
-							"id": "44",
+							"id": "11",
 							"uri": "http://localhost:3002/login",
 							"nodeName": "http:\/\/localhost:3002\/login",
 							"method": "GET",
@@ -519,7 +519,7 @@
 							"otherinfo": "A noScript tag has been found, which is an indication that the application works differently with JavaScript enabled compared to when it is not."
 						},
 						{
-							"id": "38",
+							"id": "36",
 							"uri": "http://localhost:3002/login?redirectTo=%2Fsitemap.xml",
 							"nodeName": "http:\/\/localhost:3002\/login (redirectTo)",
 							"method": "GET",
@@ -559,7 +559,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "13",
+							"id": "25",
 							"uri": "http://localhost:3002/",
 							"nodeName": "http:\/\/localhost:3002\/",
 							"method": "GET",
@@ -569,7 +569,17 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "10",
+							"id": "13",
+							"uri": "http://localhost:3002/login",
+							"nodeName": "http:\/\/localhost:3002\/login",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "no-store",
+							"otherinfo": ""
+						},
+						{
+							"id": "19",
 							"uri": "http://localhost:3002/sitemap.xml",
 							"nodeName": "http:\/\/localhost:3002\/sitemap.xml",
 							"method": "GET",
@@ -579,14 +589,14 @@
 							"otherinfo": ""
 						}
 					],
-					"count": "3",
+					"count": "4",
 					"systemic": false,
 					"solution": "<p>The content may be marked as storable by ensuring that the following conditions are satisfied:</p><p>The request method must be understood by the cache and defined as being cacheable (\"GET\", \"HEAD\", and \"POST\" are currently defined as cacheable)</p><p>The response status code must be understood by the cache (one of the 1XX, 2XX, 3XX, 4XX, or 5XX response classes are generally understood)</p><p>The \"no-store\" cache directive must not appear in the request or response header fields</p><p>For caching by \"shared\" caches such as \"proxy\" caches, the \"private\" response directive must not appear in the response</p><p>For caching by \"shared\" caches such as \"proxy\" caches, the \"Authorization\" header field must not appear in the request, unless the response explicitly allows it (using one of the \"must-revalidate\", \"public\", or \"s-maxage\" Cache-Control response directives)</p><p>In addition to the conditions above, at least one of the following conditions must also be satisfied by the response:</p><p>It must contain an \"Expires\" header field</p><p>It must contain a \"max-age\" response directive</p><p>For \"shared\" caches such as \"proxy\" caches, it must contain a \"s-maxage\" response directive</p><p>It must contain a \"Cache Control Extension\" that allows it to be cached</p><p>It must have a status code that is defined as cacheable by default (200, 203, 204, 206, 300, 301, 404, 405, 410, 414, 501).</p>",
 					"otherinfo": "",
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
 					"cweid": "524",
 					"wascid": "13",
-					"sourceid": "7"
+					"sourceid": "8"
 				},
 				{
 					"pluginid": "10049",
@@ -599,7 +609,7 @@
 					"desc": "<p>The response contents are storable by caching components such as proxy servers, and may be retrieved directly from the cache, rather than from the origin server by the caching servers, in response to similar requests from other users. If the response data is sensitive, personal or user-specific, this may result in sensitive information being leaked. In some cases, this may even result in a user gaining complete control of the session of another user, depending on the configuration of the caching components in use in their environment. This is primarily an issue where \"shared\" caching servers such as \"proxy\" caches are configured on the local network. This configuration is typically found in corporate or educational environments, for instance.</p>",
 					"instances":[ 
 						{
-							"id": "25",
+							"id": "33",
 							"uri": "http://localhost:3002/public/build/grafana.app.7ca5f36f6102524c.css",
 							"nodeName": "http:\/\/localhost:3002\/public\/build\/grafana.app.7ca5f36f6102524c.css",
 							"method": "GET",
@@ -609,7 +619,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "18",
+							"id": "27",
 							"uri": "http://localhost:3002/public/build/img/apple-touch-icon.png",
 							"nodeName": "http:\/\/localhost:3002\/public\/build\/img\/apple-touch-icon.png",
 							"method": "GET",
@@ -619,7 +629,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "21",
+							"id": "23",
 							"uri": "http://localhost:3002/public/build/img/fav32.png",
 							"nodeName": "http:\/\/localhost:3002\/public\/build\/img\/fav32.png",
 							"method": "GET",
@@ -629,7 +639,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "15",
+							"id": "30",
 							"uri": "http://localhost:3002/public/img/grafana_mask_icon.svg",
 							"nodeName": "http:\/\/localhost:3002\/public\/img\/grafana_mask_icon.svg",
 							"method": "GET",
@@ -639,7 +649,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "11",
+							"id": "20",
 							"uri": "http://localhost:3002/robots.txt",
 							"nodeName": "http:\/\/localhost:3002\/robots.txt",
 							"method": "GET",
@@ -656,7 +666,7 @@
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
 					"cweid": "524",
 					"wascid": "13",
-					"sourceid": "22"
+					"sourceid": "25"
 				}
 			]
 		}
