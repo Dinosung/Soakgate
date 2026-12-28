@@ -14,10 +14,12 @@ RISKS = ["info", "low", "medium", "high"]
 REQUIRED = ("id", "reason", "owner", "expires")
 KEYS = set(REQUIRED) | {"url", "tool", "path", "fingerprint"}
 LEVELS = {"error": 2, "warning": 2, "note": 1, "none": 0}  # level alone caps at medium
-# ZAP rules that misfire on ordinary apps, so they are advisory unless --block-noisy is set.
-# 43 Source Code Disclosure - File Inclusion: flags any parameter whose response merely differs;
-# in the benchmark it falsely blocked Grafana and Ghost and even flagged the planted test page.
-NOISY_ZAP_RULES = {"43"}
+# ZAP rules whose high findings in the benchmark were not bugs a person could confirm,
+# so they are advisory unless --block-noisy is set:
+# 43    Source Code Disclosure - File Inclusion: response merely differed (Grafana, Ghost).
+# 10062 PII Disclosure: a 15-digit ID matched a card-number pattern (Gitea).
+# 20020 PHP Version with Known Vulnerabilities: guessed from a version banner (WordPress).
+NOISY_ZAP_RULES = {"43", "10062", "20020"}
 
 
 class GateError(Exception):
